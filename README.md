@@ -1,5 +1,5 @@
-# More Verifiers, Same Evidence
-### Conditional Marginal Value for Adaptive Multi-Agent Verifier Fusion
+# When More LLM Verifiers Add Little Evidence
+
 
 > When more verifiers are not more information:
 > when to Scale, Diversify, Stop, or Escalate.
