@@ -1,0 +1,71 @@
+{
+  "platform": "macOS-26.6-arm64-arm-64bit",
+  "items": 225,
+  "trials_per_cell": 3,
+  "notes": "Synthetic correlated verdicts; peak RSS includes process baseline.",
+  "rows": [
+    {
+      "verifiers": 6,
+      "horizon": 2,
+      "states": 73,
+      "variables": 210,
+      "graph_seconds": 0.0010568751022219658,
+      "fit_seconds": 0.006182209122925997,
+      "peak_rss_mib": 70.125
+    },
+    {
+      "verifiers": 6,
+      "horizon": 3,
+      "states": 233,
+      "variables": 770,
+      "graph_seconds": 0.0021189171820878983,
+      "fit_seconds": 0.010738832876086235,
+      "peak_rss_mib": 71.96875
+    },
+    {
+      "verifiers": 6,
+      "horizon": 4,
+      "states": 473,
+      "variables": 1730,
+      "graph_seconds": 0.005111957900226116,
+      "fit_seconds": 0.025915749836713076,
+      "peak_rss_mib": 75.0
+    },
+    {
+      "verifiers": 8,
+      "horizon": 3,
+      "states": 577,
+      "variables": 1944,
+      "graph_seconds": 0.006048416718840599,
+      "fit_seconds": 0.029567750170826912,
+      "peak_rss_mib": 76.109375
+    },
+    {
+      "verifiers": 8,
+      "horizon": 4,
+      "states": 1697,
+      "variables": 6424,
+      "graph_seconds": 0.03277766704559326,
+      "fit_seconds": 0.13479112507775426,
+      "peak_rss_mib": 89.296875
+    },
+    {
+      "verifiers": 10,
+      "horizon": 3,
+      "states": 1161,
+      "variables": 3950,
+      "graph_seconds": 0.009841375052928925,
+      "fit_seconds": 0.05516908410936594,
+      "peak_rss_mib": 81.734375
+    },
+    {
+      "verifiers": 10,
+      "horizon": 4,
+      "states": 4521,
+      "variables": 17390,
+      "graph_seconds": 0.06617975002154708,
+      "fit_seconds": 0.43786262487992644,
+      "peak_rss_mib": 122.421875
+    }
+  ]
+}

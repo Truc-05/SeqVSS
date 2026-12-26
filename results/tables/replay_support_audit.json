@@ -1,0 +1,2607 @@
+{
+  "repeat_record_audit": {
+    "ARC": {
+      "rows": 225,
+      "attempts": 11250,
+      "indeterminate": 0,
+      "duplicate_rows": 0,
+      "incomplete_rows": 0,
+      "invalid_latency": 0,
+      "non_qwen_rows": 0
+    },
+    "MMLU": {
+      "rows": 225,
+      "attempts": 11250,
+      "indeterminate": 0,
+      "duplicate_rows": 0,
+      "incomplete_rows": 0,
+      "invalid_latency": 0,
+      "non_qwen_rows": 0
+    },
+    "CSQA": {
+      "rows": 225,
+      "attempts": 11250,
+      "indeterminate": 0,
+      "duplicate_rows": 0,
+      "incomplete_rows": 0,
+      "invalid_latency": 0,
+      "non_qwen_rows": 0
+    },
+    "TruthfulQA": {
+      "rows": 225,
+      "attempts": 11250,
+      "indeterminate": 0,
+      "duplicate_rows": 0,
+      "incomplete_rows": 0,
+      "invalid_latency": 0,
+      "non_qwen_rows": 0
+    },
+    "GSM8K": {
+      "rows": 225,
+      "attempts": 11250,
+      "indeterminate": 0,
+      "duplicate_rows": 0,
+      "incomplete_rows": 0,
+      "invalid_latency": 0,
+      "non_qwen_rows": 0
+    },
+    "MBPP": {
+      "rows": 225,
+      "attempts": 11250,
+      "indeterminate": 0,
+      "duplicate_rows": 0,
+      "incomplete_rows": 0,
+      "invalid_latency": 0,
+      "non_qwen_rows": 0
+    },
+    "MAST-3.3": {
+      "rows": 60,
+      "attempts": 3000,
+      "indeterminate": 0,
+      "duplicate_rows": 2,
+      "incomplete_rows": 0,
+      "invalid_latency": 0,
+      "non_qwen_rows": 0
+    }
+  },
+  "history": {
+    "by_depth": {
+      "1": {
+        "zero": 0.0,
+        "below_five": 0.0
+      },
+      "2": {
+        "zero": 0.00040460956882145516,
+        "below_five": 0.004975833735736992
+      },
+      "3": {
+        "zero": 0.0032535833462044874,
+        "below_five": 0.029327829463360884
+      },
+      "4": {
+        "zero": 0.011247323737981128,
+        "below_five": 0.08254871777089469
+      },
+      "5": {
+        "zero": 0.029173562569717235,
+        "below_five": 0.16010361866198763
+      }
+    },
+    "fitted_policies": {
+      "3_1.00": {
+        "training_items": 180.0,
+        "fallback": 0.0,
+        "unsupported": 0.0,
+        "zero_mass_supported": 0.0,
+        "catch": 0.8662346658576553,
+        "fa": 0.3767889862638962,
+        "seconds": 0.8289153871231915,
+        "calls": 1.4425333926632375
+      },
+      "4_1.00": {
+        "training_items": 180.0,
+        "fallback": 0.0,
+        "unsupported": 0.0,
+        "zero_mass_supported": 0.0,
+        "catch": 0.8642354317403562,
+        "fa": 0.38510889275139576,
+        "seconds": 0.8147017359794793,
+        "calls": 1.494781790561618
+      },
+      "5_1.00": {
+        "training_items": 180.0,
+        "fallback": 0.0,
+        "unsupported": 0.0,
+        "zero_mass_supported": 0.0,
+        "catch": 0.8630550677210024,
+        "fa": 0.385288652625823,
+        "seconds": 0.814898821589312,
+        "calls": 1.5007592070953988
+      },
+      "3_0.50": {
+        "training_items": 90.0,
+        "fallback": 0.0,
+        "unsupported": 0.0,
+        "zero_mass_supported": 0.0,
+        "catch": 0.8467307410137013,
+        "fa": 0.4007438394930355,
+        "seconds": 0.7497344875183427,
+        "calls": 1.46378443944165
+      },
+      "3_0.25": {
+        "training_items": 45.333333333333336,
+        "fallback": 0.0,
+        "unsupported": 0.0,
+        "zero_mass_supported": 0.0,
+        "catch": 0.8420788073184542,
+        "fa": 0.39734183028300674,
+        "seconds": 0.7132311224689845,
+        "calls": 1.3795399151190944
+      }
+    },
+    "folds": [
+      {
+        "family": "ARC",
+        "fold": 0,
+        "subset_support": {
+          "1": {
+            "zero": 0.0,
+            "below_five": 0.0
+          },
+          "2": {
+            "zero": 0.0,
+            "below_five": 0.01037037037037037
+          },
+          "3": {
+            "zero": 0.0033333333333333335,
+            "below_five": 0.056666666666666664
+          },
+          "4": {
+            "zero": 0.02074074074074074,
+            "below_five": 0.13037037037037036
+          },
+          "5": {
+            "zero": 0.07037037037037037,
+            "below_five": 0.2074074074074074
+          }
+        },
+        "policy": {
+          "3_1.00": {
+            "training_items": 180,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.9,
+            "fa": 0.4666666666666667,
+            "seconds": 0.8153940294351842,
+            "calls": 1.3111111111111111
+          },
+          "4_1.00": {
+            "training_items": 180,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.9,
+            "fa": 0.4666666666666667,
+            "seconds": 0.8153940294351842,
+            "calls": 1.3111111111111111
+          },
+          "5_1.00": {
+            "training_items": 180,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.9,
+            "fa": 0.4666666666666667,
+            "seconds": 0.8153940294351842,
+            "calls": 1.3111111111111111
+          },
+          "3_0.50": {
+            "training_items": 91,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.9,
+            "fa": 0.4666666666666667,
+            "seconds": 0.8153940294351842,
+            "calls": 1.3111111111111111
+          },
+          "3_0.25": {
+            "training_items": 46,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.9,
+            "fa": 0.4666666666666667,
+            "seconds": 0.8153940294351842,
+            "calls": 1.3111111111111111
+          }
+        }
+      },
+      {
+        "family": "ARC",
+        "fold": 1,
+        "subset_support": {
+          "1": {
+            "zero": 0.0,
+            "below_five": 0.0
+          },
+          "2": {
+            "zero": 0.0,
+            "below_five": 0.0
+          },
+          "3": {
+            "zero": 0.0025,
+            "below_five": 0.03
+          },
+          "4": {
+            "zero": 0.018333333333333333,
+            "below_five": 0.09166666666666666
+          },
+          "5": {
+            "zero": 0.05416666666666667,
+            "below_five": 0.1625
+          }
+        },
+        "policy": {
+          "3_1.00": {
+            "training_items": 185,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.9017857142857143,
+            "fa": 0.4166666666666667,
+            "seconds": 0.6653319545614069,
+            "calls": 1.28125
+          },
+          "4_1.00": {
+            "training_items": 185,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.9143870314083079,
+            "fa": 0.5023640661938532,
+            "seconds": 0.6789241871389928,
+            "calls": 1.3109929078014186
+          },
+          "5_1.00": {
+            "training_items": 185,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.9361702127659574,
+            "fa": 0.5023640661938532,
+            "seconds": 0.6597827386582056,
+            "calls": 1.295744680851064
+          },
+          "3_0.50": {
+            "training_items": 94,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.9241071428571431,
+            "fa": 0.5468750000000003,
+            "seconds": 0.6004941766277606,
+            "calls": 1.3281249999999987
+          },
+          "3_0.25": {
+            "training_items": 49,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.9642857142857143,
+            "fa": 0.4166666666666667,
+            "seconds": 0.7262913362123072,
+            "calls": 1.25
+          }
+        }
+      },
+      {
+        "family": "ARC",
+        "fold": 2,
+        "subset_support": {
+          "1": {
+            "zero": 0.0,
+            "below_five": 0.0
+          },
+          "2": {
+            "zero": 0.0,
+            "below_five": 0.006802721088435374
+          },
+          "3": {
+            "zero": 0.0020408163265306124,
+            "below_five": 0.03469387755102041
+          },
+          "4": {
+            "zero": 0.00816326530612245,
+            "below_five": 0.09795918367346938
+          },
+          "5": {
+            "zero": 0.02040816326530612,
+            "below_five": 0.19727891156462585
+          }
+        },
+        "policy": {
+          "3_1.00": {
+            "training_items": 176,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.9411764705882353,
+            "fa": 0.13333333333333333,
+            "seconds": 1.184068341440122,
+            "calls": 1.4081632653061225
+          },
+          "4_1.00": {
+            "training_items": 176,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.9031300593631951,
+            "fa": 0.3565749235474009,
+            "seconds": 1.1933422949823556,
+            "calls": 1.6474442988204474
+          },
+          "5_1.00": {
+            "training_items": 176,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.8543198529411765,
+            "fa": 0.36302083333333357,
+            "seconds": 1.235429334240975,
+            "calls": 1.706473214285717
+          },
+          "3_0.50": {
+            "training_items": 87,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.8914027149321262,
+            "fa": 0.3192307692307688,
+            "seconds": 0.767850689803433,
+            "calls": 1.2590266875981142
+          },
+          "3_0.25": {
+            "training_items": 45,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.8088235294117647,
+            "fa": 0.19523809523809518,
+            "seconds": 0.389139658805735,
+            "calls": 1.0
+          }
+        }
+      },
+      {
+        "family": "ARC",
+        "fold": 3,
+        "subset_support": {
+          "1": {
+            "zero": 0.0,
+            "below_five": 0.0
+          },
+          "2": {
+            "zero": 0.0,
+            "below_five": 0.001388888888888889
+          },
+          "3": {
+            "zero": 0.0,
+            "below_five": 0.025
+          },
+          "4": {
+            "zero": 0.0,
+            "below_five": 0.07777777777777778
+          },
+          "5": {
+            "zero": 0.0,
+            "below_five": 0.1388888888888889
+          }
+        },
+        "policy": {
+          "3_1.00": {
+            "training_items": 177,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.9375,
+            "fa": 0.125,
+            "seconds": 0.9340923271132245,
+            "calls": 1.375
+          },
+          "4_1.00": {
+            "training_items": 177,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.9375,
+            "fa": 0.125,
+            "seconds": 0.9340923271132245,
+            "calls": 1.375
+          },
+          "5_1.00": {
+            "training_items": 177,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.9375,
+            "fa": 0.125,
+            "seconds": 0.9340923271132245,
+            "calls": 1.375
+          },
+          "3_0.50": {
+            "training_items": 91,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.9172794117647058,
+            "fa": 0.17279411764705885,
+            "seconds": 0.5476709497450345,
+            "calls": 1.2573529411764703
+          },
+          "3_0.25": {
+            "training_items": 45,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.9005681818181819,
+            "fa": 0.30113636363636354,
+            "seconds": 0.3543128672398679,
+            "calls": 1.0
+          }
+        }
+      },
+      {
+        "family": "ARC",
+        "fold": 4,
+        "subset_support": {
+          "1": {
+            "zero": 0.0,
+            "below_five": 0.0
+          },
+          "2": {
+            "zero": 0.0,
+            "below_five": 0.0031007751937984496
+          },
+          "3": {
+            "zero": 0.0,
+            "below_five": 0.05116279069767442
+          },
+          "4": {
+            "zero": 0.006201550387596899,
+            "below_five": 0.11937984496124031
+          },
+          "5": {
+            "zero": 0.027131782945736434,
+            "below_five": 0.19767441860465115
+          }
+        },
+        "policy": {
+          "3_1.00": {
+            "training_items": 182,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.9615384615384616,
+            "fa": 0.35294117647058826,
+            "seconds": 0.9024224452522778,
+            "calls": 1.372093023255814
+          },
+          "4_1.00": {
+            "training_items": 182,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.9615384615384616,
+            "fa": 0.35294117647058826,
+            "seconds": 0.9024224452522778,
+            "calls": 1.372093023255814
+          },
+          "5_1.00": {
+            "training_items": 182,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.9615384615384616,
+            "fa": 0.35294117647058826,
+            "seconds": 0.9024224452522778,
+            "calls": 1.372093023255814
+          },
+          "3_0.50": {
+            "training_items": 94,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.9369885433715222,
+            "fa": 0.3404255319148936,
+            "seconds": 0.7449171905094069,
+            "calls": 1.4463137060860956
+          },
+          "3_0.25": {
+            "training_items": 46,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.9551282051282052,
+            "fa": 0.3774509803921569,
+            "seconds": 0.8589723119796475,
+            "calls": 1.4089147286821706
+          }
+        }
+      },
+      {
+        "family": "MMLU",
+        "fold": 0,
+        "subset_support": {
+          "1": {
+            "zero": 0.0,
+            "below_five": 0.0
+          },
+          "2": {
+            "zero": 0.0,
+            "below_five": 0.00202020202020202
+          },
+          "3": {
+            "zero": 0.0015151515151515152,
+            "below_five": 0.007575757575757576
+          },
+          "4": {
+            "zero": 0.006060606060606061,
+            "below_five": 0.01616161616161616
+          },
+          "5": {
+            "zero": 0.015151515151515152,
+            "below_five": 0.025252525252525252
+          }
+        },
+        "policy": {
+          "3_1.00": {
+            "training_items": 192,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.8431001890359168,
+            "fa": 0.3902173913043477,
+            "seconds": 0.3887454556866902,
+            "calls": 1.327404479578393
+          },
+          "4_1.00": {
+            "training_items": 192,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.8431001890359168,
+            "fa": 0.3902173913043477,
+            "seconds": 0.3887454556866902,
+            "calls": 1.327404479578393
+          },
+          "5_1.00": {
+            "training_items": 192,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.8431001890359168,
+            "fa": 0.3902173913043477,
+            "seconds": 0.3887454556866902,
+            "calls": 1.327404479578393
+          },
+          "3_0.50": {
+            "training_items": 98,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.846376811594203,
+            "fa": 0.4177777777777778,
+            "seconds": 0.47424071934873746,
+            "calls": 1.522558922558922
+          },
+          "3_0.25": {
+            "training_items": 47,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.8260869565217391,
+            "fa": 0.3,
+            "seconds": 0.43227391839591844,
+            "calls": 1.4242424242424243
+          }
+        }
+      },
+      {
+        "family": "MMLU",
+        "fold": 1,
+        "subset_support": {
+          "1": {
+            "zero": 0.0,
+            "below_five": 0.0
+          },
+          "2": {
+            "zero": 0.0024691358024691358,
+            "below_five": 0.003703703703703704
+          },
+          "3": {
+            "zero": 0.008333333333333333,
+            "below_five": 0.021296296296296296
+          },
+          "4": {
+            "zero": 0.018518518518518517,
+            "below_five": 0.06172839506172839
+          },
+          "5": {
+            "zero": 0.033950617283950615,
+            "below_five": 0.13580246913580246
+          }
+        },
+        "policy": {
+          "3_1.00": {
+            "training_items": 171,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.9086021505376345,
+            "fa": 0.5033282130056322,
+            "seconds": 0.3428006018449959,
+            "calls": 1.1638504864311319
+          },
+          "4_1.00": {
+            "training_items": 171,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.9086021505376345,
+            "fa": 0.5033282130056322,
+            "seconds": 0.3428006018449959,
+            "calls": 1.1638504864311319
+          },
+          "5_1.00": {
+            "training_items": 171,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.9086021505376345,
+            "fa": 0.5033282130056322,
+            "seconds": 0.3428006018449959,
+            "calls": 1.1638504864311319
+          },
+          "3_0.50": {
+            "training_items": 86,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.9166666666666666,
+            "fa": 0.4444444444444444,
+            "seconds": 0.3853946123789582,
+            "calls": 1.2777777777777777
+          },
+          "3_0.25": {
+            "training_items": 45,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.9166666666666666,
+            "fa": 0.5277777777777778,
+            "seconds": 0.7499727711202232,
+            "calls": 1.6388888888888884
+          }
+        }
+      },
+      {
+        "family": "MMLU",
+        "fold": 2,
+        "subset_support": {
+          "1": {
+            "zero": 0.0,
+            "below_five": 0.0
+          },
+          "2": {
+            "zero": 0.0,
+            "below_five": 0.008888888888888889
+          },
+          "3": {
+            "zero": 0.008888888888888889,
+            "below_five": 0.04111111111111111
+          },
+          "4": {
+            "zero": 0.028148148148148148,
+            "below_five": 0.0962962962962963
+          },
+          "5": {
+            "zero": 0.05555555555555555,
+            "below_five": 0.16666666666666666
+          }
+        },
+        "policy": {
+          "3_1.00": {
+            "training_items": 180,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.9661578341013826,
+            "fa": 0.6299810246679317,
+            "seconds": 0.4698209655531649,
+            "calls": 1.288978494623656
+          },
+          "4_1.00": {
+            "training_items": 180,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.9661578341013826,
+            "fa": 0.6299810246679317,
+            "seconds": 0.4698209655531649,
+            "calls": 1.288978494623656
+          },
+          "5_1.00": {
+            "training_items": 180,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.9661578341013826,
+            "fa": 0.6299810246679317,
+            "seconds": 0.4698209655531649,
+            "calls": 1.288978494623656
+          },
+          "3_0.50": {
+            "training_items": 87,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.9567901234567902,
+            "fa": 0.6005809731299926,
+            "seconds": 0.6555621538662565,
+            "calls": 1.3983539094650206
+          },
+          "3_0.25": {
+            "training_items": 44,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.8928571428571429,
+            "fa": 0.5294117647058824,
+            "seconds": 0.7733715445268899,
+            "calls": 1.3333333333333333
+          }
+        }
+      },
+      {
+        "family": "MMLU",
+        "fold": 3,
+        "subset_support": {
+          "1": {
+            "zero": 0.0,
+            "below_five": 0.0
+          },
+          "2": {
+            "zero": 0.001388888888888889,
+            "below_five": 0.002777777777777778
+          },
+          "3": {
+            "zero": 0.008333333333333333,
+            "below_five": 0.034375
+          },
+          "4": {
+            "zero": 0.025,
+            "below_five": 0.08611111111111111
+          },
+          "5": {
+            "zero": 0.05555555555555555,
+            "below_five": 0.14583333333333334
+          }
+        },
+        "policy": {
+          "3_1.00": {
+            "training_items": 177,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.9072265625,
+            "fa": 0.6927083333333333,
+            "seconds": 0.39199002435038377,
+            "calls": 1.2897135416666663
+          },
+          "4_1.00": {
+            "training_items": 177,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.9072265625,
+            "fa": 0.6927083333333333,
+            "seconds": 0.39199002435038377,
+            "calls": 1.2897135416666663
+          },
+          "5_1.00": {
+            "training_items": 177,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.9072265625,
+            "fa": 0.6927083333333333,
+            "seconds": 0.39199002435038377,
+            "calls": 1.2897135416666663
+          },
+          "3_0.50": {
+            "training_items": 85,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.9040178571428572,
+            "fa": 0.6875000000000002,
+            "seconds": 0.3777861597641494,
+            "calls": 1.2455357142857144
+          },
+          "3_0.25": {
+            "training_items": 43,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.90625,
+            "fa": 0.6875,
+            "seconds": 0.4030050343523423,
+            "calls": 1.3125
+          }
+        }
+      },
+      {
+        "family": "MMLU",
+        "fold": 4,
+        "subset_support": {
+          "1": {
+            "zero": 0.0,
+            "below_five": 0.0
+          },
+          "2": {
+            "zero": 0.0,
+            "below_five": 0.005925925925925926
+          },
+          "3": {
+            "zero": 0.0,
+            "below_five": 0.03888888888888889
+          },
+          "4": {
+            "zero": 0.0,
+            "below_five": 0.09333333333333334
+          },
+          "5": {
+            "zero": 0.0,
+            "below_five": 0.15925925925925927
+          }
+        },
+        "policy": {
+          "3_1.00": {
+            "training_items": 180,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.9399700918607137,
+            "fa": 0.587511825922422,
+            "seconds": 0.37271032896447304,
+            "calls": 1.27299484915379
+          },
+          "4_1.00": {
+            "training_items": 180,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.9399700918607137,
+            "fa": 0.587511825922422,
+            "seconds": 0.37271032896447304,
+            "calls": 1.27299484915379
+          },
+          "5_1.00": {
+            "training_items": 180,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.9399700918607137,
+            "fa": 0.587511825922422,
+            "seconds": 0.37271032896447304,
+            "calls": 1.27299484915379
+          },
+          "3_0.50": {
+            "training_items": 91,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.9070967741935484,
+            "fa": 0.6028571428571429,
+            "seconds": 0.3348275457248092,
+            "calls": 1.2017777777777778
+          },
+          "3_0.25": {
+            "training_items": 45,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.9096774193548388,
+            "fa": 0.5,
+            "seconds": 0.3971346907503905,
+            "calls": 1.3377777777777788
+          }
+        }
+      },
+      {
+        "family": "CSQA",
+        "fold": 0,
+        "subset_support": {
+          "1": {
+            "zero": 0.0,
+            "below_five": 0.0
+          },
+          "2": {
+            "zero": 0.0,
+            "below_five": 0.0013605442176870747
+          },
+          "3": {
+            "zero": 0.0010204081632653062,
+            "below_five": 0.0336734693877551
+          },
+          "4": {
+            "zero": 0.014965986394557823,
+            "below_five": 0.10476190476190476
+          },
+          "5": {
+            "zero": 0.047619047619047616,
+            "below_five": 0.22448979591836735
+          }
+        },
+        "policy": {
+          "3_1.00": {
+            "training_items": 176,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.9035714285714284,
+            "fa": 0.47142857142857153,
+            "seconds": 0.3388379009420345,
+            "calls": 1.2071428571428566
+          },
+          "4_1.00": {
+            "training_items": 176,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.9035714285714284,
+            "fa": 0.47142857142857153,
+            "seconds": 0.3388379009420345,
+            "calls": 1.2071428571428566
+          },
+          "5_1.00": {
+            "training_items": 176,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.9035714285714284,
+            "fa": 0.47142857142857153,
+            "seconds": 0.3388379009420345,
+            "calls": 1.2071428571428566
+          },
+          "3_0.50": {
+            "training_items": 88,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.8928571428571432,
+            "fa": 0.5238095238095231,
+            "seconds": 0.307953416477164,
+            "calls": 1.1190476190476208
+          },
+          "3_0.25": {
+            "training_items": 45,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.8761904761904761,
+            "fa": 0.761904761904762,
+            "seconds": 0.5039480613246815,
+            "calls": 1.2857142857142863
+          }
+        }
+      },
+      {
+        "family": "CSQA",
+        "fold": 1,
+        "subset_support": {
+          "1": {
+            "zero": 0.0,
+            "below_five": 0.0
+          },
+          "2": {
+            "zero": 0.0,
+            "below_five": 0.0
+          },
+          "3": {
+            "zero": 0.0,
+            "below_five": 0.02625
+          },
+          "4": {
+            "zero": 0.008333333333333333,
+            "below_five": 0.12666666666666668
+          },
+          "5": {
+            "zero": 0.05,
+            "below_five": 0.24583333333333332
+          }
+        },
+        "policy": {
+          "3_1.00": {
+            "training_items": 185,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.868025078369906,
+            "fa": 0.43103448275862066,
+            "seconds": 0.37657506724221407,
+            "calls": 1.3077586206896552
+          },
+          "4_1.00": {
+            "training_items": 185,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.868025078369906,
+            "fa": 0.43103448275862066,
+            "seconds": 0.37657506724221407,
+            "calls": 1.3077586206896552
+          },
+          "5_1.00": {
+            "training_items": 185,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.868025078369906,
+            "fa": 0.43103448275862066,
+            "seconds": 0.37657506724221407,
+            "calls": 1.3077586206896552
+          },
+          "3_0.50": {
+            "training_items": 95,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.8636363636363636,
+            "fa": 0.3888888888888889,
+            "seconds": 0.4008615255996119,
+            "calls": 1.375
+          },
+          "3_0.25": {
+            "training_items": 49,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.8181818181818182,
+            "fa": 0.3888888888888889,
+            "seconds": 0.2654178155295085,
+            "calls": 1.0
+          }
+        }
+      },
+      {
+        "family": "CSQA",
+        "fold": 2,
+        "subset_support": {
+          "1": {
+            "zero": 0.0,
+            "below_five": 0.0
+          },
+          "2": {
+            "zero": 0.0,
+            "below_five": 0.0013333333333333333
+          },
+          "3": {
+            "zero": 0.002,
+            "below_five": 0.029
+          },
+          "4": {
+            "zero": 0.010666666666666666,
+            "below_five": 0.10533333333333333
+          },
+          "5": {
+            "zero": 0.023333333333333334,
+            "below_five": 0.22666666666666666
+          }
+        },
+        "policy": {
+          "3_1.00": {
+            "training_items": 175,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.9656019656019655,
+            "fa": 0.47853736089030185,
+            "seconds": 0.3329664589548986,
+            "calls": 1.178378378378378
+          },
+          "4_1.00": {
+            "training_items": 175,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.9656019656019655,
+            "fa": 0.47853736089030185,
+            "seconds": 0.3329664589548986,
+            "calls": 1.178378378378378
+          },
+          "5_1.00": {
+            "training_items": 175,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.9656019656019655,
+            "fa": 0.47853736089030185,
+            "seconds": 0.3329664589548986,
+            "calls": 1.178378378378378
+          },
+          "3_0.50": {
+            "training_items": 90,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.9487179487179487,
+            "fa": 0.3484162895927603,
+            "seconds": 0.3856638797920635,
+            "calls": 1.1184615384615393
+          },
+          "3_0.25": {
+            "training_items": 45,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.9393939393939394,
+            "fa": 0.23529411764705882,
+            "seconds": 0.2694236083840951,
+            "calls": 1.0
+          }
+        }
+      },
+      {
+        "family": "CSQA",
+        "fold": 3,
+        "subset_support": {
+          "1": {
+            "zero": 0.0,
+            "below_five": 0.0
+          },
+          "2": {
+            "zero": 0.0,
+            "below_five": 0.0
+          },
+          "3": {
+            "zero": 0.0,
+            "below_five": 0.019
+          },
+          "4": {
+            "zero": 0.0026666666666666666,
+            "below_five": 0.108
+          },
+          "5": {
+            "zero": 0.016666666666666666,
+            "below_five": 0.20666666666666667
+          }
+        },
+        "policy": {
+          "3_1.00": {
+            "training_items": 175,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.948087431693989,
+            "fa": 0.3325526932084311,
+            "seconds": 0.339185590030946,
+            "calls": 1.2006557377049176
+          },
+          "4_1.00": {
+            "training_items": 175,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.948087431693989,
+            "fa": 0.3325526932084311,
+            "seconds": 0.339185590030946,
+            "calls": 1.2006557377049176
+          },
+          "5_1.00": {
+            "training_items": 175,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.948087431693989,
+            "fa": 0.3325526932084311,
+            "seconds": 0.339185590030946,
+            "calls": 1.2006557377049176
+          },
+          "3_0.50": {
+            "training_items": 89,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.9513888888888888,
+            "fa": 0.3749999999999999,
+            "seconds": 0.3282272012168931,
+            "calls": 1.1700000000000004
+          },
+          "3_0.25": {
+            "training_items": 42,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.9444444444444444,
+            "fa": 0.2857142857142857,
+            "seconds": 0.3532498323591426,
+            "calls": 1.24
+          }
+        }
+      },
+      {
+        "family": "CSQA",
+        "fold": 4,
+        "subset_support": {
+          "1": {
+            "zero": 0.0,
+            "below_five": 0.0
+          },
+          "2": {
+            "zero": 0.0,
+            "below_five": 0.001851851851851852
+          },
+          "3": {
+            "zero": 0.001388888888888889,
+            "below_five": 0.013888888888888888
+          },
+          "4": {
+            "zero": 0.007407407407407408,
+            "below_five": 0.06296296296296296
+          },
+          "5": {
+            "zero": 0.018518518518518517,
+            "below_five": 0.1712962962962963
+          }
+        },
+        "policy": {
+          "3_1.00": {
+            "training_items": 189,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.9169372294372296,
+            "fa": 0.18885281385281386,
+            "seconds": 0.39359808469783897,
+            "calls": 1.3535353535353547
+          },
+          "4_1.00": {
+            "training_items": 189,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.9169372294372296,
+            "fa": 0.18885281385281386,
+            "seconds": 0.39359808469783897,
+            "calls": 1.3535353535353547
+          },
+          "5_1.00": {
+            "training_items": 189,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.9169372294372296,
+            "fa": 0.18885281385281386,
+            "seconds": 0.39359808469783897,
+            "calls": 1.3535353535353547
+          },
+          "3_0.50": {
+            "training_items": 97,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.9120370370370369,
+            "fa": 0.3796296296296295,
+            "seconds": 0.7413989511263891,
+            "calls": 1.4814814814814814
+          },
+          "3_0.25": {
+            "training_items": 52,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.9305555555555555,
+            "fa": 0.4166666666666667,
+            "seconds": 0.5080670304812007,
+            "calls": 1.259259259259259
+          }
+        }
+      },
+      {
+        "family": "TruthfulQA",
+        "fold": 0,
+        "subset_support": {
+          "1": {
+            "zero": 0.0,
+            "below_five": 0.0
+          },
+          "2": {
+            "zero": 0.0,
+            "below_five": 0.0018018018018018018
+          },
+          "3": {
+            "zero": 0.002702702702702703,
+            "below_five": 0.01756756756756757
+          },
+          "4": {
+            "zero": 0.010810810810810811,
+            "below_five": 0.06846846846846846
+          },
+          "5": {
+            "zero": 0.03153153153153153,
+            "below_five": 0.18018018018018017
+          }
+        },
+        "policy": {
+          "3_1.00": {
+            "training_items": 188,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.8618421052631576,
+            "fa": 0.27004048582995954,
+            "seconds": 0.7133634260659372,
+            "calls": 1.2938122332859168
+          },
+          "4_1.00": {
+            "training_items": 188,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.8618421052631576,
+            "fa": 0.27004048582995954,
+            "seconds": 0.7133634260659372,
+            "calls": 1.2938122332859168
+          },
+          "5_1.00": {
+            "training_items": 188,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.8618421052631576,
+            "fa": 0.27004048582995954,
+            "seconds": 0.7133634260659372,
+            "calls": 1.2938122332859168
+          },
+          "3_0.50": {
+            "training_items": 90,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.8214285714285715,
+            "fa": 0.23809523809523808,
+            "seconds": 0.7858748875319852,
+            "calls": 1.437580437580437
+          },
+          "3_0.25": {
+            "training_items": 46,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.8208333333333333,
+            "fa": 0.23076923076923078,
+            "seconds": 0.9586128767755989,
+            "calls": 1.2756756756756755
+          }
+        }
+      },
+      {
+        "family": "TruthfulQA",
+        "fold": 1,
+        "subset_support": {
+          "1": {
+            "zero": 0.0,
+            "below_five": 0.0
+          },
+          "2": {
+            "zero": 0.0,
+            "below_five": 0.0032520325203252032
+          },
+          "3": {
+            "zero": 0.012195121951219513,
+            "below_five": 0.026829268292682926
+          },
+          "4": {
+            "zero": 0.027642276422764227,
+            "below_five": 0.07967479674796749
+          },
+          "5": {
+            "zero": 0.056910569105691054,
+            "below_five": 0.15853658536585366
+          }
+        },
+        "policy": {
+          "3_1.00": {
+            "training_items": 184,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.893610324205225,
+            "fa": 0.4117766086604613,
+            "seconds": 0.9390495525098105,
+            "calls": 1.4512540592828023
+          },
+          "4_1.00": {
+            "training_items": 184,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.893610324205225,
+            "fa": 0.4117766086604613,
+            "seconds": 0.9390495525098105,
+            "calls": 1.4512540592828023
+          },
+          "5_1.00": {
+            "training_items": 184,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.893610324205225,
+            "fa": 0.4117766086604613,
+            "seconds": 0.9390495525098105,
+            "calls": 1.4512540592828023
+          },
+          "3_0.50": {
+            "training_items": 88,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.8409586056644877,
+            "fa": 0.28571428571428537,
+            "seconds": 0.927511377040285,
+            "calls": 1.48206599713056
+          },
+          "3_0.25": {
+            "training_items": 47,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.8518518518518519,
+            "fa": 0.2857142857142857,
+            "seconds": 1.096026119696567,
+            "calls": 1.5121951219512195
+          }
+        }
+      },
+      {
+        "family": "TruthfulQA",
+        "fold": 2,
+        "subset_support": {
+          "1": {
+            "zero": 0.0,
+            "below_five": 0.0
+          },
+          "2": {
+            "zero": 0.0,
+            "below_five": 0.0
+          },
+          "3": {
+            "zero": 0.0,
+            "below_five": 0.013333333333333334
+          },
+          "4": {
+            "zero": 0.005925925925925926,
+            "below_five": 0.1037037037037037
+          },
+          "5": {
+            "zero": 0.02962962962962963,
+            "below_five": 0.23703703703703705
+          }
+        },
+        "policy": {
+          "3_1.00": {
+            "training_items": 180,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.9930934515688952,
+            "fa": 0.5771854339385034,
+            "seconds": 0.6457532883340751,
+            "calls": 1.2522358647870249
+          },
+          "4_1.00": {
+            "training_items": 180,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.9930934515688952,
+            "fa": 0.5771854339385034,
+            "seconds": 0.6457532883340751,
+            "calls": 1.2522358647870249
+          },
+          "5_1.00": {
+            "training_items": 180,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.9930934515688952,
+            "fa": 0.5771854339385034,
+            "seconds": 0.6457532883340751,
+            "calls": 1.2522358647870249
+          },
+          "3_0.50": {
+            "training_items": 87,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.96875,
+            "fa": 0.676923076923077,
+            "seconds": 0.5425800820822931,
+            "calls": 1.3155555555555556
+          },
+          "3_0.25": {
+            "training_items": 44,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.9453125,
+            "fa": 0.5961538461538461,
+            "seconds": 0.5450645098980104,
+            "calls": 1.3888888888888888
+          }
+        }
+      },
+      {
+        "family": "TruthfulQA",
+        "fold": 3,
+        "subset_support": {
+          "1": {
+            "zero": 0.0,
+            "below_five": 0.0
+          },
+          "2": {
+            "zero": 0.0,
+            "below_five": 0.0
+          },
+          "3": {
+            "zero": 0.0,
+            "below_five": 0.008620689655172414
+          },
+          "4": {
+            "zero": 0.0,
+            "below_five": 0.040229885057471264
+          },
+          "5": {
+            "zero": 0.0,
+            "below_five": 0.14942528735632185
+          }
+        },
+        "policy": {
+          "3_1.00": {
+            "training_items": 167,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.9437933508729968,
+            "fa": 0.5823851664559629,
+            "seconds": 0.8688455736365356,
+            "calls": 1.417048113111586
+          },
+          "4_1.00": {
+            "training_items": 167,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.9437933508729968,
+            "fa": 0.5823851664559629,
+            "seconds": 0.8688455736365356,
+            "calls": 1.417048113111586
+          },
+          "5_1.00": {
+            "training_items": 167,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.9437933508729968,
+            "fa": 0.5823851664559629,
+            "seconds": 0.8688455736365356,
+            "calls": 1.417048113111586
+          },
+          "3_0.50": {
+            "training_items": 82,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.7567567567567568,
+            "fa": 0.5357142857142858,
+            "seconds": 0.2932400635467714,
+            "calls": 1.0
+          },
+          "3_0.25": {
+            "training_items": 40,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.7837837837837837,
+            "fa": 0.5873015873015872,
+            "seconds": 0.2932400635467714,
+            "calls": 1.0
+          }
+        }
+      },
+      {
+        "family": "TruthfulQA",
+        "fold": 4,
+        "subset_support": {
+          "1": {
+            "zero": 0.0,
+            "below_five": 0.0
+          },
+          "2": {
+            "zero": 0.0,
+            "below_five": 0.007575757575757576
+          },
+          "3": {
+            "zero": 0.006818181818181818,
+            "below_five": 0.03068181818181818
+          },
+          "4": {
+            "zero": 0.016666666666666666,
+            "below_five": 0.08484848484848485
+          },
+          "5": {
+            "zero": 0.030303030303030304,
+            "below_five": 0.1553030303030303
+          }
+        },
+        "policy": {
+          "3_1.00": {
+            "training_items": 181,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.9073446327683615,
+            "fa": 0.3462469733656174,
+            "seconds": 0.6395192082822632,
+            "calls": 1.2912172573189524
+          },
+          "4_1.00": {
+            "training_items": 181,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.9073446327683615,
+            "fa": 0.3462469733656174,
+            "seconds": 0.6395192082822632,
+            "calls": 1.2912172573189524
+          },
+          "5_1.00": {
+            "training_items": 181,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.9073446327683615,
+            "fa": 0.3462469733656174,
+            "seconds": 0.6395192082822632,
+            "calls": 1.2912172573189524
+          },
+          "3_0.50": {
+            "training_items": 88,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.9,
+            "fa": 0.4642857142857144,
+            "seconds": 0.3528309809414416,
+            "calls": 1.0
+          },
+          "3_0.25": {
+            "training_items": 46,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.8962962962962965,
+            "fa": 0.44444444444444503,
+            "seconds": 0.3528309809414416,
+            "calls": 1.0
+          }
+        }
+      },
+      {
+        "family": "GSM8K",
+        "fold": 0,
+        "subset_support": {
+          "1": {
+            "zero": 0.0,
+            "below_five": 0.0
+          },
+          "2": {
+            "zero": 0.0,
+            "below_five": 0.0064516129032258064
+          },
+          "3": {
+            "zero": 0.0,
+            "below_five": 0.027419354838709678
+          },
+          "4": {
+            "zero": 0.0,
+            "below_five": 0.07311827956989247
+          },
+          "5": {
+            "zero": 0.0,
+            "below_five": 0.15591397849462366
+          }
+        },
+        "policy": {
+          "3_1.00": {
+            "training_items": 194,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.76,
+            "fa": 0.16666666666666666,
+            "seconds": 1.2944899384127628,
+            "calls": 1.5806451612903225
+          },
+          "4_1.00": {
+            "training_items": 194,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.76,
+            "fa": 0.16666666666666666,
+            "seconds": 1.2944899384127628,
+            "calls": 1.5806451612903225
+          },
+          "5_1.00": {
+            "training_items": 194,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.76,
+            "fa": 0.16666666666666666,
+            "seconds": 1.2944899384127628,
+            "calls": 1.5806451612903225
+          },
+          "3_0.50": {
+            "training_items": 97,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.76,
+            "fa": 0.16666666666666666,
+            "seconds": 1.2944899384127628,
+            "calls": 1.5806451612903225
+          },
+          "3_0.25": {
+            "training_items": 48,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.76,
+            "fa": 0.16666666666666666,
+            "seconds": 1.2944899384127628,
+            "calls": 1.5806451612903225
+          }
+        }
+      },
+      {
+        "family": "GSM8K",
+        "fold": 1,
+        "subset_support": {
+          "1": {
+            "zero": 0.0,
+            "below_five": 0.0
+          },
+          "2": {
+            "zero": 0.0031007751937984496,
+            "below_five": 0.015503875968992248
+          },
+          "3": {
+            "zero": 0.009302325581395349,
+            "below_five": 0.053488372093023255
+          },
+          "4": {
+            "zero": 0.018604651162790697,
+            "below_five": 0.11937984496124031
+          },
+          "5": {
+            "zero": 0.031007751937984496,
+            "below_five": 0.2131782945736434
+          }
+        },
+        "policy": {
+          "3_1.00": {
+            "training_items": 182,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.8,
+            "fa": 0.23076923076923078,
+            "seconds": 1.2565249112802883,
+            "calls": 1.5813953488372092
+          },
+          "4_1.00": {
+            "training_items": 182,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.8,
+            "fa": 0.23076923076923078,
+            "seconds": 1.2565249112802883,
+            "calls": 1.5813953488372092
+          },
+          "5_1.00": {
+            "training_items": 182,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.8,
+            "fa": 0.23076923076923078,
+            "seconds": 1.2565249112802883,
+            "calls": 1.5813953488372092
+          },
+          "3_0.50": {
+            "training_items": 91,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.8,
+            "fa": 0.23076923076923078,
+            "seconds": 1.2565249112802883,
+            "calls": 1.5813953488372092
+          },
+          "3_0.25": {
+            "training_items": 46,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.8,
+            "fa": 0.23076923076923078,
+            "seconds": 1.2565249112802883,
+            "calls": 1.5813953488372092
+          }
+        }
+      },
+      {
+        "family": "GSM8K",
+        "fold": 2,
+        "subset_support": {
+          "1": {
+            "zero": 0.0,
+            "below_five": 0.0
+          },
+          "2": {
+            "zero": 0.0013333333333333333,
+            "below_five": 0.005333333333333333
+          },
+          "3": {
+            "zero": 0.005,
+            "below_five": 0.022
+          },
+          "4": {
+            "zero": 0.012,
+            "below_five": 0.06
+          },
+          "5": {
+            "zero": 0.023333333333333334,
+            "below_five": 0.12
+          }
+        },
+        "policy": {
+          "3_1.00": {
+            "training_items": 175,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.7575757575757576,
+            "fa": 0.17647058823529413,
+            "seconds": 1.4299534916644916,
+            "calls": 1.7
+          },
+          "4_1.00": {
+            "training_items": 175,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.7575757575757576,
+            "fa": 0.17647058823529413,
+            "seconds": 1.4299534916644916,
+            "calls": 1.7
+          },
+          "5_1.00": {
+            "training_items": 175,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.7575757575757576,
+            "fa": 0.17647058823529413,
+            "seconds": 1.4299534916644916,
+            "calls": 1.7
+          },
+          "3_0.50": {
+            "training_items": 88,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.7575757575757576,
+            "fa": 0.17647058823529413,
+            "seconds": 1.4299534916644916,
+            "calls": 1.7
+          },
+          "3_0.25": {
+            "training_items": 44,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.7575757575757576,
+            "fa": 0.17647058823529413,
+            "seconds": 1.4299534916644916,
+            "calls": 1.7
+          }
+        }
+      },
+      {
+        "family": "GSM8K",
+        "fold": 3,
+        "subset_support": {
+          "1": {
+            "zero": 0.0,
+            "below_five": 0.0
+          },
+          "2": {
+            "zero": 0.0,
+            "below_five": 0.0
+          },
+          "3": {
+            "zero": 0.0,
+            "below_five": 0.004081632653061225
+          },
+          "4": {
+            "zero": 0.0013605442176870747,
+            "below_five": 0.02040816326530612
+          },
+          "5": {
+            "zero": 0.006802721088435374,
+            "below_five": 0.061224489795918366
+          }
+        },
+        "policy": {
+          "3_1.00": {
+            "training_items": 176,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.6428571428571429,
+            "fa": 0.23809523809523808,
+            "seconds": 1.6475662072711834,
+            "calls": 1.816326530612245
+          },
+          "4_1.00": {
+            "training_items": 176,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.6428571428571429,
+            "fa": 0.23809523809523808,
+            "seconds": 1.6475662072711834,
+            "calls": 1.816326530612245
+          },
+          "5_1.00": {
+            "training_items": 176,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.6428571428571429,
+            "fa": 0.23809523809523808,
+            "seconds": 1.6475662072711834,
+            "calls": 1.816326530612245
+          },
+          "3_0.50": {
+            "training_items": 88,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.6428571428571429,
+            "fa": 0.23809523809523808,
+            "seconds": 1.6475662072711834,
+            "calls": 1.816326530612245
+          },
+          "3_0.25": {
+            "training_items": 44,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.6428571428571429,
+            "fa": 0.23809523809523808,
+            "seconds": 1.6475662072711834,
+            "calls": 1.816326530612245
+          }
+        }
+      },
+      {
+        "family": "GSM8K",
+        "fold": 4,
+        "subset_support": {
+          "1": {
+            "zero": 0.0,
+            "below_five": 0.0
+          },
+          "2": {
+            "zero": 0.0038461538461538464,
+            "below_five": 0.016666666666666666
+          },
+          "3": {
+            "zero": 0.011538461538461539,
+            "below_five": 0.047115384615384615
+          },
+          "4": {
+            "zero": 0.023076923076923078,
+            "below_five": 0.08846153846153847
+          },
+          "5": {
+            "zero": 0.038461538461538464,
+            "below_five": 0.13782051282051283
+          }
+        },
+        "policy": {
+          "3_1.00": {
+            "training_items": 173,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.6176470588235294,
+            "fa": 0.2222222222222222,
+            "seconds": 1.6197699615060208,
+            "calls": 1.8269230769230769
+          },
+          "4_1.00": {
+            "training_items": 173,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.6176470588235294,
+            "fa": 0.2222222222222222,
+            "seconds": 1.6197699615060208,
+            "calls": 1.8269230769230769
+          },
+          "5_1.00": {
+            "training_items": 173,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.6176470588235294,
+            "fa": 0.2222222222222222,
+            "seconds": 1.6197699615060208,
+            "calls": 1.8269230769230769
+          },
+          "3_0.50": {
+            "training_items": 86,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.6176470588235294,
+            "fa": 0.2222222222222222,
+            "seconds": 1.6197699615060208,
+            "calls": 1.8269230769230769
+          },
+          "3_0.25": {
+            "training_items": 43,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.6176470588235294,
+            "fa": 0.2222222222222222,
+            "seconds": 1.6197699615060208,
+            "calls": 1.8269230769230769
+          }
+        }
+      },
+      {
+        "family": "MBPP",
+        "fold": 0,
+        "subset_support": {
+          "1": {
+            "zero": 0.0,
+            "below_five": 0.0
+          },
+          "2": {
+            "zero": 0.0,
+            "below_five": 0.005555555555555556
+          },
+          "3": {
+            "zero": 0.003125,
+            "below_five": 0.019791666666666666
+          },
+          "4": {
+            "zero": 0.011111111111111112,
+            "below_five": 0.044444444444444446
+          },
+          "5": {
+            "zero": 0.024305555555555556,
+            "below_five": 0.0763888888888889
+          }
+        },
+        "policy": {
+          "3_1.00": {
+            "training_items": 177,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.8576470588235295,
+            "fa": 0.37999999999999995,
+            "seconds": 1.0281587388014308,
+            "calls": 1.9416666666666664
+          },
+          "4_1.00": {
+            "training_items": 177,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.8363970588235295,
+            "fa": 0.3422619047619048,
+            "seconds": 1.0157320004876362,
+            "calls": 2.0520833333333344
+          },
+          "5_1.00": {
+            "training_items": 177,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.8371040723981901,
+            "fa": 0.33882783882783896,
+            "seconds": 1.0236829605630628,
+            "calls": 2.0507478632478633
+          },
+          "3_0.50": {
+            "training_items": 88,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.9227941176470592,
+            "fa": 0.7410714285714286,
+            "seconds": 0.6216365439340746,
+            "calls": 1.6979166666666685
+          },
+          "3_0.25": {
+            "training_items": 44,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.8125,
+            "fa": 0.7351190476190477,
+            "seconds": 0.22092286368196157,
+            "calls": 1.0
+          }
+        }
+      },
+      {
+        "family": "MBPP",
+        "fold": 1,
+        "subset_support": {
+          "1": {
+            "zero": 0.0,
+            "below_five": 0.0
+          },
+          "2": {
+            "zero": 0.0,
+            "below_five": 0.00425531914893617
+          },
+          "3": {
+            "zero": 0.0,
+            "below_five": 0.03297872340425532
+          },
+          "4": {
+            "zero": 0.0028368794326241137,
+            "below_five": 0.07659574468085106
+          },
+          "5": {
+            "zero": 0.014184397163120567,
+            "below_five": 0.12056737588652482
+          }
+        },
+        "policy": {
+          "3_1.00": {
+            "training_items": 178,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.8181818181818182,
+            "fa": 0.2857142857142857,
+            "seconds": 1.151048787616867,
+            "calls": 1.5957446808510638
+          },
+          "4_1.00": {
+            "training_items": 178,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.7666666666666667,
+            "fa": 0.21190476190476196,
+            "seconds": 0.9479751397817603,
+            "calls": 2.0829787234042563
+          },
+          "5_1.00": {
+            "training_items": 178,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.7575757575757576,
+            "fa": 0.21428571428571427,
+            "seconds": 0.9410399706697373,
+            "calls": 2.1702127659574475
+          },
+          "3_0.50": {
+            "training_items": 90,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.7878787878787878,
+            "fa": 0.28571428571428564,
+            "seconds": 0.8649796783686319,
+            "calls": 2.095744680851064
+          },
+          "3_0.25": {
+            "training_items": 44,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.7272727272727273,
+            "fa": 0.35714285714285715,
+            "seconds": 0.26869316735463417,
+            "calls": 1.0
+          }
+        }
+      },
+      {
+        "family": "MBPP",
+        "fold": 2,
+        "subset_support": {
+          "1": {
+            "zero": 0.0,
+            "below_five": 0.0
+          },
+          "2": {
+            "zero": 0.0,
+            "below_five": 0.008333333333333333
+          },
+          "3": {
+            "zero": 0.00125,
+            "below_five": 0.02875
+          },
+          "4": {
+            "zero": 0.005,
+            "below_five": 0.065
+          },
+          "5": {
+            "zero": 0.020833333333333332,
+            "below_five": 0.13333333333333333
+          }
+        },
+        "policy": {
+          "3_1.00": {
+            "training_items": 185,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.7916666666666667,
+            "fa": 0.4285714285714282,
+            "seconds": 1.1484400406208213,
+            "calls": 2.0124999999999993
+          },
+          "4_1.00": {
+            "training_items": 185,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.8064516129032259,
+            "fa": 0.41935483870967716,
+            "seconds": 1.1638959909367737,
+            "calls": 2.2237903225806464
+          },
+          "5_1.00": {
+            "training_items": 185,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.8064516129032259,
+            "fa": 0.41935483870967716,
+            "seconds": 1.1563024469357435,
+            "calls": 2.2625000000000015
+          },
+          "3_0.50": {
+            "training_items": 94,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.8076923076923077,
+            "fa": 0.35714285714285715,
+            "seconds": 1.1540925379435065,
+            "calls": 1.6
+          },
+          "3_0.25": {
+            "training_items": 46,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.8846153846153846,
+            "fa": 0.5,
+            "seconds": 1.080118135077646,
+            "calls": 2.2
+          }
+        }
+      },
+      {
+        "family": "MBPP",
+        "fold": 3,
+        "subset_support": {
+          "1": {
+            "zero": 0.0,
+            "below_five": 0.0
+          },
+          "2": {
+            "zero": 0.0,
+            "below_five": 0.021768707482993196
+          },
+          "3": {
+            "zero": 0.00510204081632653,
+            "below_five": 0.06020408163265306
+          },
+          "4": {
+            "zero": 0.01904761904761905,
+            "below_five": 0.11020408163265306
+          },
+          "5": {
+            "zero": 0.05102040816326531,
+            "below_five": 0.16666666666666666
+          }
+        },
+        "policy": {
+          "3_1.00": {
+            "training_items": 176,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.8125,
+            "fa": 0.4117647058823529,
+            "seconds": 1.1357808519126278,
+            "calls": 1.5918367346938775
+          },
+          "4_1.00": {
+            "training_items": 176,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.8125,
+            "fa": 0.4117647058823529,
+            "seconds": 1.1357808519126278,
+            "calls": 1.5918367346938775
+          },
+          "5_1.00": {
+            "training_items": 176,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.8125,
+            "fa": 0.4117647058823529,
+            "seconds": 1.1357808519126278,
+            "calls": 1.5918367346938775
+          },
+          "3_0.50": {
+            "training_items": 87,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.6448863636363635,
+            "fa": 0.37967914438502676,
+            "seconds": 0.9747554291111419,
+            "calls": 2.15769944341373
+          },
+          "3_0.25": {
+            "training_items": 44,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.7260416666666667,
+            "fa": 0.3215686274509804,
+            "seconds": 0.7994161747383323,
+            "calls": 1.7918367346938777
+          }
+        }
+      },
+      {
+        "family": "MBPP",
+        "fold": 4,
+        "subset_support": {
+          "1": {
+            "zero": 0.0,
+            "below_five": 0.0
+          },
+          "2": {
+            "zero": 0.0,
+            "below_five": 0.0032520325203252032
+          },
+          "3": {
+            "zero": 0.0012195121951219512,
+            "below_five": 0.024390243902439025
+          },
+          "4": {
+            "zero": 0.008130081300813009,
+            "below_five": 0.06341463414634146
+          },
+          "5": {
+            "zero": 0.028455284552845527,
+            "below_five": 0.12601626016260162
+          }
+        },
+        "policy": {
+          "3_1.00": {
+            "training_items": 184,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.72,
+            "fa": 0.375,
+            "seconds": 1.1006580597107731,
+            "calls": 1.5853658536585367
+          },
+          "4_1.00": {
+            "training_items": 184,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.7434482758620689,
+            "fa": 0.4364224137931035,
+            "seconds": 0.8514267751125377,
+            "calls": 2.0748528174936913
+          },
+          "5_1.00": {
+            "training_items": 184,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.7434482758620689,
+            "fa": 0.4364224137931035,
+            "seconds": 0.8409715056673152,
+            "calls": 2.0857863751051293
+          },
+          "3_0.50": {
+            "training_items": 93,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.7033333333333335,
+            "fa": 0.4088541666666667,
+            "seconds": 0.8579853334995567,
+            "calls": 2.109756097560975
+          },
+          "3_0.25": {
+            "training_items": 46,
+            "fallback": 0.0,
+            "unsupported": 0.0,
+            "zero_mass_supported": 0.0,
+            "catch": 0.7466666666666666,
+            "fa": 0.4375,
+            "seconds": 0.7337297613266855,
+            "calls": 1.9105691056910572
+          }
+        }
+      }
+    ]
+  },
+  "parse_failure_stress": {
+    "5/0.00/immediate/accept": {
+      "catch": 0.6007017543859648,
+      "false_alarm": 0.2509523809523809,
+      "seconds": 1.4369152071879776
+    },
+    "5/0.00/immediate/reject": {
+      "catch": 0.6007017543859648,
+      "false_alarm": 0.2509523809523809,
+      "seconds": 1.4369152071879776
+    },
+    "5/0.00/retry/accept": {
+      "catch": 0.6007017543859648,
+      "false_alarm": 0.2509523809523809,
+      "seconds": 1.4369152071879776
+    },
+    "5/0.00/retry/reject": {
+      "catch": 0.6007017543859648,
+      "false_alarm": 0.2509523809523809,
+      "seconds": 1.4369152071879776
+    },
+    "5/0.01/immediate/accept": {
+      "catch": 0.5999477208646616,
+      "false_alarm": 0.25026692708333337,
+      "seconds": 1.4369152071879776
+    },
+    "5/0.01/immediate/reject": {
+      "catch": 0.6013937186716792,
+      "false_alarm": 0.2512872023809524,
+      "seconds": 1.4369152071879776
+    },
+    "5/0.01/retry/accept": {
+      "catch": 0.600640272556391,
+      "false_alarm": 0.2507049851190476,
+      "seconds": 1.4495653069117853
+    },
+    "5/0.01/retry/reject": {
+      "catch": 0.6006699365601503,
+      "false_alarm": 0.25071986607142854,
+      "seconds": 1.4495653069117853
+    },
+    "5/0.05/immediate/accept": {
+      "catch": 0.5962581257832079,
+      "false_alarm": 0.24769717261904764,
+      "seconds": 1.4369152071879776
+    },
+    "5/0.05/immediate/reject": {
+      "catch": 0.6045708999060151,
+      "false_alarm": 0.2535946800595238,
+      "seconds": 1.4369152071879776
+    },
+    "5/0.05/retry/accept": {
+      "catch": 0.6005422736528823,
+      "false_alarm": 0.24986049107142858,
+      "seconds": 1.5002443738249431
+    },
+    "5/0.05/retry/reject": {
+      "catch": 0.6008785635964912,
+      "false_alarm": 0.2500911458333333,
+      "seconds": 1.5002443738249431
+    },
+    "25/0.00/immediate/accept": {
+      "catch": 0.5978947368421054,
+      "false_alarm": 0.2509523809523809,
+      "seconds": 6.5041001424245275
+    },
+    "25/0.00/immediate/reject": {
+      "catch": 0.5978947368421054,
+      "false_alarm": 0.2509523809523809,
+      "seconds": 6.5041001424245275
+    },
+    "25/0.00/retry/accept": {
+      "catch": 0.5978947368421054,
+      "false_alarm": 0.2509523809523809,
+      "seconds": 6.5041001424245275
+    },
+    "25/0.00/retry/reject": {
+      "catch": 0.5978947368421054,
+      "false_alarm": 0.2509523809523809,
+      "seconds": 6.5041001424245275
+    },
+    "25/0.01/immediate/accept": {
+      "catch": 0.5974278469611528,
+      "false_alarm": 0.25023437499999995,
+      "seconds": 6.5041001424245275
+    },
+    "25/0.01/immediate/reject": {
+      "catch": 0.5979593515037595,
+      "false_alarm": 0.2509784226190476,
+      "seconds": 6.5041001424245275
+    },
+    "25/0.01/retry/accept": {
+      "catch": 0.597712347274436,
+      "false_alarm": 0.25064732142857143,
+      "seconds": 6.567367592952501
+    },
+    "25/0.01/retry/reject": {
+      "catch": 0.5977216478696742,
+      "false_alarm": 0.25065848214285713,
+      "seconds": 6.567367592952501
+    },
+    "25/0.05/immediate/accept": {
+      "catch": 0.5954393796992481,
+      "false_alarm": 0.24811383928571432,
+      "seconds": 6.5041001424245275
+    },
+    "25/0.05/immediate/reject": {
+      "catch": 0.5989844729010025,
+      "false_alarm": 0.25158854166666667,
+      "seconds": 6.5041001424245275
+    },
+    "25/0.05/retry/accept": {
+      "catch": 0.5972452615914786,
+      "false_alarm": 0.24992559523809524,
+      "seconds": 6.820835877890674
+    },
+    "25/0.05/retry/reject": {
+      "catch": 0.5974198190789474,
+      "false_alarm": 0.2501041666666666,
+      "seconds": 6.820835877890674
+    }
+  }
+}

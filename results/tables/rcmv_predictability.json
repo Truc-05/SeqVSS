@@ -1,0 +1,464 @@
+{
+  "or:0.5": {
+    "GSM8K": {
+      "utility": {
+        "stop": 0.3466666666666667,
+        "static_accept_first": 0.5279329395841024,
+        "direct_history": 0.5279329395841024,
+        "direct_text": 0.5166666666666667,
+        "oracle": 0.9266666666666666
+      },
+      "mean_calls": {
+        "stop": 1.0,
+        "static_accept_first": 1.5,
+        "direct_history": 1.5,
+        "direct_text": 1.5,
+        "oracle": 1.3866666666666667
+      },
+      "qwen_anchored_oracle_at_0.20_fa_cap": null
+    },
+    "MBPP": {
+      "utility": {
+        "stop": 0.46,
+        "static_accept_first": 0.6136304962598067,
+        "direct_history": 0.6136304962598067,
+        "direct_text": 0.56,
+        "oracle": 0.8733333333333334
+      },
+      "mean_calls": {
+        "stop": 1.0,
+        "static_accept_first": 1.5,
+        "direct_history": 1.5,
+        "direct_text": 1.5,
+        "oracle": 1.2755555555555556
+      },
+      "qwen_anchored_oracle_at_0.20_fa_cap": null
+    },
+    "macro": {
+      "utility": {
+        "stop": 0.4033333333333333,
+        "static_accept_first": 0.5707817179219545,
+        "direct_history": 0.5707817179219545,
+        "direct_text": 0.5383333333333333,
+        "oracle": 0.9
+      },
+      "contrasts": {
+        "direct_text_minus_direct_history": {
+          "difference": -0.032448384588621204,
+          "ci95": [
+            -0.07417108951140267,
+            0.0074027123489612545
+          ]
+        },
+        "direct_text_minus_static_accept_first": {
+          "difference": -0.032448384588621204,
+          "ci95": [
+            -0.07417108951140267,
+            0.0074027123489612545
+          ]
+        },
+        "direct_history_minus_static_accept_first": {
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "oracle_minus_stop": {
+          "difference": 0.4966666666666667,
+          "ci95": [
+            0.4407440238163653,
+            0.5523118754001771
+          ]
+        }
+      }
+    }
+  },
+  "or:1.0": {
+    "GSM8K": {
+      "utility": {
+        "stop": 0.30666666666666664,
+        "static_accept_first": 0.44088970714900955,
+        "direct_history": 0.44088970714900955,
+        "direct_text": 0.43999999999999995,
+        "oracle": 0.8866666666666667
+      },
+      "mean_calls": {
+        "stop": 1.0,
+        "static_accept_first": 1.5,
+        "direct_history": 1.5,
+        "direct_text": 1.5,
+        "oracle": 1.3866666666666667
+      },
+      "qwen_anchored_oracle_at_0.20_fa_cap": {
+        "catch_on_feasible_folds": 0.9666666666666663,
+        "infeasible_folds": 0
+      }
+    },
+    "MBPP": {
+      "utility": {
+        "stop": 0.38,
+        "static_accept_first": 0.45403826856413065,
+        "direct_history": 0.45403826856413065,
+        "direct_text": 0.3533333333333333,
+        "oracle": 0.7933333333333333
+      },
+      "mean_calls": {
+        "stop": 1.0,
+        "static_accept_first": 1.5,
+        "direct_history": 1.5,
+        "direct_text": 1.5,
+        "oracle": 1.2755555555555556
+      },
+      "qwen_anchored_oracle_at_0.20_fa_cap": {
+        "catch_on_feasible_folds": 0.9696969696969694,
+        "infeasible_folds": 2
+      }
+    },
+    "macro": {
+      "utility": {
+        "stop": 0.3433333333333333,
+        "static_accept_first": 0.4474639878565701,
+        "direct_history": 0.4474639878565701,
+        "direct_text": 0.3966666666666666,
+        "oracle": 0.8400000000000001
+      },
+      "contrasts": {
+        "direct_text_minus_direct_history": {
+          "difference": -0.05079732118990349,
+          "ci95": [
+            -0.0934976349596051,
+            -0.009404201961697079
+          ]
+        },
+        "direct_text_minus_static_accept_first": {
+          "difference": -0.05079732118990349,
+          "ci95": [
+            -0.0934976349596051,
+            -0.009404201961697079
+          ]
+        },
+        "direct_history_minus_static_accept_first": {
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "oracle_minus_stop": {
+          "difference": 0.49666666666666676,
+          "ci95": [
+            0.441122559830107,
+            0.5521418322664203
+          ]
+        }
+      }
+    }
+  },
+  "or:2.0": {
+    "GSM8K": {
+      "utility": {
+        "stop": 0.22666666666666666,
+        "static_accept_first": 0.26680324227882374,
+        "direct_history": 0.26680324227882374,
+        "direct_text": 0.21333333333333326,
+        "oracle": 0.8066666666666666
+      },
+      "mean_calls": {
+        "stop": 1.0,
+        "static_accept_first": 1.5,
+        "direct_history": 1.5,
+        "direct_text": 1.5,
+        "oracle": 1.3866666666666667
+      },
+      "qwen_anchored_oracle_at_0.20_fa_cap": null
+    },
+    "MBPP": {
+      "utility": {
+        "stop": 0.22000000000000003,
+        "static_accept_first": 0.237190293742018,
+        "direct_history": 0.237190293742018,
+        "direct_text": 0.14,
+        "oracle": 0.6333333333333333
+      },
+      "mean_calls": {
+        "stop": 1.0,
+        "static_accept_first": 1.5,
+        "direct_history": 1.5,
+        "direct_text": 1.5,
+        "oracle": 1.2755555555555556
+      },
+      "qwen_anchored_oracle_at_0.20_fa_cap": null
+    },
+    "macro": {
+      "utility": {
+        "stop": 0.22333333333333333,
+        "static_accept_first": 0.25199676801042087,
+        "direct_history": 0.25199676801042087,
+        "direct_text": 0.17666666666666664,
+        "oracle": 0.72
+      },
+      "contrasts": {
+        "direct_text_minus_direct_history": {
+          "difference": -0.07533010134375423,
+          "ci95": [
+            -0.1554177304425952,
+            -0.0014365129227190809
+          ]
+        },
+        "direct_text_minus_static_accept_first": {
+          "difference": -0.07533010134375423,
+          "ci95": [
+            -0.1554177304425952,
+            -0.0014365129227190809
+          ]
+        },
+        "direct_history_minus_static_accept_first": {
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "oracle_minus_stop": {
+          "difference": 0.49666666666666665,
+          "ci95": [
+            0.43972802624372054,
+            0.5538451744334097
+          ]
+        }
+      }
+    }
+  },
+  "bayes:0.5": {
+    "GSM8K": {
+      "utility": {
+        "stop": 0.5,
+        "static_accept_first": 0.5742950289159592,
+        "direct_history": 0.5742950289159592,
+        "direct_text": 0.5833333333333333,
+        "oracle": 0.8933333333333333
+      },
+      "mean_calls": {
+        "stop": 1.0,
+        "static_accept_first": 1.5,
+        "direct_history": 1.5,
+        "direct_text": 1.5,
+        "oracle": 1.2622222222222224
+      },
+      "qwen_anchored_oracle_at_0.20_fa_cap": null
+    },
+    "MBPP": {
+      "utility": {
+        "stop": 0.5,
+        "static_accept_first": 0.6197707991242474,
+        "direct_history": 0.6197707991242474,
+        "direct_text": 0.6466666666666666,
+        "oracle": 0.8666666666666667
+      },
+      "mean_calls": {
+        "stop": 1.0,
+        "static_accept_first": 1.5,
+        "direct_history": 1.5,
+        "direct_text": 1.5,
+        "oracle": 1.2444444444444445
+      },
+      "qwen_anchored_oracle_at_0.20_fa_cap": null
+    },
+    "macro": {
+      "utility": {
+        "stop": 0.5,
+        "static_accept_first": 0.5970329140201033,
+        "direct_history": 0.5970329140201033,
+        "direct_text": 0.615,
+        "oracle": 0.88
+      },
+      "contrasts": {
+        "direct_text_minus_direct_history": {
+          "difference": 0.017967085979896713,
+          "ci95": [
+            -0.021510263878484287,
+            0.05820899340454941
+          ]
+        },
+        "direct_text_minus_static_accept_first": {
+          "difference": 0.017967085979896713,
+          "ci95": [
+            -0.021510263878484287,
+            0.05820899340454941
+          ]
+        },
+        "direct_history_minus_static_accept_first": {
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "oracle_minus_stop": {
+          "difference": 0.38,
+          "ci95": [
+            0.3445954380709499,
+            0.41287911783338616
+          ]
+        }
+      }
+    }
+  },
+  "bayes:1.0": {
+    "GSM8K": {
+      "utility": {
+        "stop": 0.30666666666666664,
+        "static_accept_first": 0.44088970714900955,
+        "direct_history": 0.44088970714900955,
+        "direct_text": 0.4666666666666666,
+        "oracle": 0.6333333333333334
+      },
+      "mean_calls": {
+        "stop": 1.0,
+        "static_accept_first": 1.5,
+        "direct_history": 1.5,
+        "direct_text": 1.5,
+        "oracle": 1.2177777777777778
+      },
+      "qwen_anchored_oracle_at_0.20_fa_cap": {
+        "catch_on_feasible_folds": 0.7133333333333333,
+        "infeasible_folds": 0
+      }
+    },
+    "MBPP": {
+      "utility": {
+        "stop": 0.38,
+        "static_accept_first": 0.45403826856413065,
+        "direct_history": 0.45403826856413065,
+        "direct_text": 0.35666666666666663,
+        "oracle": 0.6866666666666668
+      },
+      "mean_calls": {
+        "stop": 1.0,
+        "static_accept_first": 1.5,
+        "direct_history": 1.5,
+        "direct_text": 1.5,
+        "oracle": 1.2
+      },
+      "qwen_anchored_oracle_at_0.20_fa_cap": {
+        "catch_on_feasible_folds": 0.8686868686868685,
+        "infeasible_folds": 2
+      }
+    },
+    "macro": {
+      "utility": {
+        "stop": 0.3433333333333333,
+        "static_accept_first": 0.4474639878565701,
+        "direct_history": 0.4474639878565701,
+        "direct_text": 0.4116666666666666,
+        "oracle": 0.6600000000000001
+      },
+      "contrasts": {
+        "direct_text_minus_direct_history": {
+          "difference": -0.035797321189903475,
+          "ci95": [
+            -0.07266978949123973,
+            0.0014944473648146874
+          ]
+        },
+        "direct_text_minus_static_accept_first": {
+          "difference": -0.035797321189903475,
+          "ci95": [
+            -0.07266978949123973,
+            0.0014944473648146874
+          ]
+        },
+        "direct_history_minus_static_accept_first": {
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "oracle_minus_stop": {
+          "difference": 0.3166666666666668,
+          "ci95": [
+            0.264512096145038,
+            0.37345813245058623
+          ]
+        }
+      }
+    }
+  },
+  "bayes:2.0": {
+    "GSM8K": {
+      "utility": {
+        "stop": 0.22666666666666666,
+        "static_accept_first": 0.2525175279931094,
+        "direct_history": 0.2525175279931094,
+        "direct_text": 0.2833333333333333,
+        "oracle": 0.5533333333333333
+      },
+      "mean_calls": {
+        "stop": 1.0,
+        "static_accept_first": 1.5,
+        "direct_history": 1.5,
+        "direct_text": 1.5,
+        "oracle": 1.2177777777777778
+      },
+      "qwen_anchored_oracle_at_0.20_fa_cap": null
+    },
+    "MBPP": {
+      "utility": {
+        "stop": 0.22000000000000003,
+        "static_accept_first": 0.22000000000000003,
+        "direct_history": 0.2,
+        "direct_text": 0.19333333333333336,
+        "oracle": 0.3
+      },
+      "mean_calls": {
+        "stop": 1.0,
+        "static_accept_first": 1.5,
+        "direct_history": 1.5,
+        "direct_text": 1.5,
+        "oracle": 1.0266666666666666
+      },
+      "qwen_anchored_oracle_at_0.20_fa_cap": null
+    },
+    "macro": {
+      "utility": {
+        "stop": 0.22333333333333333,
+        "static_accept_first": 0.2362587639965547,
+        "direct_history": 0.2262587639965547,
+        "direct_text": 0.23833333333333334,
+        "oracle": 0.42666666666666664
+      },
+      "contrasts": {
+        "direct_text_minus_direct_history": {
+          "difference": 0.01207456933677864,
+          "ci95": [
+            -0.04591254482318768,
+            0.06697975871717331
+          ]
+        },
+        "direct_text_minus_static_accept_first": {
+          "difference": 0.002074569336778631,
+          "ci95": [
+            -0.059971790491622344,
+            0.06738698875083722
+          ]
+        },
+        "direct_history_minus_static_accept_first": {
+          "difference": -0.010000000000000009,
+          "ci95": [
+            -0.03727255576052323,
+            0.024862595003779103
+          ]
+        },
+        "oracle_minus_stop": {
+          "difference": 0.2033333333333333,
+          "ci95": [
+            0.1527478676106725,
+            0.2627769359028587
+          ]
+        }
+      }
+    }
+  }
+}

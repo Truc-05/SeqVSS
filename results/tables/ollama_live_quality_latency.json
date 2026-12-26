@@ -1,0 +1,380 @@
+{
+  "families": {
+    "GSM8K": {
+      "pairs": 28,
+      "valid_pairs": 28,
+      "test_labels": [
+        14,
+        14
+      ],
+      "different_eager_vs_reference_verdicts": 0,
+      "skipped_second_calls": 0,
+      "wall_savings_with_same_call_count": 0.19337968300429306,
+      "policies": {
+        "eager_or": {
+          "end_to_end_seconds": 1.6516179405152798,
+          "calls": 2.0,
+          "catch": 0.14285714285714285,
+          "false_alarm": 0.0
+        },
+        "reference": {
+          "end_to_end_seconds": 1.4582382575109867,
+          "calls": 2.0,
+          "catch": 0.14285714285714285,
+          "false_alarm": 0.0
+        },
+        "best_fixed": {
+          "end_to_end_seconds": 0.8349094598587337,
+          "calls": 1.0714285714285714,
+          "catch": 0.0,
+          "false_alarm": 0.0
+        },
+        "quality_mixture": {
+          "end_to_end_seconds": 0.8874201845444206,
+          "calls": 1.0714285714285714,
+          "catch": 0.0,
+          "false_alarm": 0.0
+        }
+      }
+    },
+    "MBPP": {
+      "pairs": 28,
+      "valid_pairs": 28,
+      "test_labels": [
+        14,
+        14
+      ],
+      "different_eager_vs_reference_verdicts": 0,
+      "skipped_second_calls": 15,
+      "wall_savings_with_same_call_count": -0.010411118981070243,
+      "policies": {
+        "eager_or": {
+          "end_to_end_seconds": 1.4621296426713732,
+          "calls": 2.0,
+          "catch": 0.6428571428571429,
+          "false_alarm": 0.42857142857142855
+        },
+        "reference": {
+          "end_to_end_seconds": 1.0582787709177606,
+          "calls": 1.4642857142857142,
+          "catch": 0.6428571428571429,
+          "false_alarm": 0.42857142857142855
+        },
+        "best_fixed": {
+          "end_to_end_seconds": 0.6784750625125265,
+          "calls": 1.0,
+          "catch": 0.6428571428571429,
+          "false_alarm": 0.42857142857142855
+        },
+        "quality_mixture": {
+          "end_to_end_seconds": 0.7015983377849417,
+          "calls": 1.0,
+          "catch": 0.6428571428571429,
+          "false_alarm": 0.42857142857142855
+        }
+      }
+    }
+  },
+  "macro": {
+    "eager_or": {
+      "end_to_end_seconds": 1.5568737915933264,
+      "calls": 2.0,
+      "catch": 0.3928571428571429,
+      "false_alarm": 0.21428571428571427
+    },
+    "reference": {
+      "end_to_end_seconds": 1.2582585142143736,
+      "calls": 1.7321428571428572,
+      "catch": 0.3928571428571429,
+      "false_alarm": 0.21428571428571427
+    },
+    "best_fixed": {
+      "end_to_end_seconds": 0.7566922611856302,
+      "calls": 1.0357142857142856,
+      "catch": 0.32142857142857145,
+      "false_alarm": 0.21428571428571427
+    },
+    "quality_mixture": {
+      "end_to_end_seconds": 0.7945092611646811,
+      "calls": 1.0357142857142856,
+      "catch": 0.32142857142857145,
+      "false_alarm": 0.21428571428571427
+    }
+  },
+  "contrasts": {
+    "reference_vs_eager_or": {
+      "end_to_end_seconds": {
+        "change": -0.29861527737895277,
+        "ci95": [
+          -0.4180032174053071,
+          -0.1768623105965421
+        ]
+      },
+      "calls": {
+        "change": -0.2678571428571428,
+        "ci95": [
+          -0.3571428571428572,
+          -0.1785714285714286
+        ]
+      },
+      "catch": {
+        "change": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "false_alarm": {
+        "change": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "fraction_wall_time_saved": {
+        "change": 0.19180442177868873,
+        "ci95": [
+          0.1157232260644135,
+          0.2622014229371102
+        ]
+      },
+      "within_two_point_quality_margins": true
+    },
+    "best_fixed_vs_reference": {
+      "end_to_end_seconds": {
+        "change": -0.5015662530287435,
+        "ci95": [
+          -0.610706984761886,
+          -0.39829588844981384
+        ]
+      },
+      "calls": {
+        "change": -0.6964285714285716,
+        "ci95": [
+          -0.8035714285714286,
+          -0.5892857142857144
+        ]
+      },
+      "catch": {
+        "change": -0.07142857142857145,
+        "ci95": [
+          -0.17857142857142855,
+          0.0
+        ]
+      },
+      "false_alarm": {
+        "change": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "fraction_wall_time_saved": {
+        "change": 0.3986193992431749,
+        "ci95": [
+          0.3373142269367871,
+          0.45432115704018505
+        ]
+      },
+      "within_two_point_quality_margins": false
+    },
+    "quality_mixture_vs_reference": {
+      "end_to_end_seconds": {
+        "change": -0.4637492530496925,
+        "ci95": [
+          -0.5789274150881933,
+          -0.34761372665151224
+        ]
+      },
+      "calls": {
+        "change": -0.6964285714285716,
+        "ci95": [
+          -0.8035714285714286,
+          -0.5892857142857144
+        ]
+      },
+      "catch": {
+        "change": -0.07142857142857145,
+        "ci95": [
+          -0.17857142857142855,
+          0.0
+        ]
+      },
+      "false_alarm": {
+        "change": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "fraction_wall_time_saved": {
+        "change": 0.3685643671874904,
+        "ci95": [
+          0.29618240108988847,
+          0.4312920946490988
+        ]
+      },
+      "within_two_point_quality_margins": false
+    },
+    "quality_mixture_vs_best_fixed": {
+      "end_to_end_seconds": {
+        "change": 0.03781699997905097,
+        "ci95": [
+          -0.029701158507253096,
+          0.1061375294344283
+        ]
+      },
+      "calls": {
+        "change": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "catch": {
+        "change": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "false_alarm": {
+        "change": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "fraction_wall_time_saved": {
+        "change": -0.04997672358879024,
+        "ci95": [
+          -0.14626149054122103,
+          0.03785190703427607
+        ]
+      },
+      "within_two_point_quality_margins": true
+    }
+  },
+  "omitted_second_call_server_time": {
+    "seconds_per_item": 0.20134552307142856,
+    "fraction_of_eager_wall_time": 0.12932681130521745,
+    "fraction_ci95": [
+      0.08312928030809263,
+      0.17484167249972876
+    ]
+  },
+  "timed_model_calls": 325,
+  "timed_model_calls_with_load_above_0.2_seconds": 0,
+  "immediately_reused_calls": 0,
+  "meta": {
+    "models": {
+      "qwen2.5:3b": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+      "llama3.2:3b": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72"
+    },
+    "ollama_version": "0.40.19",
+    "verdict_seed": "sha256(cmv-live-seed plus item ID)",
+    "context": 2048,
+    "n_calibration_per_label_per_family": 6,
+    "n_heldout_per_label_per_family": 14,
+    "manifest": "fb1348fbfbbec408863b46d9ea75ba913e26dd98ccb88f16bfec10f347921f75"
+  },
+  "plans": {
+    "GSM8K": {
+      "reference": 0,
+      "best_fixed": 3,
+      "mixture": [
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "calibration_catch": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "calibration_false_alarm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "calibration_seconds": [
+        2.1010469548637047,
+        2.1010469548637047,
+        1.1481396389426664,
+        0.9529073159210384,
+        1.1481396389426664,
+        0.9529073159210384
+      ]
+    },
+    "MBPP": {
+      "reference": 0,
+      "best_fixed": 4,
+      "mixture": [
+        0.0,
+        0.0,
+        0.0,
+        -0.0,
+        1.0,
+        0.0
+      ],
+      "calibration_catch": [
+        0.6666666666666666,
+        0.6666666666666666,
+        0.0,
+        0.0,
+        0.6666666666666666,
+        0.0
+      ],
+      "calibration_false_alarm": [
+        0.5,
+        0.5,
+        0.0,
+        0.0,
+        0.5,
+        0.0
+      ],
+      "calibration_seconds": [
+        1.075918246487466,
+        1.479836225664864,
+        1.1447081804896395,
+        0.7390460243526226,
+        0.7407902013122415,
+        0.7390460243526226
+      ]
+    }
+  },
+  "mixture_vs_fixed_paths": {
+    "GSM8K": {
+      "items": 28,
+      "identical_configurations": 28,
+      "identical_call_models": 28,
+      "identical_call_verdicts": 28,
+      "identical_terminal_verdicts": 28,
+      "fixed_panel": [
+        "llama3.2:3b",
+        "qwen2.5:3b"
+      ],
+      "fixed_threshold": 2
+    },
+    "MBPP": {
+      "items": 28,
+      "identical_configurations": 28,
+      "identical_call_models": 28,
+      "identical_call_verdicts": 28,
+      "identical_terminal_verdicts": 28,
+      "fixed_panel": [
+        "qwen2.5:3b"
+      ],
+      "fixed_threshold": 1
+    }
+  }
+}

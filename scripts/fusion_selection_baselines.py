@@ -131,7 +131,7 @@ def heldout(rho=1.0, nspl=200, cale=50, calc=25):
             for name, S in sels.items():
                 acc[name].append(U(Ce_t, Cf_t, S, rho))
         for name in acc:
-            macro[name].append(round(float(np.mean(acc[name])), 3))   # per-family, as in tab:holdout
+            macro[name].append(float(np.mean(acc[name])))
     D = pd.DataFrame({"policy": list(macro), "heldout_test_U": [round(np.mean(v), 3) for v in macro.values()]})
     D = D.set_index("policy").reindex(["Ensemble selection (GES)", "mRMR", "CMV-SDSE"])
     D.to_csv(f"{T}/rev_fusion_selection_heldout.csv")

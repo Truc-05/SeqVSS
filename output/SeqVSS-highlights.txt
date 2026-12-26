@@ -1,0 +1,5 @@
+- Fifty repeats yield a population-mean effective size of 1.06 to 1.21.
+- SeqVSS reduces the planning state count by 78.68% with six verifiers.
+- A threshold-panel mixture saves 4.02% logged time over deterministic fits.
+- SeqVSS and one-step acquisition have similar replay time.
+- OR short-circuiting cuts live wall time by 19.18% and preserves all verdicts.

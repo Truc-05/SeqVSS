@@ -1,0 +1,734 @@
+{
+  "candidate_pool": [
+    "qwen7b",
+    "llama31",
+    "mistral7b",
+    "llama32_3b",
+    "gemma2_9b",
+    "mistral_small_24b"
+  ],
+  "max_candidate_calls": 3,
+  "paired_draws": 5000,
+  "illustrative_quality_margin": 0.02,
+  "macro": {
+    "reference": {
+      "catch": 0.8622222222222221,
+      "false_alarm": 0.3755555555555556,
+      "balanced_accuracy": 0.7433333333333333,
+      "mean_calls": 1.47037037037037,
+      "summed_logged_seconds": 1.0105753421573038
+    },
+    "constrained_greedy_or": {
+      "catch": 0.8633333333333334,
+      "false_alarm": 0.38000000000000006,
+      "balanced_accuracy": 0.7416666666666667,
+      "mean_calls": 1.47037037037037,
+      "summed_logged_seconds": 0.9998501710398812
+    },
+    "constrained_fixed": {
+      "catch": 0.8744444444444445,
+      "false_alarm": 0.38000000000000006,
+      "balanced_accuracy": 0.7472222222222222,
+      "mean_calls": 1.4585185185185185,
+      "summed_logged_seconds": 0.8887229475817056
+    },
+    "constrained_mixture": {
+      "catch": 0.8593255074233336,
+      "false_alarm": 0.3590244996549345,
+      "balanced_accuracy": 0.7501505038841995,
+      "mean_calls": 1.4135791025935953,
+      "summed_logged_seconds": 0.822289991930789
+    },
+    "catch_priority_mixture": {
+      "catch": 0.872197380234145,
+      "false_alarm": 0.3671160908807967,
+      "balanced_accuracy": 0.7525406446766741,
+      "mean_calls": 1.4440872098127,
+      "summed_logged_seconds": 0.8529546217120579
+    }
+  },
+  "families": {
+    "ARC": {
+      "reference": {
+        "catch": 0.94,
+        "false_alarm": 0.29333333333333333,
+        "balanced_accuracy": 0.8233333333333333,
+        "mean_calls": 1.3466666666666667,
+        "summed_logged_seconds": 0.9217970237818857
+      },
+      "constrained_greedy_or": {
+        "catch": 0.94,
+        "false_alarm": 0.29333333333333333,
+        "balanced_accuracy": 0.8233333333333333,
+        "mean_calls": 1.3466666666666667,
+        "summed_logged_seconds": 0.9217970237818857
+      },
+      "constrained_fixed": {
+        "catch": 0.94,
+        "false_alarm": 0.29333333333333333,
+        "balanced_accuracy": 0.8233333333333333,
+        "mean_calls": 1.3466666666666667,
+        "summed_logged_seconds": 0.9217970237818857
+      },
+      "constrained_mixture": {
+        "catch": 0.94,
+        "false_alarm": 0.29333333333333333,
+        "balanced_accuracy": 0.8233333333333333,
+        "mean_calls": 1.3466666666666667,
+        "summed_logged_seconds": 0.9217970237818857
+      },
+      "catch_priority_mixture": {
+        "catch": 0.94,
+        "false_alarm": 0.29333333333333333,
+        "balanced_accuracy": 0.8233333333333333,
+        "mean_calls": 1.3466666666666667,
+        "summed_logged_seconds": 0.9217970237818857
+      }
+    },
+    "MMLU": {
+      "reference": {
+        "catch": 0.9133333333333333,
+        "false_alarm": 0.56,
+        "balanced_accuracy": 0.6766666666666666,
+        "mean_calls": 1.3288888888888888,
+        "summed_logged_seconds": 0.7616053108394973
+      },
+      "constrained_greedy_or": {
+        "catch": 0.9133333333333333,
+        "false_alarm": 0.56,
+        "balanced_accuracy": 0.6766666666666666,
+        "mean_calls": 1.3288888888888888,
+        "summed_logged_seconds": 0.7616053108394973
+      },
+      "constrained_fixed": {
+        "catch": 0.9333333333333333,
+        "false_alarm": 0.5733333333333334,
+        "balanced_accuracy": 0.6799999999999999,
+        "mean_calls": 1.3644444444444443,
+        "summed_logged_seconds": 0.5148414257158421
+      },
+      "constrained_mixture": {
+        "catch": 0.9133974358974359,
+        "false_alarm": 0.5366410256410258,
+        "balanced_accuracy": 0.688378205128205,
+        "mean_calls": 1.3064957264957269,
+        "summed_logged_seconds": 0.41295593135682734
+      },
+      "catch_priority_mixture": {
+        "catch": 0.9177564102564103,
+        "false_alarm": 0.5416666666666666,
+        "balanced_accuracy": 0.688044871794872,
+        "mean_calls": 1.3179487179487182,
+        "summed_logged_seconds": 0.4172445887942404
+      }
+    },
+    "CSQA": {
+      "reference": {
+        "catch": 0.9133333333333333,
+        "false_alarm": 0.4,
+        "balanced_accuracy": 0.7566666666666666,
+        "mean_calls": 1.3111111111111111,
+        "summed_logged_seconds": 0.6828051752503961
+      },
+      "constrained_greedy_or": {
+        "catch": 0.92,
+        "false_alarm": 0.4266666666666667,
+        "balanced_accuracy": 0.7466666666666666,
+        "mean_calls": 1.3111111111111111,
+        "summed_logged_seconds": 0.6184541485458612
+      },
+      "constrained_fixed": {
+        "catch": 0.9266666666666666,
+        "false_alarm": 0.36,
+        "balanced_accuracy": 0.7833333333333334,
+        "mean_calls": 1.3111111111111111,
+        "summed_logged_seconds": 0.378184829864444
+      },
+      "constrained_mixture": {
+        "catch": 0.9133333333333333,
+        "false_alarm": 0.3466666666666667,
+        "balanced_accuracy": 0.7833333333333333,
+        "mean_calls": 1.206814814814815,
+        "summed_logged_seconds": 0.3408857607862188
+      },
+      "catch_priority_mixture": {
+        "catch": 0.9266666666666666,
+        "false_alarm": 0.36,
+        "balanced_accuracy": 0.7833333333333334,
+        "mean_calls": 1.3111111111111111,
+        "summed_logged_seconds": 0.378184829864444
+      }
+    },
+    "TruthfulQA": {
+      "reference": {
+        "catch": 0.88,
+        "false_alarm": 0.44,
+        "balanced_accuracy": 0.72,
+        "mean_calls": 1.5333333333333334,
+        "summed_logged_seconds": 1.0989205650954197
+      },
+      "constrained_greedy_or": {
+        "catch": 0.88,
+        "false_alarm": 0.44,
+        "balanced_accuracy": 0.72,
+        "mean_calls": 1.5333333333333334,
+        "summed_logged_seconds": 1.0989205650954197
+      },
+      "constrained_fixed": {
+        "catch": 0.92,
+        "false_alarm": 0.49333333333333335,
+        "balanced_accuracy": 0.7133333333333333,
+        "mean_calls": 1.4266666666666667,
+        "summed_logged_seconds": 0.9191904281514386
+      },
+      "constrained_mixture": {
+        "catch": 0.8625556086425651,
+        "false_alarm": 0.41750597228858094,
+        "balanced_accuracy": 0.7225248181769921,
+        "mean_calls": 1.3192751853621416,
+        "summed_logged_seconds": 0.6597772576831786
+      },
+      "catch_priority_mixture": {
+        "catch": 0.922094537815126,
+        "false_alarm": 0.4476965452847804,
+        "balanced_accuracy": 0.7371989962651728,
+        "mean_calls": 1.3865745409274823,
+        "summed_logged_seconds": 0.8021773098551541
+      }
+    },
+    "GSM8K": {
+      "reference": {
+        "catch": 0.7133333333333334,
+        "false_alarm": 0.21333333333333335,
+        "balanced_accuracy": 0.75,
+        "mean_calls": 1.7155555555555555,
+        "summed_logged_seconds": 1.4694054045052165
+      },
+      "constrained_greedy_or": {
+        "catch": 0.7133333333333334,
+        "false_alarm": 0.21333333333333335,
+        "balanced_accuracy": 0.75,
+        "mean_calls": 1.7155555555555555,
+        "summed_logged_seconds": 1.4694054045052165
+      },
+      "constrained_fixed": {
+        "catch": 0.7133333333333334,
+        "false_alarm": 0.21333333333333335,
+        "balanced_accuracy": 0.75,
+        "mean_calls": 1.7155555555555555,
+        "summed_logged_seconds": 1.4694054045052165
+      },
+      "constrained_mixture": {
+        "catch": 0.7133333333333334,
+        "false_alarm": 0.21333333333333335,
+        "balanced_accuracy": 0.75,
+        "mean_calls": 1.7155555555555555,
+        "summed_logged_seconds": 1.4694054045052165
+      },
+      "catch_priority_mixture": {
+        "catch": 0.7133333333333334,
+        "false_alarm": 0.21333333333333335,
+        "balanced_accuracy": 0.75,
+        "mean_calls": 1.7155555555555555,
+        "summed_logged_seconds": 1.4694054045052165
+      }
+    },
+    "MBPP": {
+      "reference": {
+        "catch": 0.8133333333333334,
+        "false_alarm": 0.3466666666666667,
+        "balanced_accuracy": 0.7333333333333334,
+        "mean_calls": 1.5866666666666667,
+        "summed_logged_seconds": 1.1289185734714071
+      },
+      "constrained_greedy_or": {
+        "catch": 0.8133333333333334,
+        "false_alarm": 0.3466666666666667,
+        "balanced_accuracy": 0.7333333333333334,
+        "mean_calls": 1.5866666666666667,
+        "summed_logged_seconds": 1.1289185734714071
+      },
+      "constrained_fixed": {
+        "catch": 0.8133333333333334,
+        "false_alarm": 0.3466666666666667,
+        "balanced_accuracy": 0.7333333333333334,
+        "mean_calls": 1.5866666666666667,
+        "summed_logged_seconds": 1.1289185734714071
+      },
+      "constrained_mixture": {
+        "catch": 0.8133333333333334,
+        "false_alarm": 0.3466666666666667,
+        "balanced_accuracy": 0.7333333333333334,
+        "mean_calls": 1.5866666666666667,
+        "summed_logged_seconds": 1.1289185734714071
+      },
+      "catch_priority_mixture": {
+        "catch": 0.8133333333333334,
+        "false_alarm": 0.3466666666666667,
+        "balanced_accuracy": 0.7333333333333334,
+        "mean_calls": 1.5866666666666667,
+        "summed_logged_seconds": 1.1289185734714071
+      }
+    }
+  },
+  "comparisons": {
+    "constrained_greedy_or": {
+      "reference": {
+        "catch": {
+          "difference": 0.0011111111111112848,
+          "ci95": [
+            0.0,
+            0.0033333333333334103
+          ]
+        },
+        "false_alarm": {
+          "difference": 0.004444444444444473,
+          "ci95": [
+            -0.004219409282700426,
+            0.0136621378845722
+          ]
+        },
+        "balanced_accuracy": {
+          "difference": -0.0016666666666665941,
+          "ci95": [
+            -0.00666666666666671,
+            0.0034923687423688964
+          ]
+        },
+        "mean_calls": {
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "summed_logged_seconds": {
+          "difference": -0.01072517111742266,
+          "ci95": [
+            -0.01624284435015306,
+            -0.005688697271243183
+          ]
+        },
+        "relative_logged_time_saved": {
+          "value": 0.010612935691194814,
+          "ci95": [
+            0.005656057856630273,
+            0.0161179358320801
+          ]
+        },
+        "within_two_point_quality_margins": true
+      }
+    },
+    "constrained_fixed": {
+      "reference": {
+        "catch": {
+          "difference": 0.012222222222222356,
+          "ci95": [
+            0.0022222222222222365,
+            0.022222222222222365
+          ]
+        },
+        "false_alarm": {
+          "difference": 0.004444444444444473,
+          "ci95": [
+            -0.01796225314045442,
+            0.02666499730636163
+          ]
+        },
+        "balanced_accuracy": {
+          "difference": 0.0038888888888889417,
+          "ci95": [
+            -0.00857481209415735,
+            0.016407168203561386
+          ]
+        },
+        "mean_calls": {
+          "difference": -0.011851851851851558,
+          "ci95": [
+            -0.022357108868998686,
+            -0.0024663532227537067
+          ]
+        },
+        "summed_logged_seconds": {
+          "difference": -0.12185239457559827,
+          "ci95": [
+            -0.1409430470727024,
+            -0.10305342382346835
+          ]
+        },
+        "relative_logged_time_saved": {
+          "value": 0.12057724891196786,
+          "ci95": [
+            0.10311496359387186,
+            0.13828573709222233
+          ]
+        },
+        "within_two_point_quality_margins": false
+      },
+      "constrained_greedy_or": {
+        "catch": {
+          "difference": 0.011111111111111072,
+          "ci95": [
+            0.0011111111111112848,
+            0.02111111111111119
+          ]
+        },
+        "false_alarm": {
+          "difference": 0.0,
+          "ci95": [
+            -0.02042606802394105,
+            0.020661329611622693
+          ]
+        },
+        "balanced_accuracy": {
+          "difference": 0.005555555555555536,
+          "ci95": [
+            -0.005669396744520594,
+            0.016626971244251536
+          ]
+        },
+        "mean_calls": {
+          "difference": -0.011851851851851558,
+          "ci95": [
+            -0.022357108868998686,
+            -0.0024663532227537067
+          ]
+        },
+        "summed_logged_seconds": {
+          "difference": -0.1111272234581756,
+          "ci95": [
+            -0.1301952076300215,
+            -0.09223882146318968
+          ]
+        },
+        "relative_logged_time_saved": {
+          "value": 0.11114387602954467,
+          "ci95": [
+            0.09308087598469686,
+            0.12910077688654326
+          ]
+        },
+        "within_two_point_quality_margins": false
+      }
+    },
+    "constrained_mixture": {
+      "reference": {
+        "catch": {
+          "difference": -0.0028967147988885333,
+          "ci95": [
+            -0.016029157929429733,
+            0.00964639727221247
+          ]
+        },
+        "false_alarm": {
+          "difference": -0.016531055900621094,
+          "ci95": [
+            -0.04396198330033038,
+            0.010500779582024064
+          ]
+        },
+        "balanced_accuracy": {
+          "difference": 0.0068171705508661695,
+          "ci95": [
+            -0.007992011822902458,
+            0.021948878993195177
+          ]
+        },
+        "mean_calls": {
+          "difference": -0.05679126777677479,
+          "ci95": [
+            -0.068333901379993,
+            -0.045601735980049816
+          ]
+        },
+        "summed_logged_seconds": {
+          "difference": -0.18828535022651482,
+          "ci95": [
+            -0.2098746499150117,
+            -0.16712386688170502
+          ]
+        },
+        "relative_logged_time_saved": {
+          "value": 0.18631500529646483,
+          "ci95": [
+            0.168200365602071,
+            0.20498957810373108
+          ]
+        },
+        "within_two_point_quality_margins": true
+      },
+      "constrained_greedy_or": {
+        "catch": {
+          "difference": -0.004007825909999818,
+          "ci95": [
+            -0.01667936419458167,
+            0.00830257228681145
+          ]
+        },
+        "false_alarm": {
+          "difference": -0.020975500345065567,
+          "ci95": [
+            -0.04704741213940696,
+            0.004756560255251288
+          ]
+        },
+        "balanced_accuracy": {
+          "difference": 0.008483837217532764,
+          "ci95": [
+            -0.005657965289710404,
+            0.0225370478889408
+          ]
+        },
+        "mean_calls": {
+          "difference": -0.05679126777677479,
+          "ci95": [
+            -0.068333901379993,
+            -0.045601735980049816
+          ]
+        },
+        "summed_logged_seconds": {
+          "difference": -0.17756017910909216,
+          "ci95": [
+            -0.19881318642117593,
+            -0.15685066043589582
+          ]
+        },
+        "relative_logged_time_saved": {
+          "value": 0.17758678675268214,
+          "ci95": [
+            0.15895643975237272,
+            0.1963808733809826
+          ]
+        },
+        "within_two_point_quality_margins": true
+      },
+      "constrained_fixed": {
+        "catch": {
+          "difference": -0.01511893702111089,
+          "ci95": [
+            -0.02370157568880378,
+            -0.00687129043460564
+          ]
+        },
+        "false_alarm": {
+          "difference": -0.020975500345065567,
+          "ci95": [
+            -0.03737583837911587,
+            -0.006265363134967262
+          ]
+        },
+        "balanced_accuracy": {
+          "difference": 0.002928281661977228,
+          "ci95": [
+            -0.005842489514215896,
+            0.012039288361523823
+          ]
+        },
+        "mean_calls": {
+          "difference": -0.04493941592492323,
+          "ci95": [
+            -0.05335432986370741,
+            -0.03607229240828693
+          ]
+        },
+        "summed_logged_seconds": {
+          "difference": -0.06643295565091656,
+          "ci95": [
+            -0.07930796247053008,
+            -0.053307962109269205
+          ]
+        },
+        "relative_logged_time_saved": {
+          "value": 0.07475102992635285,
+          "ci95": [
+            0.06081916756503418,
+            0.08809026473216201
+          ]
+        },
+        "within_two_point_quality_margins": false
+      }
+    },
+    "catch_priority_mixture": {
+      "reference": {
+        "catch": {
+          "difference": 0.009975158011922836,
+          "ci95": [
+            -0.0019442168534080425,
+            0.021720764726831012
+          ]
+        },
+        "false_alarm": {
+          "difference": -0.008439464674758868,
+          "ci95": [
+            -0.0349337486257995,
+            0.0182042686364382
+          ]
+        },
+        "balanced_accuracy": {
+          "difference": 0.009207311343340852,
+          "ci95": [
+            -0.005290743427458452,
+            0.024030962697839223
+          ]
+        },
+        "mean_calls": {
+          "difference": -0.026283160557670104,
+          "ci95": [
+            -0.038115588039594854,
+            -0.014997345293312883
+          ]
+        },
+        "summed_logged_seconds": {
+          "difference": -0.1576207204452459,
+          "ci95": [
+            -0.17950557499395225,
+            -0.1362209129364497
+          ]
+        },
+        "relative_logged_time_saved": {
+          "value": 0.1559712708888864,
+          "ci95": [
+            0.13685844706387174,
+            0.17539149875276674
+          ]
+        },
+        "within_two_point_quality_margins": true
+      },
+      "constrained_greedy_or": {
+        "catch": {
+          "difference": 0.00886404690081155,
+          "ci95": [
+            -0.0028340253836577844,
+            0.02038946676961375
+          ]
+        },
+        "false_alarm": {
+          "difference": -0.01288390911920334,
+          "ci95": [
+            -0.037761567158249305,
+            0.011935604376732162
+          ]
+        },
+        "balanced_accuracy": {
+          "difference": 0.010873978010007446,
+          "ci95": [
+            -0.002789709186649672,
+            0.02421065216554507
+          ]
+        },
+        "mean_calls": {
+          "difference": -0.026283160557670104,
+          "ci95": [
+            -0.038115588039594854,
+            -0.014997345293312883
+          ]
+        },
+        "summed_logged_seconds": {
+          "difference": -0.14689554932782323,
+          "ci95": [
+            -0.16894995476565386,
+            -0.12612451868821972
+          ]
+        },
+        "relative_logged_time_saved": {
+          "value": 0.14691756183333593,
+          "ci95": [
+            0.12742079948120577,
+            0.16712888509313403
+          ]
+        },
+        "within_two_point_quality_margins": true
+      },
+      "constrained_fixed": {
+        "catch": {
+          "difference": -0.002247064210299521,
+          "ci95": [
+            -0.008326436097943358,
+            0.003671642022193237
+          ]
+        },
+        "false_alarm": {
+          "difference": -0.01288390911920334,
+          "ci95": [
+            -0.02686488716145919,
+            0.0004129170324845959
+          ]
+        },
+        "balanced_accuracy": {
+          "difference": 0.00531842245445191,
+          "ci95": [
+            -0.002124497844624265,
+            0.01305281061750202
+          ]
+        },
+        "mean_calls": {
+          "difference": -0.014431308705818546,
+          "ci95": [
+            -0.02221896647347645,
+            -0.006615259857136181
+          ]
+        },
+        "summed_logged_seconds": {
+          "difference": -0.03576832586964762,
+          "ci95": [
+            -0.04835583225132019,
+            -0.023346917331781077
+          ]
+        },
+        "relative_logged_time_saved": {
+          "value": 0.040246880050724965,
+          "ci95": [
+            0.026461821430351258,
+            0.05404870138881803
+          ]
+        },
+        "within_two_point_quality_margins": true
+      },
+      "constrained_mixture": {
+        "catch": {
+          "difference": 0.012871872810811369,
+          "ci95": [
+            0.008430007126410585,
+            0.01778752486827144
+          ]
+        },
+        "false_alarm": {
+          "difference": 0.008091591225862227,
+          "ci95": [
+            0.0025586950139768415,
+            0.01452838231378359
+          ]
+        },
+        "balanced_accuracy": {
+          "difference": 0.002390140792474682,
+          "ci95": [
+            -0.0015831559048442023,
+            0.005965885869257481
+          ]
+        },
+        "mean_calls": {
+          "difference": 0.030508107219104685,
+          "ci95": [
+            0.02553668350227762,
+            0.03548706409081605
+          ]
+        },
+        "summed_logged_seconds": {
+          "difference": 0.030664629781268937,
+          "ci95": [
+            0.02464341424041317,
+            0.03659424690047062
+          ]
+        },
+        "relative_logged_time_saved": {
+          "value": -0.03729174632086485,
+          "ci95": [
+            -0.04445729620752541,
+            -0.030182073182323656
+          ]
+        },
+        "within_two_point_quality_margins": true
+      }
+    }
+  }
+}

@@ -63,6 +63,7 @@ def best_subset(Ce, Cf, models, rho):
 # ---------------- H. held-out CMV calibration -> test ----------------
 def holdout(rho=RHO):
     rows = []
+    unrounded_test_utilities = []
     for fam, slug in ra.FAM.items():
         df = ra.load(slug); P = _prep(df, 0.5)
         Ce, Cf, cost, models = P["Ce"], P["Cf"], P["cost"], P["models"]
@@ -94,6 +95,7 @@ def holdout(rho=RHO):
             acc["U_accuracy"].append(cascade_U(acq, Ce_tst, Cf_tst, rho)[2])
             acc["U_lowcorr"].append(cascade_U(lcq, Ce_tst, Cf_tst, rho)[2])
         m = {k: float(np.mean(v)) for k, v in acc.items()}
+        unrounded_test_utilities.append(m["test_U"])
         s = {k: float(np.std(v)) for k, v in acc.items()}
         rows.append(dict(family=fam, **{k: round(m[k], 3) for k in
                     ["test_catch", "test_fa", "test_U", "cal_U", "set_size", "regret",
@@ -101,6 +103,7 @@ def holdout(rho=RHO):
                     test_U_sd=round(s["test_U"], 3)))
     D = pd.DataFrame(rows)
     macro = {c: round(D[c].mean(), 3) for c in D.columns if c != "family"}
+    macro["test_U"] = round(float(np.mean(unrounded_test_utilities)), 3)
     macro["family"] = "MACRO"
     D = pd.concat([D, pd.DataFrame([macro])], ignore_index=True)
     D.to_csv(f"{T}/rev_holdout_cmv.csv", index=False)

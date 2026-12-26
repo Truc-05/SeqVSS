@@ -1,4 +1,4 @@
-# When More LLM Verifiers Add Little Evidence
+# Reducing LLM Verification Time Under Reliability Constraints
 
 
 > When more verifiers are not more information:

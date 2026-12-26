@@ -80,7 +80,8 @@ def run():
                     sets[g].append(tuple(sorted(set(S))))
             for g in SEL:
                 for k in ("ins", "held", "nver", "catch", "fa"):
-                    agg[g][k].append(round(float(np.mean(per[g][k])), 3))   # per-family, as in tab:holdout
+                    mean = float(np.mean(per[g][k]))
+                    agg[g][k].append(mean if k == "held" else round(mean, 3))   # per-family, as in tab:holdout
                 stab[g].append(Counter(sets[g]).most_common(1)[0][1] / NSPL)
         for name in SEL:
             rows.append(dict(

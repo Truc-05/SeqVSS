@@ -1,0 +1,3850 @@
+{
+  "risk_ceiling": 0.2,
+  "additional_call_cap": 0.5,
+  "bootstrap_draws": 5000,
+  "primary": {
+    "coverage": {
+      "3.1": {
+        "trace_mode_items": 60,
+        "ambiguous_ids_dropped": 0,
+        "unpaired_ids": 0,
+        "seed_blocks_per_trace": {
+          "16": 60
+        }
+      },
+      "3.2": {
+        "trace_mode_items": 60,
+        "ambiguous_ids_dropped": 0,
+        "unpaired_ids": 0,
+        "seed_blocks_per_trace": {
+          "16": 60
+        }
+      }
+    },
+    "trace_clusters": 116,
+    "arms": {
+      "qwen_truncate": {
+        "catch": 0.05625,
+        "false_alarm": 0.0734375,
+        "utility": {
+          "0.25": {
+            "value": 0.037890625,
+            "ci95": [
+              0.002090029739084015,
+              0.07687783450875049
+            ]
+          },
+          "0.5": {
+            "value": 0.01953125,
+            "ci95": [
+              -0.02664383724203855,
+              0.06587957470759302
+            ]
+          },
+          "1.0": {
+            "value": -0.0171875,
+            "ci95": [
+              -0.08979692075381189,
+              0.04666858783309955
+            ]
+          },
+          "2.0": {
+            "value": -0.09062500000000001,
+            "ci95": [
+              -0.22214040488955572,
+              0.020698001514202147
+            ]
+          }
+        }
+      },
+      "qwen_evidence": {
+        "catch": 0.04296875,
+        "false_alarm": 0.040625,
+        "utility": {
+          "0.25": {
+            "value": 0.0328125,
+            "ci95": [
+              0.0034763920234575727,
+              0.06682982311606098
+            ]
+          },
+          "0.5": {
+            "value": 0.02265625,
+            "ci95": [
+              -0.012438817692723947,
+              0.06038206198148077
+            ]
+          },
+          "1.0": {
+            "value": 0.0023437499999999986,
+            "ci95": [
+              -0.04928556681681682,
+              0.05013924125290359
+            ]
+          },
+          "2.0": {
+            "value": -0.03828125,
+            "ci95": [
+              -0.12989044877819547,
+              0.0382261166488491
+            ]
+          }
+        }
+      },
+      "mistral_truncate": {
+        "catch": 0.3171875,
+        "false_alarm": 0.3953125,
+        "utility": {
+          "0.25": {
+            "value": 0.21835937500000002,
+            "ci95": [
+              0.13464179161566708,
+              0.3041502158564552
+            ]
+          },
+          "0.5": {
+            "value": 0.11953125,
+            "ci95": [
+              0.021338016474459435,
+              0.21676520244946557
+            ]
+          },
+          "1.0": {
+            "value": -0.078125,
+            "ci95": [
+              -0.21840766175312903,
+              0.057843066103467594
+            ]
+          },
+          "2.0": {
+            "value": -0.4734375,
+            "ci95": [
+              -0.7207930956126908,
+              -0.23454133790367998
+            ]
+          }
+        }
+      },
+      "mistral_evidence": {
+        "catch": 0.296875,
+        "false_alarm": 0.36406249999999996,
+        "utility": {
+          "0.25": {
+            "value": 0.205859375,
+            "ci95": [
+              0.12761342471050005,
+              0.28710082165160283
+            ]
+          },
+          "0.5": {
+            "value": 0.11484375000000002,
+            "ci95": [
+              0.02083178323412698,
+              0.20996762585589285
+            ]
+          },
+          "1.0": {
+            "value": -0.06718749999999996,
+            "ci95": [
+              -0.20160119068449048,
+              0.06472146111631684
+            ]
+          },
+          "2.0": {
+            "value": -0.4312499999999999,
+            "ci95": [
+              -0.6722439895081903,
+              -0.1966453322505753
+            ]
+          }
+        }
+      }
+    },
+    "contrasts": {
+      "restore_qwen": {
+        "catch": -0.01328125,
+        "false_alarm": -0.0328125,
+        "utility": {
+          "0.25": {
+            "value": -0.005078124999999999,
+            "ci95": [
+              -0.03110308876206115,
+              0.015099721868793405
+            ]
+          },
+          "0.5": {
+            "value": 0.003125000000000001,
+            "ci95": [
+              -0.0280456757127193,
+              0.034335996333988754
+            ]
+          },
+          "1.0": {
+            "value": 0.01953125,
+            "ci95": [
+              -0.0264080423414305,
+              0.07616210322346642
+            ]
+          },
+          "2.0": {
+            "value": 0.05234375,
+            "ci95": [
+              -0.027153409169003242,
+              0.16260716967350441
+            ]
+          }
+        }
+      },
+      "switch_truncate": {
+        "catch": 0.2609375,
+        "false_alarm": 0.321875,
+        "utility": {
+          "0.25": {
+            "value": 0.18046874999999998,
+            "ci95": [
+              0.1039789196120955,
+              0.25892354546803587
+            ]
+          },
+          "0.5": {
+            "value": 0.09999999999999998,
+            "ci95": [
+              0.008776435336362803,
+              0.1903933509635766
+            ]
+          },
+          "1.0": {
+            "value": -0.06093750000000003,
+            "ci95": [
+              -0.1935876644916651,
+              0.0702021571560346
+            ]
+          },
+          "2.0": {
+            "value": -0.38281250000000006,
+            "ci95": [
+              -0.6186312038982824,
+              -0.1532047305359024
+            ]
+          }
+        }
+      },
+      "restore_mistral": {
+        "catch": -0.0203125,
+        "false_alarm": -0.03125,
+        "utility": {
+          "0.25": {
+            "value": -0.0125,
+            "ci95": [
+              -0.04756584496866708,
+              0.01997208473516216
+            ]
+          },
+          "0.5": {
+            "value": -0.004687500000000001,
+            "ci95": [
+              -0.0456491842474885,
+              0.03484275188734029
+            ]
+          },
+          "1.0": {
+            "value": 0.0109375,
+            "ci95": [
+              -0.04994583747274925,
+              0.07227416780062286
+            ]
+          },
+          "2.0": {
+            "value": 0.0421875,
+            "ci95": [
+              -0.0694013529359952,
+              0.15445133963111823
+            ]
+          }
+        }
+      },
+      "switch_evidence": {
+        "catch": 0.25390625,
+        "false_alarm": 0.3234375,
+        "utility": {
+          "0.25": {
+            "value": 0.173046875,
+            "ci95": [
+              0.10357236173673541,
+              0.24318340457097243
+            ]
+          },
+          "0.5": {
+            "value": 0.0921875,
+            "ci95": [
+              0.007357964618425919,
+              0.17755400425949122
+            ]
+          },
+          "1.0": {
+            "value": -0.06953124999999999,
+            "ci95": [
+              -0.1984745897091945,
+              0.05894329576017229
+            ]
+          },
+          "2.0": {
+            "value": -0.39296875,
+            "ci95": [
+              -0.6296409521918059,
+              -0.163419883602377
+            ]
+          }
+        }
+      },
+      "restore_and_switch": {
+        "catch": 0.24062499999999998,
+        "false_alarm": 0.290625,
+        "utility": {
+          "0.25": {
+            "value": 0.16796874999999997,
+            "ci95": [
+              0.0998992557098026,
+              0.23746438412435036
+            ]
+          },
+          "0.5": {
+            "value": 0.09531249999999997,
+            "ci95": [
+              0.01210192047079957,
+              0.17731079896538154
+            ]
+          },
+          "1.0": {
+            "value": -0.050000000000000044,
+            "ci95": [
+              -0.17521562553916495,
+              0.07428525512589329
+            ]
+          },
+          "2.0": {
+            "value": -0.34062500000000007,
+            "ci95": [
+              -0.5690685861354124,
+              -0.11515480176445593
+            ]
+          }
+        }
+      },
+      "interaction": {
+        "catch": -0.00703125,
+        "false_alarm": 0.0015625000000000005,
+        "utility": {
+          "0.25": {
+            "value": -0.0074218750000000005,
+            "ci95": [
+              -0.049545402712273486,
+              0.03726999952415554
+            ]
+          },
+          "0.5": {
+            "value": -0.0078125,
+            "ci95": [
+              -0.05939038507805486,
+              0.0463672563513154
+            ]
+          },
+          "1.0": {
+            "value": -0.00859375,
+            "ci95": [
+              -0.08705158870169286,
+              0.067059315369624
+            ]
+          },
+          "2.0": {
+            "value": -0.010156250000000002,
+            "ci95": [
+              -0.15006644662188498,
+              0.12302829624183204
+            ]
+          }
+        }
+      }
+    },
+    "by_mode": {
+      "3.1": {
+        "qwen_truncate": {
+          "catch": 0.1,
+          "false_alarm": 0.11875,
+          "utility": {
+            "0.25": {
+              "value": 0.0703125,
+              "ci95": [
+                0.001443592267953934,
+                0.14634803557545614
+              ]
+            },
+            "0.5": {
+              "value": 0.04062500000000001,
+              "ci95": [
+                -0.0435067333671057,
+                0.12816730623286332
+              ]
+            },
+            "1.0": {
+              "value": -0.01874999999999999,
+              "ci95": [
+                -0.1470080085125448,
+                0.09823489010988982
+              ]
+            },
+            "2.0": {
+              "value": -0.13749999999999998,
+              "ci95": [
+                -0.3738485498366013,
+                0.05889756944444439
+              ]
+            }
+          }
+        },
+        "qwen_evidence": {
+          "catch": 0.0734375,
+          "false_alarm": 0.05,
+          "utility": {
+            "0.25": {
+              "value": 0.060937500000000006,
+              "ci95": [
+                0.006917948891235183,
+                0.12500489505012524
+              ]
+            },
+            "0.5": {
+              "value": 0.0484375,
+              "ci95": [
+                -0.011987935799319723,
+                0.1170509912634408
+              ]
+            },
+            "1.0": {
+              "value": 0.0234375,
+              "ci95": [
+                -0.05868594096452327,
+                0.10447369740007592
+              ]
+            },
+            "2.0": {
+              "value": -0.026562500000000003,
+              "ci95": [
+                -0.16389022435897435,
+                0.0888176169590643
+              ]
+            }
+          }
+        },
+        "mistral_truncate": {
+          "catch": 0.35625,
+          "false_alarm": 0.546875,
+          "utility": {
+            "0.25": {
+              "value": 0.21953125,
+              "ci95": [
+                0.08048904220779222,
+                0.3670442708333333
+              ]
+            },
+            "0.5": {
+              "value": 0.08281250000000001,
+              "ci95": [
+                -0.07846515916149067,
+                0.2475996376811594
+              ]
+            },
+            "1.0": {
+              "value": -0.190625,
+              "ci95": [
+                -0.41591029980657646,
+                0.041500189777327876
+              ]
+            },
+            "2.0": {
+              "value": -0.7375,
+              "ci95": [
+                -1.1267138529402083,
+                -0.33086750565610884
+              ]
+            }
+          }
+        },
+        "mistral_evidence": {
+          "catch": 0.309375,
+          "false_alarm": 0.490625,
+          "utility": {
+            "0.25": {
+              "value": 0.18671875000000002,
+              "ci95": [
+                0.06181322180706523,
+                0.314966012165001
+              ]
+            },
+            "0.5": {
+              "value": 0.06406250000000002,
+              "ci95": [
+                -0.08383451410455485,
+                0.21277277131782937
+              ]
+            },
+            "1.0": {
+              "value": -0.18124999999999997,
+              "ci95": [
+                -0.3878987834168755,
+                0.029782694327730796
+              ]
+            },
+            "2.0": {
+              "value": -0.671875,
+              "ci95": [
+                -1.0340915953008345,
+                -0.3096520793738783
+              ]
+            }
+          }
+        }
+      },
+      "3.2": {
+        "qwen_truncate": {
+          "catch": 0.0125,
+          "false_alarm": 0.028125,
+          "utility": {
+            "0.25": {
+              "value": 0.0054687500000000005,
+              "ci95": [
+                -0.016544117647058824,
+                0.027618146398578784
+              ]
+            },
+            "0.5": {
+              "value": -0.0015624999999999997,
+              "ci95": [
+                -0.0375,
+                0.02631578947368421
+              ]
+            },
+            "1.0": {
+              "value": -0.015625,
+              "ci95": [
+                -0.08388414884868421,
+                0.02556818181818182
+              ]
+            },
+            "2.0": {
+              "value": -0.04375,
+              "ci95": [
+                -0.1758858020613108,
+                0.02556818181818182
+              ]
+            }
+          }
+        },
+        "qwen_evidence": {
+          "catch": 0.0125,
+          "false_alarm": 0.03125,
+          "utility": {
+            "0.25": {
+              "value": 0.004687500000000001,
+              "ci95": [
+                -0.017361111111111112,
+                0.027321986607142846
+              ]
+            },
+            "0.5": {
+              "value": -0.0031249999999999993,
+              "ci95": [
+                -0.039475482753830275,
+                0.024902239304812793
+              ]
+            },
+            "1.0": {
+              "value": -0.01875,
+              "ci95": [
+                -0.08592596220410362,
+                0.023257255906238443
+              ]
+            },
+            "2.0": {
+              "value": -0.05,
+              "ci95": [
+                -0.18375278331184813,
+                0.02195945945945946
+              ]
+            }
+          }
+        },
+        "mistral_truncate": {
+          "catch": 0.278125,
+          "false_alarm": 0.24375,
+          "utility": {
+            "0.25": {
+              "value": 0.2171875,
+              "ci95": [
+                0.12458006611562307,
+                0.31493682121971595
+              ]
+            },
+            "0.5": {
+              "value": 0.15625,
+              "ci95": [
+                0.04273874266252315,
+                0.26974979354682893
+              ]
+            },
+            "1.0": {
+              "value": 0.03437500000000002,
+              "ci95": [
+                -0.13141862786910669,
+                0.19011984004127955
+              ]
+            },
+            "2.0": {
+              "value": -0.20937499999999998,
+              "ci95": [
+                -0.49969758064516134,
+                0.05156581389183458
+              ]
+            }
+          }
+        },
+        "mistral_evidence": {
+          "catch": 0.284375,
+          "false_alarm": 0.2375,
+          "utility": {
+            "0.25": {
+              "value": 0.22499999999999998,
+              "ci95": [
+                0.12913695284958873,
+                0.3244786829205365
+              ]
+            },
+            "0.5": {
+              "value": 0.165625,
+              "ci95": [
+                0.052124451754385945,
+                0.28021847747093004
+              ]
+            },
+            "1.0": {
+              "value": 0.046875,
+              "ci95": [
+                -0.1226306351306351,
+                0.20702203895138666
+              ]
+            },
+            "2.0": {
+              "value": -0.190625,
+              "ci95": [
+                -0.4953368432971014,
+                0.08468364504210087
+              ]
+            }
+          }
+        }
+      }
+    },
+    "residual_patterns": {
+      "3.1": {
+        "missed_errors": {
+          "accepted_seed_blocks": 576,
+          "restore_only_vs_switch": {
+            "seed_blocks": 0,
+            "conditional_rate": {
+              "value": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "switch_only_vs_restore": {
+            "seed_blocks": 172,
+            "conditional_rate": {
+              "value": 0.2986111111111111,
+              "ci95": [
+                0.17556769177297477,
+                0.4360458028561474
+              ]
+            }
+          },
+          "both_single_changes": {
+            "seed_blocks": 0,
+            "conditional_rate": {
+              "value": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "neither_single_change": {
+            "seed_blocks": 404,
+            "conditional_rate": {
+              "value": 0.7013888888888888,
+              "ci95": [
+                0.5639541971438523,
+                0.8244323082270252
+              ]
+            }
+          },
+          "restore_only_vs_switch_and_repeat": {
+            "seed_blocks": 0,
+            "conditional_rate": {
+              "value": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "switch_only_vs_restore_and_repeat": {
+            "seed_blocks": 144,
+            "conditional_rate": {
+              "value": 0.25,
+              "ci95": [
+                0.1414385210711965,
+                0.3745875909971281
+              ]
+            }
+          }
+        },
+        "accepted_clean": {
+          "accepted_seed_blocks": 282,
+          "restore_only_vs_switch": {
+            "seed_blocks": 0,
+            "conditional_rate": {
+              "value": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "switch_only_vs_restore": {
+            "seed_blocks": 142,
+            "conditional_rate": {
+              "value": 0.5035460992907801,
+              "ci95": [
+                0.32068768096867595,
+                0.6949152542372882
+              ]
+            }
+          },
+          "both_single_changes": {
+            "seed_blocks": 0,
+            "conditional_rate": {
+              "value": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "neither_single_change": {
+            "seed_blocks": 140,
+            "conditional_rate": {
+              "value": 0.49645390070921985,
+              "ci95": [
+                0.3050847457627119,
+                0.679312319031324
+              ]
+            }
+          },
+          "restore_only_vs_switch_and_repeat": {
+            "seed_blocks": 0,
+            "conditional_rate": {
+              "value": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "switch_only_vs_restore_and_repeat": {
+            "seed_blocks": 128,
+            "conditional_rate": {
+              "value": 0.45390070921985815,
+              "ci95": [
+                0.2739104554865424,
+                0.6410972012846562
+              ]
+            }
+          }
+        }
+      },
+      "3.2": {
+        "missed_errors": {
+          "accepted_seed_blocks": 632,
+          "restore_only_vs_switch": {
+            "seed_blocks": 0,
+            "conditional_rate": {
+              "value": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "switch_only_vs_restore": {
+            "seed_blocks": 172,
+            "conditional_rate": {
+              "value": 0.2721518987341772,
+              "ci95": [
+                0.1867807436643124,
+                0.3650493142240715
+              ]
+            }
+          },
+          "both_single_changes": {
+            "seed_blocks": 0,
+            "conditional_rate": {
+              "value": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "neither_single_change": {
+            "seed_blocks": 460,
+            "conditional_rate": {
+              "value": 0.7278481012658228,
+              "ci95": [
+                0.6349506857759285,
+                0.8132192563356876
+              ]
+            }
+          },
+          "restore_only_vs_switch_and_repeat": {
+            "seed_blocks": 0,
+            "conditional_rate": {
+              "value": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "switch_only_vs_restore_and_repeat": {
+            "seed_blocks": 166,
+            "conditional_rate": {
+              "value": 0.2626582278481013,
+              "ci95": [
+                0.17994260204081633,
+                0.3542759910246821
+              ]
+            }
+          }
+        },
+        "accepted_clean": {
+          "accepted_seed_blocks": 311,
+          "restore_only_vs_switch": {
+            "seed_blocks": 0,
+            "conditional_rate": {
+              "value": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "switch_only_vs_restore": {
+            "seed_blocks": 77,
+            "conditional_rate": {
+              "value": 0.24758842443729903,
+              "ci95": [
+                0.12171052631578948,
+                0.3881578947368421
+              ]
+            }
+          },
+          "both_single_changes": {
+            "seed_blocks": 1,
+            "conditional_rate": {
+              "value": 0.003215434083601286,
+              "ci95": [
+                0.0,
+                0.010666666666666666
+              ]
+            }
+          },
+          "neither_single_change": {
+            "seed_blocks": 233,
+            "conditional_rate": {
+              "value": 0.7491961414790996,
+              "ci95": [
+                0.6064756944444445,
+                0.8768471196142565
+              ]
+            }
+          },
+          "restore_only_vs_switch_and_repeat": {
+            "seed_blocks": 0,
+            "conditional_rate": {
+              "value": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "switch_only_vs_restore_and_repeat": {
+            "seed_blocks": 75,
+            "conditional_rate": {
+              "value": 0.24115755627009647,
+              "ci95": [
+                0.12135833095374073,
+                0.37262511442050417
+              ]
+            }
+          }
+        }
+      }
+    },
+    "policies": {
+      "trace": {
+        "0.25": {
+          "metrics": {
+            "repeat": {
+              "catch": 0.07441053720960916,
+              "false_alarm": 0.09347188274636892,
+              "average_calls": 1.5000000000000002,
+              "summed_logged_seconds": 0.364540243624706,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": 0.05104256652301693
+            },
+            "restore": {
+              "catch": 0.05625,
+              "false_alarm": 0.07421875,
+              "average_calls": 1.5000000000000002,
+              "summed_logged_seconds": 0.3721048147048952,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": 0.0376953125
+            },
+            "switch": {
+              "catch": 0.2005362191747927,
+              "false_alarm": 0.25640688608844986,
+              "average_calls": 1.5000000000000002,
+              "summed_logged_seconds": 0.46503375558454024,
+              "observed_macro_fa_under_ceiling": false,
+              "utility": 0.13643449765268023
+            },
+            "restore_and_switch": {
+              "catch": 0.19155005660467628,
+              "false_alarm": 0.2396395448934354,
+              "average_calls": 1.5000000000000002,
+              "summed_logged_seconds": 0.336206311288865,
+              "observed_macro_fa_under_ceiling": false,
+              "utility": 0.13164017038131742
+            },
+            "ges_all_actions": {
+              "catch": 0.19155005660467628,
+              "false_alarm": 0.2396395448934354,
+              "average_calls": 1.5000000000000002,
+              "summed_logged_seconds": 0.336206311288865,
+              "observed_macro_fa_under_ceiling": false,
+              "utility": 0.13164017038131742
+            },
+            "static_all_actions": {
+              "catch": 0.19896196147513745,
+              "false_alarm": 0.2564547177211029,
+              "average_calls": 1.5000000000000002,
+              "summed_logged_seconds": 0.41511349444799184,
+              "observed_macro_fa_under_ceiling": false,
+              "utility": 0.1348482820448617
+            },
+            "routed": {
+              "catch": 0.2501936848958333,
+              "false_alarm": 0.31506798086240306,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.3843139783158242,
+              "observed_macro_fa_under_ceiling": false,
+              "utility": 0.17142668968023256
+            },
+            "oracle": {
+              "catch": 0.365625,
+              "false_alarm": 0.0734375,
+              "average_calls": 1.20625,
+              "summed_logged_seconds": 0.324999544748304,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": 0.34726562499999997
+            },
+            "stop": {
+              "catch": 0.05625,
+              "false_alarm": 0.0734375,
+              "average_calls": 1.0,
+              "summed_logged_seconds": 0.2428763525254908,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": 0.037890625
+            },
+            "risk_static": {
+              "catch": 0.1490430776486732,
+              "false_alarm": 0.1654315153817107,
+              "average_calls": 1.5000000000000002,
+              "summed_logged_seconds": 0.3710934640616962,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": 0.10768519880324552
+            },
+            "risk_routed": {
+              "catch": 0.1768945740703891,
+              "false_alarm": 0.19310973006716123,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.3831394855875861,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": 0.1286171415535988
+            }
+          },
+          "routing_minus_baseline": {
+            "ges_all_actions": {
+              "value": 0.03978651929891513,
+              "ci95": [
+                -0.0011298168026970268,
+                0.08159107231260698
+              ]
+            },
+            "static_all_actions": {
+              "value": 0.03657840763537083,
+              "ci95": [
+                -0.006959499530858997,
+                0.07918389192455196
+              ]
+            }
+          },
+          "risk_routed_minus_risk_static": {
+            "value": 0.02093194275035328,
+            "ci95": [
+              -0.0009843077875148693,
+              0.04361584069651972
+            ]
+          }
+        },
+        "0.5": {
+          "metrics": {
+            "repeat": {
+              "catch": 0.07441053720960916,
+              "false_alarm": 0.09347188274636892,
+              "average_calls": 1.5000000000000002,
+              "summed_logged_seconds": 0.364540243624706,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": 0.027674595836424704
+            },
+            "restore": {
+              "catch": 0.05625,
+              "false_alarm": 0.07421875,
+              "average_calls": 1.5000000000000002,
+              "summed_logged_seconds": 0.3721048147048952,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": 0.019140625
+            },
+            "switch": {
+              "catch": 0.2005362191747927,
+              "false_alarm": 0.25640688608844986,
+              "average_calls": 1.5000000000000002,
+              "summed_logged_seconds": 0.46503375558454024,
+              "observed_macro_fa_under_ceiling": false,
+              "utility": 0.07233277613056777
+            },
+            "restore_and_switch": {
+              "catch": 0.19155005660467628,
+              "false_alarm": 0.2396395448934354,
+              "average_calls": 1.5000000000000002,
+              "summed_logged_seconds": 0.336206311288865,
+              "observed_macro_fa_under_ceiling": false,
+              "utility": 0.07173028415795858
+            },
+            "ges_all_actions": {
+              "catch": 0.16068177627819163,
+              "false_alarm": 0.21651216214390234,
+              "average_calls": 1.5000000000000002,
+              "summed_logged_seconds": 0.3443109114556311,
+              "observed_macro_fa_under_ceiling": false,
+              "utility": 0.052425695206240464
+            },
+            "static_all_actions": {
+              "catch": 0.1566757190094692,
+              "false_alarm": 0.22305412064016528,
+              "average_calls": 1.5000000000000002,
+              "summed_logged_seconds": 0.38325723378472437,
+              "observed_macro_fa_under_ceiling": false,
+              "utility": 0.045148658689386556
+            },
+            "routed": {
+              "catch": 0.1953125,
+              "false_alarm": 0.3053689936155914,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.3809318082059797,
+              "observed_macro_fa_under_ceiling": false,
+              "utility": 0.042628003192204306
+            },
+            "oracle": {
+              "catch": 0.365625,
+              "false_alarm": 0.0734375,
+              "average_calls": 1.20625,
+              "summed_logged_seconds": 0.324999544748304,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": 0.32890624999999996
+            },
+            "stop": {
+              "catch": 0.05625,
+              "false_alarm": 0.0734375,
+              "average_calls": 1.0,
+              "summed_logged_seconds": 0.2428763525254908,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": 0.01953125
+            },
+            "risk_static": {
+              "catch": 0.1490430776486732,
+              "false_alarm": 0.1654315153817107,
+              "average_calls": 1.5000000000000002,
+              "summed_logged_seconds": 0.3710934640616962,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": 0.06632731995781785
+            },
+            "risk_routed": {
+              "catch": 0.14368415372448295,
+              "false_alarm": 0.1762550334827904,
+              "average_calls": 1.5000000000000002,
+              "summed_logged_seconds": 0.37876677836307926,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": 0.05555663698308776
+            }
+          },
+          "routing_minus_baseline": {
+            "ges_all_actions": {
+              "value": -0.009797692014036158,
+              "ci95": [
+                -0.06815010961091637,
+                0.04977621922388327
+              ]
+            },
+            "static_all_actions": {
+              "value": -0.0025206554971822503,
+              "ci95": [
+                -0.05782436119546834,
+                0.053041630795976104
+              ]
+            }
+          },
+          "risk_routed_minus_risk_static": {
+            "value": -0.010770682974730092,
+            "ci95": [
+              -0.03637996818484271,
+              0.014311449532858303
+            ]
+          }
+        },
+        "1.0": {
+          "metrics": {
+            "repeat": {
+              "catch": 0.07441053720960916,
+              "false_alarm": 0.09347188274636892,
+              "average_calls": 1.5000000000000002,
+              "summed_logged_seconds": 0.364540243624706,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": -0.019061345536759755
+            },
+            "restore": {
+              "catch": 0.05625,
+              "false_alarm": 0.07421875,
+              "average_calls": 1.5000000000000002,
+              "summed_logged_seconds": 0.3721048147048952,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": -0.01796875
+            },
+            "switch": {
+              "catch": 0.2005362191747927,
+              "false_alarm": 0.25640688608844986,
+              "average_calls": 1.5000000000000002,
+              "summed_logged_seconds": 0.46503375558454024,
+              "observed_macro_fa_under_ceiling": false,
+              "utility": -0.05587066691365716
+            },
+            "restore_and_switch": {
+              "catch": 0.19155005660467628,
+              "false_alarm": 0.2396395448934354,
+              "average_calls": 1.5000000000000002,
+              "summed_logged_seconds": 0.336206311288865,
+              "observed_macro_fa_under_ceiling": false,
+              "utility": -0.048089488288759114
+            },
+            "ges_all_actions": {
+              "catch": 0.1316157648961398,
+              "false_alarm": 0.14300344898856832,
+              "average_calls": 1.5000000000000002,
+              "summed_logged_seconds": 0.3527971143122557,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": -0.011387684092428518
+            },
+            "static_all_actions": {
+              "catch": 0.12849076489613978,
+              "false_alarm": 0.14456594898856828,
+              "average_calls": 1.5000000000000002,
+              "summed_logged_seconds": 0.3677333898348271,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": -0.0160751840924285
+            },
+            "routed": {
+              "catch": 0.14404296875,
+              "false_alarm": 0.2564453125,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.3701121692783153,
+              "observed_macro_fa_under_ceiling": false,
+              "utility": -0.11240234375000002
+            },
+            "oracle": {
+              "catch": 0.365625,
+              "false_alarm": 0.0734375,
+              "average_calls": 1.20625,
+              "summed_logged_seconds": 0.324999544748304,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": 0.2921875
+            },
+            "stop": {
+              "catch": 0.05625,
+              "false_alarm": 0.0734375,
+              "average_calls": 1.0,
+              "summed_logged_seconds": 0.2428763525254908,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": -0.0171875
+            },
+            "risk_static": {
+              "catch": 0.1490430776486732,
+              "false_alarm": 0.1654315153817107,
+              "average_calls": 1.5000000000000002,
+              "summed_logged_seconds": 0.3710934640616962,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": -0.016388437733037498
+            },
+            "risk_routed": {
+              "catch": 0.1490430776486732,
+              "false_alarm": 0.1654315153817107,
+              "average_calls": 1.5000000000000002,
+              "summed_logged_seconds": 0.3710934640616962,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": -0.016388437733037498
+            }
+          },
+          "routing_minus_baseline": {
+            "ges_all_actions": {
+              "value": -0.1010146596575715,
+              "ci95": [
+                -0.2007395331542917,
+                -0.006140027044436317
+              ]
+            },
+            "static_all_actions": {
+              "value": -0.09632715965757152,
+              "ci95": [
+                -0.1952001449769297,
+                -0.001303477124700148
+              ]
+            }
+          },
+          "risk_routed_minus_risk_static": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "2.0": {
+          "metrics": {
+            "repeat": {
+              "catch": 0.07441053720960916,
+              "false_alarm": 0.09347188274636892,
+              "average_calls": 1.5000000000000002,
+              "summed_logged_seconds": 0.364540243624706,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": -0.11253322828312867
+            },
+            "restore": {
+              "catch": 0.05625,
+              "false_alarm": 0.07421875,
+              "average_calls": 1.5000000000000002,
+              "summed_logged_seconds": 0.3721048147048952,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": -0.0921875
+            },
+            "switch": {
+              "catch": 0.2005362191747927,
+              "false_alarm": 0.25640688608844986,
+              "average_calls": 1.5000000000000002,
+              "summed_logged_seconds": 0.46503375558454024,
+              "observed_macro_fa_under_ceiling": false,
+              "utility": -0.312277553002107
+            },
+            "restore_and_switch": {
+              "catch": 0.19155005660467628,
+              "false_alarm": 0.2396395448934354,
+              "average_calls": 1.5000000000000002,
+              "summed_logged_seconds": 0.336206311288865,
+              "observed_macro_fa_under_ceiling": false,
+              "utility": -0.2877290331821945
+            },
+            "ges_all_actions": {
+              "catch": 0.0692203443877551,
+              "false_alarm": 0.13002232142857145,
+              "average_calls": 1.5000000000000002,
+              "summed_logged_seconds": 0.36667777176364136,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": -0.1908242984693878
+            },
+            "static_all_actions": {
+              "catch": 0.0692203443877551,
+              "false_alarm": 0.13002232142857145,
+              "average_calls": 1.5000000000000002,
+              "summed_logged_seconds": 0.36667777176364136,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": -0.1908242984693878
+            },
+            "routed": {
+              "catch": 0.0828125,
+              "false_alarm": 0.1731971153846154,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.37841497428940574,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": -0.2635817307692308
+            },
+            "oracle": {
+              "catch": 0.365625,
+              "false_alarm": 0.0734375,
+              "average_calls": 1.20625,
+              "summed_logged_seconds": 0.324999544748304,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": 0.21874999999999997
+            },
+            "stop": {
+              "catch": 0.05625,
+              "false_alarm": 0.0734375,
+              "average_calls": 1.0,
+              "summed_logged_seconds": 0.2428763525254908,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": -0.09062500000000001
+            },
+            "risk_static": {
+              "catch": 0.1490430776486732,
+              "false_alarm": 0.1654315153817107,
+              "average_calls": 1.5000000000000002,
+              "summed_logged_seconds": 0.3710934640616962,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": -0.1818199531147482
+            },
+            "risk_routed": {
+              "catch": 0.14572180003814356,
+              "false_alarm": 0.16319309342630764,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.37290682680457826,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": -0.18066438681447172
+            }
+          },
+          "routing_minus_baseline": {
+            "ges_all_actions": {
+              "value": -0.07275743229984301,
+              "ci95": [
+                -0.20743102668842883,
+                0.04712338517661082
+              ]
+            },
+            "static_all_actions": {
+              "value": -0.07275743229984301,
+              "ci95": [
+                -0.20743102668842883,
+                0.04712338517661082
+              ]
+            }
+          },
+          "risk_routed_minus_risk_static": {
+            "value": 0.0011555663002764671,
+            "ci95": [
+              -0.016481831969960826,
+              0.023253823090275762
+            ]
+          }
+        }
+      },
+      "system": {
+        "0.25": {
+          "metrics": {
+            "repeat": {
+              "catch": 0.07715201143180819,
+              "false_alarm": 0.0953846335723694,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.3648486365729417,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": 0.05330585303871584
+            },
+            "restore": {
+              "catch": 0.05625,
+              "false_alarm": 0.07423938679245283,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.3723964473500075,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": 0.0376901533018868
+            },
+            "switch": {
+              "catch": 0.20598835172449462,
+              "false_alarm": 0.26970112749114084,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.46597998240134897,
+              "observed_macro_fa_under_ceiling": false,
+              "utility": 0.1385630698517094
+            },
+            "restore_and_switch": {
+              "catch": 0.19591236209787,
+              "false_alarm": 0.2522846436459074,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.33633142564173124,
+              "observed_macro_fa_under_ceiling": false,
+              "utility": 0.13284120118639314
+            },
+            "ges_all_actions": {
+              "catch": 0.1942829393790618,
+              "false_alarm": 0.2522846436459074,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.36737584694432296,
+              "observed_macro_fa_under_ceiling": false,
+              "utility": 0.13121177846758494
+            },
+            "static_all_actions": {
+              "catch": 0.20442585172449462,
+              "false_alarm": 0.2681386274911408,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.40306751092854337,
+              "observed_macro_fa_under_ceiling": false,
+              "utility": 0.13739119485170942
+            },
+            "routed": {
+              "catch": 0.19227130705199844,
+              "false_alarm": 0.25641308401287993,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.3580563019919409,
+              "observed_macro_fa_under_ceiling": false,
+              "utility": 0.12816803604877847
+            },
+            "oracle": {
+              "catch": 0.35234374999999996,
+              "false_alarm": 0.0734375,
+              "average_calls": 1.1973958333333334,
+              "summed_logged_seconds": 0.320833833287146,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": 0.33398437499999994
+            },
+            "stop": {
+              "catch": 0.05625,
+              "false_alarm": 0.0734375,
+              "average_calls": 1.0,
+              "summed_logged_seconds": 0.2428763525254908,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": 0.037890625
+            },
+            "risk_static": {
+              "catch": 0.15571906451658238,
+              "false_alarm": 0.1855029496077056,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.35876204577118653,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": 0.10934332711465597
+            },
+            "risk_routed": {
+              "catch": 0.15571906451658238,
+              "false_alarm": 0.1855029496077056,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.3628685347664333,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": 0.10934332711465597
+            }
+          },
+          "routing_minus_baseline": {
+            "ges_all_actions": {
+              "value": -0.0030437424188064915,
+              "ci95": [
+                -0.011546029123786113,
+                0.0032007211935034053
+              ]
+            },
+            "static_all_actions": {
+              "value": -0.009223158802930967,
+              "ci95": [
+                -0.027350899675487497,
+                0.00602070338727991
+              ]
+            }
+          },
+          "risk_routed_minus_risk_static": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              2.7755575615628914e-17
+            ]
+          }
+        },
+        "0.5": {
+          "metrics": {
+            "repeat": {
+              "catch": 0.07715201143180819,
+              "false_alarm": 0.0953846335723694,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.3648486365729417,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": 0.029459694645623494
+            },
+            "restore": {
+              "catch": 0.05625,
+              "false_alarm": 0.07423938679245283,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.3723964473500075,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": 0.019130306603773586
+            },
+            "switch": {
+              "catch": 0.20598835172449462,
+              "false_alarm": 0.26970112749114084,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.46597998240134897,
+              "observed_macro_fa_under_ceiling": false,
+              "utility": 0.0711377879789242
+            },
+            "restore_and_switch": {
+              "catch": 0.19591236209787,
+              "false_alarm": 0.2522846436459074,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.33633142564173124,
+              "observed_macro_fa_under_ceiling": false,
+              "utility": 0.06977004027491629
+            },
+            "ges_all_actions": {
+              "catch": 0.1880329393790618,
+              "false_alarm": 0.2522846436459074,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.3675975425593356,
+              "observed_macro_fa_under_ceiling": false,
+              "utility": 0.061890617556108085
+            },
+            "static_all_actions": {
+              "catch": 0.18986063433319023,
+              "false_alarm": 0.26422558401287993,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.3891956342185235,
+              "observed_macro_fa_under_ceiling": false,
+              "utility": 0.05774784232675026
+            },
+            "routed": {
+              "catch": 0.19227130705199844,
+              "false_alarm": 0.25641308401287993,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.3580563019919409,
+              "observed_macro_fa_under_ceiling": false,
+              "utility": 0.06406476504555847
+            },
+            "oracle": {
+              "catch": 0.35234374999999996,
+              "false_alarm": 0.0734375,
+              "average_calls": 1.1973958333333334,
+              "summed_logged_seconds": 0.320833833287146,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": 0.31562499999999993
+            },
+            "stop": {
+              "catch": 0.05625,
+              "false_alarm": 0.0734375,
+              "average_calls": 1.0,
+              "summed_logged_seconds": 0.2428763525254908,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": 0.01953125
+            },
+            "risk_static": {
+              "catch": 0.15571906451658238,
+              "false_alarm": 0.1855029496077056,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.35876204577118653,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": 0.06296758971272957
+            },
+            "risk_routed": {
+              "catch": 0.15571906451658238,
+              "false_alarm": 0.1855029496077056,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.35876204577118653,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": 0.06296758971272957
+            }
+          },
+          "routing_minus_baseline": {
+            "ges_all_actions": {
+              "value": 0.0021741474894503843,
+              "ci95": [
+                -0.011261789540003241,
+                0.018430419558469153
+              ]
+            },
+            "static_all_actions": {
+              "value": 0.00631692271880821,
+              "ci95": [
+                -0.008934565506326477,
+                0.023825543177407652
+              ]
+            }
+          },
+          "risk_routed_minus_risk_static": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "1.0": {
+          "metrics": {
+            "repeat": {
+              "catch": 0.07715201143180819,
+              "false_alarm": 0.0953846335723694,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.3648486365729417,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": -0.018232622140561205
+            },
+            "restore": {
+              "catch": 0.05625,
+              "false_alarm": 0.07423938679245283,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.3723964473500075,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": -0.01798938679245283
+            },
+            "switch": {
+              "catch": 0.20598835172449462,
+              "false_alarm": 0.26970112749114084,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.46597998240134897,
+              "observed_macro_fa_under_ceiling": false,
+              "utility": -0.06371277576664622
+            },
+            "restore_and_switch": {
+              "catch": 0.19591236209787,
+              "false_alarm": 0.2522846436459074,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.33633142564173124,
+              "observed_macro_fa_under_ceiling": false,
+              "utility": -0.05637228154803742
+            },
+            "ges_all_actions": {
+              "catch": 0.1443361097627226,
+              "false_alarm": 0.14847130810067127,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.3524276722264952,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": -0.004135198337948676
+            },
+            "static_all_actions": {
+              "catch": 0.13222673476272256,
+              "false_alarm": 0.13675255810067127,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.35689889390656415,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": -0.004525823337948709
+            },
+            "routed": {
+              "catch": 0.18575611209787,
+              "false_alarm": 0.2522846436459074,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.3366769670735836,
+              "observed_macro_fa_under_ceiling": false,
+              "utility": -0.06652853154803742
+            },
+            "oracle": {
+              "catch": 0.35234374999999996,
+              "false_alarm": 0.0734375,
+              "average_calls": 1.1973958333333334,
+              "summed_logged_seconds": 0.320833833287146,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": 0.27890624999999997
+            },
+            "stop": {
+              "catch": 0.05625,
+              "false_alarm": 0.0734375,
+              "average_calls": 1.0,
+              "summed_logged_seconds": 0.2428763525254908,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": -0.0171875
+            },
+            "risk_static": {
+              "catch": 0.15571906451658238,
+              "false_alarm": 0.1855029496077056,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.35876204577118653,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": -0.02978388509112323
+            },
+            "risk_routed": {
+              "catch": 0.1550408778986784,
+              "false_alarm": 0.18511759510079606,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.35724837197108755,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": -0.03007671720211766
+            }
+          },
+          "routing_minus_baseline": {
+            "ges_all_actions": {
+              "value": -0.06239333321008875,
+              "ci95": [
+                -0.11238140686139748,
+                -0.013453672365661752
+              ]
+            },
+            "static_all_actions": {
+              "value": -0.062002708210088714,
+              "ci95": [
+                -0.11440963590782689,
+                -0.01128966648354619
+              ]
+            }
+          },
+          "risk_routed_minus_risk_static": {
+            "value": -0.00029283211099442874,
+            "ci95": [
+              -0.0030154012000277995,
+              0.0027081356999254713
+            ]
+          }
+        },
+        "2.0": {
+          "metrics": {
+            "repeat": {
+              "catch": 0.07715201143180819,
+              "false_alarm": 0.0953846335723694,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.3648486365729417,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": -0.1136172557129306
+            },
+            "restore": {
+              "catch": 0.05625,
+              "false_alarm": 0.07423938679245283,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.3723964473500075,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": -0.09222877358490567
+            },
+            "switch": {
+              "catch": 0.20598835172449462,
+              "false_alarm": 0.26970112749114084,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.46597998240134897,
+              "observed_macro_fa_under_ceiling": false,
+              "utility": -0.3334139032577871
+            },
+            "restore_and_switch": {
+              "catch": 0.19591236209787,
+              "false_alarm": 0.2522846436459074,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.33633142564173124,
+              "observed_macro_fa_under_ceiling": false,
+              "utility": -0.30865692519394483
+            },
+            "ges_all_actions": {
+              "catch": 0.060278670812691046,
+              "false_alarm": 0.08228390385088366,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.37254915724784643,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": -0.10428913688907628
+            },
+            "static_all_actions": {
+              "catch": 0.059056603773584904,
+              "false_alarm": 0.08065448113207546,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.37264996814735035,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": -0.10225235849056602
+            },
+            "routed": {
+              "catch": 0.08441141163837912,
+              "false_alarm": 0.1066961744930855,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.36784486822239126,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": -0.12898093734779187
+            },
+            "oracle": {
+              "catch": 0.35234374999999996,
+              "false_alarm": 0.0734375,
+              "average_calls": 1.1973958333333334,
+              "summed_logged_seconds": 0.320833833287146,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": 0.20546874999999995
+            },
+            "stop": {
+              "catch": 0.05625,
+              "false_alarm": 0.0734375,
+              "average_calls": 1.0,
+              "summed_logged_seconds": 0.2428763525254908,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": -0.09062500000000001
+            },
+            "risk_static": {
+              "catch": 0.15571906451658238,
+              "false_alarm": 0.1855029496077056,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.35876204577118653,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": -0.21528683469882884
+            },
+            "risk_routed": {
+              "catch": 0.16066487398810902,
+              "false_alarm": 0.19860577138343563,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.3577912550959908,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": -0.23654666877876224
+            }
+          },
+          "routing_minus_baseline": {
+            "ges_all_actions": {
+              "value": -0.024691800458715593,
+              "ci95": [
+                -0.08846432699672044,
+                0.024002669865776146
+              ]
+            },
+            "static_all_actions": {
+              "value": -0.02672857885722585,
+              "ci95": [
+                -0.08973912010714973,
+                0.021529518490485185
+              ]
+            }
+          },
+          "risk_routed_minus_risk_static": {
+            "value": -0.0212598340799334,
+            "ci95": [
+              -0.06617429700659937,
+              0.008236907936617171
+            ]
+          }
+        }
+      }
+    }
+  },
+  "pool_sensitivity": {
+    "coverage": {
+      "3.1": {
+        "trace_mode_items": 60,
+        "ambiguous_ids_dropped": 0,
+        "unpaired_ids": 0,
+        "seed_blocks_per_trace": {
+          "8": 60
+        }
+      },
+      "3.2": {
+        "trace_mode_items": 60,
+        "ambiguous_ids_dropped": 0,
+        "unpaired_ids": 0,
+        "seed_blocks_per_trace": {
+          "8": 60
+        }
+      }
+    },
+    "trace_clusters": 116,
+    "arms": {
+      "qwen_truncate": {
+        "catch": 0.0578125,
+        "false_alarm": 0.053125000000000006,
+        "utility": {
+          "0.25": {
+            "value": 0.04453125,
+            "ci95": [
+              0.00884255376122914,
+              0.08440279247433852
+            ]
+          },
+          "0.5": {
+            "value": 0.03125,
+            "ci95": [
+              -0.011522549257105946,
+              0.07543454207833354
+            ]
+          },
+          "1.0": {
+            "value": 0.004687499999999997,
+            "ci95": [
+              -0.059168510765550235,
+              0.06064116900386847
+            ]
+          },
+          "2.0": {
+            "value": -0.04843750000000001,
+            "ci95": [
+              -0.1610847714848716,
+              0.041548823639816226
+            ]
+          }
+        }
+      },
+      "qwen_evidence": {
+        "catch": 0.0453125,
+        "false_alarm": 0.03125,
+        "utility": {
+          "0.25": {
+            "value": 0.0375,
+            "ci95": [
+              0.0066282505467077585,
+              0.0737530295321253
+            ]
+          },
+          "0.5": {
+            "value": 0.0296875,
+            "ci95": [
+              -0.004631694677211816,
+              0.06672205079948647
+            ]
+          },
+          "1.0": {
+            "value": 0.014062499999999999,
+            "ci95": [
+              -0.032693687102394765,
+              0.05883023551968863
+            ]
+          },
+          "2.0": {
+            "value": -0.0171875,
+            "ci95": [
+              -0.09689957029504788,
+              0.048368661428709145
+            ]
+          }
+        }
+      },
+      "mistral_truncate": {
+        "catch": 0.30781250000000004,
+        "false_alarm": 0.40625,
+        "utility": {
+          "0.25": {
+            "value": 0.20625000000000004,
+            "ci95": [
+              0.12175601803422646,
+              0.2928118890108718
+            ]
+          },
+          "0.5": {
+            "value": 0.10468750000000004,
+            "ci95": [
+              0.005579371110069649,
+              0.20236929898648642
+            ]
+          },
+          "1.0": {
+            "value": -0.09843749999999996,
+            "ci95": [
+              -0.23881299132990513,
+              0.03866089880345222
+            ]
+          },
+          "2.0": {
+            "value": -0.5046875,
+            "ci95": [
+              -0.7495847041130398,
+              -0.2655253422153302
+            ]
+          }
+        }
+      },
+      "mistral_evidence": {
+        "catch": 0.26875,
+        "false_alarm": 0.38125,
+        "utility": {
+          "0.25": {
+            "value": 0.1734375,
+            "ci95": [
+              0.0947979027511124,
+              0.25559542244430605
+            ]
+          },
+          "0.5": {
+            "value": 0.078125,
+            "ci95": [
+              -0.015131735150417198,
+              0.1734833362668544
+            ]
+          },
+          "1.0": {
+            "value": -0.11249999999999999,
+            "ci95": [
+              -0.2503303268472608,
+              0.023434732910163292
+            ]
+          },
+          "2.0": {
+            "value": -0.49374999999999997,
+            "ci95": [
+              -0.7369665937185961,
+              -0.2544397328758289
+            ]
+          }
+        }
+      }
+    },
+    "contrasts": {
+      "restore_qwen": {
+        "catch": -0.0125,
+        "false_alarm": -0.021875000000000002,
+        "utility": {
+          "0.25": {
+            "value": -0.00703125,
+            "ci95": [
+              -0.030286104441336472,
+              0.010708672975960202
+            ]
+          },
+          "0.5": {
+            "value": -0.0015624999999999997,
+            "ci95": [
+              -0.028532994688735176,
+              0.024836872686137358
+            ]
+          },
+          "1.0": {
+            "value": 0.009375000000000001,
+            "ci95": [
+              -0.028342077529325514,
+              0.05608711592807255
+            ]
+          },
+          "2.0": {
+            "value": 0.03125,
+            "ci95": [
+              -0.03125,
+              0.1220935822898032
+            ]
+          }
+        }
+      },
+      "switch_truncate": {
+        "catch": 0.25,
+        "false_alarm": 0.353125,
+        "utility": {
+          "0.25": {
+            "value": 0.16171875,
+            "ci95": [
+              0.08487254429387484,
+              0.2418331192085689
+            ]
+          },
+          "0.5": {
+            "value": 0.07343749999999999,
+            "ci95": [
+              -0.0189523992858382,
+              0.1640431836392527
+            ]
+          },
+          "1.0": {
+            "value": -0.10312500000000002,
+            "ci95": [
+              -0.24029704958273793,
+              0.032700726234289997
+            ]
+          },
+          "2.0": {
+            "value": -0.45625000000000004,
+            "ci95": [
+              -0.6996003772624059,
+              -0.2206069311039272
+            ]
+          }
+        }
+      },
+      "restore_mistral": {
+        "catch": -0.0390625,
+        "false_alarm": -0.025,
+        "utility": {
+          "0.25": {
+            "value": -0.0328125,
+            "ci95": [
+              -0.07302014380759954,
+              0.0040056489181884624
+            ]
+          },
+          "0.5": {
+            "value": -0.0265625,
+            "ci95": [
+              -0.0722847808978074,
+              0.017528579117353508
+            ]
+          },
+          "1.0": {
+            "value": -0.014062499999999999,
+            "ci95": [
+              -0.07745071213912057,
+              0.051646311270503585
+            ]
+          },
+          "2.0": {
+            "value": 0.010937500000000003,
+            "ci95": [
+              -0.09871597245545018,
+              0.12912844967532464
+            ]
+          }
+        }
+      },
+      "switch_evidence": {
+        "catch": 0.2234375,
+        "false_alarm": 0.35,
+        "utility": {
+          "0.25": {
+            "value": 0.13593750000000002,
+            "ci95": [
+              0.0669015179639807,
+              0.20678896287851162
+            ]
+          },
+          "0.5": {
+            "value": 0.04843750000000002,
+            "ci95": [
+              -0.03793065499226003,
+              0.13556268264723612
+            ]
+          },
+          "1.0": {
+            "value": -0.12656249999999997,
+            "ci95": [
+              -0.26000072841398275,
+              0.008035161031211734
+            ]
+          },
+          "2.0": {
+            "value": -0.47656249999999994,
+            "ci95": [
+              -0.7237992320550959,
+              -0.23568379178406484
+            ]
+          }
+        }
+      },
+      "restore_and_switch": {
+        "catch": 0.2109375,
+        "false_alarm": 0.328125,
+        "utility": {
+          "0.25": {
+            "value": 0.12890625,
+            "ci95": [
+              0.060905984390323624,
+              0.20002894044936737
+            ]
+          },
+          "0.5": {
+            "value": 0.046875,
+            "ci95": [
+              -0.03873281572885115,
+              0.13318493440436371
+            ]
+          },
+          "1.0": {
+            "value": -0.1171875,
+            "ci95": [
+              -0.2509589897302193,
+              0.017277238725947868
+            ]
+          },
+          "2.0": {
+            "value": -0.4453125,
+            "ci95": [
+              -0.6938744966345215,
+              -0.2036222699270513
+            ]
+          }
+        }
+      },
+      "interaction": {
+        "catch": -0.0265625,
+        "false_alarm": -0.0031249999999999993,
+        "utility": {
+          "0.25": {
+            "value": -0.02578125,
+            "ci95": [
+              -0.07237272629397669,
+              0.02002337358394446
+            ]
+          },
+          "0.5": {
+            "value": -0.025,
+            "ci95": [
+              -0.07862526648686081,
+              0.028574566312752254
+            ]
+          },
+          "1.0": {
+            "value": -0.0234375,
+            "ci95": [
+              -0.09491991441671842,
+              0.050207050207437584
+            ]
+          },
+          "2.0": {
+            "value": -0.0203125,
+            "ci95": [
+              -0.14216401242407997,
+              0.10615709811022307
+            ]
+          }
+        }
+      }
+    },
+    "by_mode": {
+      "3.1": {
+        "qwen_truncate": {
+          "catch": 0.1,
+          "false_alarm": 0.08125,
+          "utility": {
+            "0.25": {
+              "value": 0.07968750000000001,
+              "ci95": [
+                0.012462635021228768,
+                0.15380821078431356
+              ]
+            },
+            "0.5": {
+              "value": 0.059375000000000004,
+              "ci95": [
+                -0.018061655405405403,
+                0.14093239379084965
+              ]
+            },
+            "1.0": {
+              "value": 0.018750000000000003,
+              "ci95": [
+                -0.09264315348174842,
+                0.12025345292579252
+              ]
+            },
+            "2.0": {
+              "value": -0.0625,
+              "ci95": [
+                -0.25901331941413464,
+                0.0932154605263156
+              ]
+            }
+          }
+        },
+        "qwen_evidence": {
+          "catch": 0.075,
+          "false_alarm": 0.03125,
+          "utility": {
+            "0.25": {
+              "value": 0.0671875,
+              "ci95": [
+                0.010890151515151514,
+                0.13333806818181812
+              ]
+            },
+            "0.5": {
+              "value": 0.059375,
+              "ci95": [
+                -0.0005349099099099094,
+                0.12812567934782607
+              ]
+            },
+            "1.0": {
+              "value": 0.04375,
+              "ci95": [
+                -0.028574929971988797,
+                0.11979325457317071
+              ]
+            },
+            "2.0": {
+              "value": 0.012499999999999997,
+              "ci95": [
+                -0.09822158859987806,
+                0.10841159759358285
+              ]
+            }
+          }
+        },
+        "mistral_truncate": {
+          "catch": 0.353125,
+          "false_alarm": 0.575,
+          "utility": {
+            "0.25": {
+              "value": 0.20937500000000003,
+              "ci95": [
+                0.06974205847657568,
+                0.35782757675438587
+              ]
+            },
+            "0.5": {
+              "value": 0.06562500000000004,
+              "ci95": [
+                -0.0961535586124402,
+                0.23186517429938472
+              ]
+            },
+            "1.0": {
+              "value": -0.22187499999999993,
+              "ci95": [
+                -0.4477284725078843,
+                0.010027910685805285
+              ]
+            },
+            "2.0": {
+              "value": -0.7968749999999999,
+              "ci95": [
+                -1.1870334227706365,
+                -0.3904544240481742
+              ]
+            }
+          }
+        },
+        "mistral_evidence": {
+          "catch": 0.284375,
+          "false_alarm": 0.50625,
+          "utility": {
+            "0.25": {
+              "value": 0.1578125,
+              "ci95": [
+                0.0362098273103708,
+                0.28491214322375075
+              ]
+            },
+            "0.5": {
+              "value": 0.03125,
+              "ci95": [
+                -0.11315276145710927,
+                0.18158201951951938
+              ]
+            },
+            "1.0": {
+              "value": -0.221875,
+              "ci95": [
+                -0.43494993763858086,
+                -0.009487228835371021
+              ]
+            },
+            "2.0": {
+              "value": -0.7281249999999999,
+              "ci95": [
+                -1.1018753260727794,
+                -0.35414186507936546
+              ]
+            }
+          }
+        }
+      },
+      "3.2": {
+        "qwen_truncate": {
+          "catch": 0.015625,
+          "false_alarm": 0.025,
+          "utility": {
+            "0.25": {
+              "value": 0.009375,
+              "ci95": [
+                -0.013888888888888888,
+                0.03562723214285712
+              ]
+            },
+            "0.5": {
+              "value": 0.0031249999999999993,
+              "ci95": [
+                -0.03139185627081021,
+                0.03333333333333333
+              ]
+            },
+            "1.0": {
+              "value": -0.009375000000000001,
+              "ci95": [
+                -0.07142857142857142,
+                0.03205128205128205
+              ]
+            },
+            "2.0": {
+              "value": -0.034375,
+              "ci95": [
+                -0.15341500946969697,
+                0.03197674418604651
+              ]
+            }
+          }
+        },
+        "qwen_evidence": {
+          "catch": 0.015625,
+          "false_alarm": 0.03125,
+          "utility": {
+            "0.25": {
+              "value": 0.0078125,
+              "ci95": [
+                -0.015625,
+                0.03423737916219119
+              ]
+            },
+            "0.5": {
+              "value": 0.0,
+              "ci95": [
+                -0.03515625,
+                0.030819662012165985
+              ]
+            },
+            "1.0": {
+              "value": -0.015625,
+              "ci95": [
+                -0.07693452380952381,
+                0.027777777777777776
+              ]
+            },
+            "2.0": {
+              "value": -0.046875,
+              "ci95": [
+                -0.16616857572827648,
+                0.026166615667074608
+              ]
+            }
+          }
+        },
+        "mistral_truncate": {
+          "catch": 0.2625,
+          "false_alarm": 0.2375,
+          "utility": {
+            "0.25": {
+              "value": 0.203125,
+              "ci95": [
+                0.1047544642857143,
+                0.3051396068295739
+              ]
+            },
+            "0.5": {
+              "value": 0.14375000000000002,
+              "ci95": [
+                0.028593191964285714,
+                0.2591554054054053
+              ]
+            },
+            "1.0": {
+              "value": 0.025000000000000022,
+              "ci95": [
+                -0.1432958127135619,
+                0.18500450689289494
+              ]
+            },
+            "2.0": {
+              "value": -0.21249999999999997,
+              "ci95": [
+                -0.5075594096334185,
+                0.06138392857142855
+              ]
+            }
+          }
+        },
+        "mistral_evidence": {
+          "catch": 0.253125,
+          "false_alarm": 0.25625,
+          "utility": {
+            "0.25": {
+              "value": 0.1890625,
+              "ci95": [
+                0.09027182782537739,
+                0.2949921023999795
+              ]
+            },
+            "0.5": {
+              "value": 0.125,
+              "ci95": [
+                0.006547619047619052,
+                0.24459323721042456
+              ]
+            },
+            "1.0": {
+              "value": -0.003124999999999989,
+              "ci95": [
+                -0.17835975602709014,
+                0.16455097591362106
+              ]
+            },
+            "2.0": {
+              "value": -0.25937499999999997,
+              "ci95": [
+                -0.5762400793650794,
+                0.027060110985250026
+              ]
+            }
+          }
+        }
+      }
+    },
+    "residual_patterns": {
+      "3.1": {
+        "missed_errors": {
+          "accepted_seed_blocks": 288,
+          "restore_only_vs_switch": {
+            "seed_blocks": 0,
+            "conditional_rate": {
+              "value": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "switch_only_vs_restore": {
+            "seed_blocks": 85,
+            "conditional_rate": {
+              "value": 0.2951388888888889,
+              "ci95": [
+                0.16948085599317156,
+                0.4350655046707678
+              ]
+            }
+          },
+          "both_single_changes": {
+            "seed_blocks": 0,
+            "conditional_rate": {
+              "value": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "neither_single_change": {
+            "seed_blocks": 203,
+            "conditional_rate": {
+              "value": 0.7048611111111112,
+              "ci95": [
+                0.5649344953292322,
+                0.8305191440068282
+              ]
+            }
+          },
+          "restore_only_vs_switch_and_repeat": {
+            "seed_blocks": 0,
+            "conditional_rate": {
+              "value": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "switch_only_vs_restore_and_repeat": {
+            "seed_blocks": 73,
+            "conditional_rate": {
+              "value": 0.2534722222222222,
+              "ci95": [
+                0.1391941391941392,
+                0.3858712152906439
+              ]
+            }
+          }
+        },
+        "accepted_clean": {
+          "accepted_seed_blocks": 147,
+          "restore_only_vs_switch": {
+            "seed_blocks": 0,
+            "conditional_rate": {
+              "value": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "switch_only_vs_restore": {
+            "seed_blocks": 81,
+            "conditional_rate": {
+              "value": 0.5510204081632653,
+              "ci95": [
+                0.36362283549783553,
+                0.7415075707702434
+              ]
+            }
+          },
+          "both_single_changes": {
+            "seed_blocks": 0,
+            "conditional_rate": {
+              "value": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "neither_single_change": {
+            "seed_blocks": 66,
+            "conditional_rate": {
+              "value": 0.4489795918367347,
+              "ci95": [
+                0.2584924292297564,
+                0.6363771645021643
+              ]
+            }
+          },
+          "restore_only_vs_switch_and_repeat": {
+            "seed_blocks": 0,
+            "conditional_rate": {
+              "value": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "switch_only_vs_restore_and_repeat": {
+            "seed_blocks": 73,
+            "conditional_rate": {
+              "value": 0.4965986394557823,
+              "ci95": [
+                0.3164390406395736,
+                0.6774193548387096
+              ]
+            }
+          }
+        }
+      },
+      "3.2": {
+        "missed_errors": {
+          "accepted_seed_blocks": 315,
+          "restore_only_vs_switch": {
+            "seed_blocks": 0,
+            "conditional_rate": {
+              "value": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "switch_only_vs_restore": {
+            "seed_blocks": 81,
+            "conditional_rate": {
+              "value": 0.2571428571428571,
+              "ci95": [
+                0.16874904141104297,
+                0.35466824324324325
+              ]
+            }
+          },
+          "both_single_changes": {
+            "seed_blocks": 0,
+            "conditional_rate": {
+              "value": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "neither_single_change": {
+            "seed_blocks": 234,
+            "conditional_rate": {
+              "value": 0.7428571428571429,
+              "ci95": [
+                0.6453317567567567,
+                0.831250958588957
+              ]
+            }
+          },
+          "restore_only_vs_switch_and_repeat": {
+            "seed_blocks": 0,
+            "conditional_rate": {
+              "value": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "switch_only_vs_restore_and_repeat": {
+            "seed_blocks": 79,
+            "conditional_rate": {
+              "value": 0.2507936507936508,
+              "ci95": [
+                0.16303905254213286,
+                0.3465796065718705
+              ]
+            }
+          }
+        },
+        "accepted_clean": {
+          "accepted_seed_blocks": 156,
+          "restore_only_vs_switch": {
+            "seed_blocks": 0,
+            "conditional_rate": {
+              "value": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "switch_only_vs_restore": {
+            "seed_blocks": 37,
+            "conditional_rate": {
+              "value": 0.23717948717948717,
+              "ci95": [
+                0.1110977564102564,
+                0.3788009404388713
+              ]
+            }
+          },
+          "both_single_changes": {
+            "seed_blocks": 1,
+            "conditional_rate": {
+              "value": 0.00641025641025641,
+              "ci95": [
+                0.0,
+                0.02127659574468085
+              ]
+            }
+          },
+          "neither_single_change": {
+            "seed_blocks": 118,
+            "conditional_rate": {
+              "value": 0.7564102564102564,
+              "ci95": [
+                0.6083333333333333,
+                0.8881578947368421
+              ]
+            }
+          },
+          "restore_only_vs_switch_and_repeat": {
+            "seed_blocks": 0,
+            "conditional_rate": {
+              "value": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "switch_only_vs_restore_and_repeat": {
+            "seed_blocks": 36,
+            "conditional_rate": {
+              "value": 0.23076923076923078,
+              "ci95": [
+                0.11056985294117647,
+                0.3645833333333333
+              ]
+            }
+          }
+        }
+      }
+    },
+    "policies": {
+      "trace": {
+        "0.25": {
+          "metrics": {
+            "repeat": {
+              "catch": 0.07354905713957778,
+              "false_alarm": 0.07560471786369265,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.36469811032160737,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": 0.054647877673654616
+            },
+            "restore": {
+              "catch": 0.0578125,
+              "false_alarm": 0.0546875,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.3721137701624435,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": 0.044140625
+            },
+            "switch": {
+              "catch": 0.1959671033715802,
+              "false_alarm": 0.24981585040283266,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.5228174854009234,
+              "observed_macro_fa_under_ceiling": false,
+              "utility": 0.133513140770872
+            },
+            "restore_and_switch": {
+              "catch": 0.17613356489989457,
+              "false_alarm": 0.2374264598183771,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.587283860241651,
+              "observed_macro_fa_under_ceiling": false,
+              "utility": 0.1167769499453003
+            },
+            "ges_all_actions": {
+              "catch": 0.16412220126353097,
+              "false_alarm": 0.2165128587516268,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.40050695177345985,
+              "observed_macro_fa_under_ceiling": false,
+              "utility": 0.10999398657562427
+            },
+            "static_all_actions": {
+              "catch": 0.1959671033715802,
+              "false_alarm": 0.24981585040283266,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.5228174854009234,
+              "observed_macro_fa_under_ceiling": false,
+              "utility": 0.133513140770872
+            },
+            "routed": {
+              "catch": 0.240625,
+              "false_alarm": 0.33096590909090906,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.6014987501992092,
+              "observed_macro_fa_under_ceiling": false,
+              "utility": 0.15788352272727274
+            },
+            "oracle": {
+              "catch": 0.34375,
+              "false_alarm": 0.053125000000000006,
+              "average_calls": 1.190625,
+              "summed_logged_seconds": 0.34956580155849226,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": 0.33046875
+            },
+            "stop": {
+              "catch": 0.0578125,
+              "false_alarm": 0.053125000000000006,
+              "average_calls": 1.0,
+              "summed_logged_seconds": 0.2427878057579316,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": 0.04453125
+            },
+            "risk_static": {
+              "catch": 0.15507530729145874,
+              "false_alarm": 0.16344945499442987,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.4714772835928217,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": 0.11421294354285128
+            },
+            "risk_routed": {
+              "catch": 0.18618386334129072,
+              "false_alarm": 0.18601360193239141,
+              "average_calls": 1.4971428571428573,
+              "summed_logged_seconds": 0.470946669715978,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": 0.13968046285819286
+            }
+          },
+          "routing_minus_baseline": {
+            "ges_all_actions": {
+              "value": 0.04788953615164847,
+              "ci95": [
+                -0.0038114222771395262,
+                0.10272526682591926
+              ]
+            },
+            "static_all_actions": {
+              "value": 0.02437038195640072,
+              "ci95": [
+                -0.022606404930389887,
+                0.0698318577226393
+              ]
+            }
+          },
+          "risk_routed_minus_risk_static": {
+            "value": 0.025467519315341594,
+            "ci95": [
+              0.002492446371358668,
+              0.04994425624713637
+            ]
+          }
+        },
+        "0.5": {
+          "metrics": {
+            "repeat": {
+              "catch": 0.07354905713957778,
+              "false_alarm": 0.07560471786369265,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.36469811032160737,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": 0.03574669820773146
+            },
+            "restore": {
+              "catch": 0.0578125,
+              "false_alarm": 0.0546875,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.3721137701624435,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": 0.030468750000000003
+            },
+            "switch": {
+              "catch": 0.1959671033715802,
+              "false_alarm": 0.24981585040283266,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.5228174854009234,
+              "observed_macro_fa_under_ceiling": false,
+              "utility": 0.07105917817016386
+            },
+            "restore_and_switch": {
+              "catch": 0.17613356489989457,
+              "false_alarm": 0.2374264598183771,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.587283860241651,
+              "observed_macro_fa_under_ceiling": false,
+              "utility": 0.05742033499070602
+            },
+            "ges_all_actions": {
+              "catch": 0.14136673678265665,
+              "false_alarm": 0.17092952541829343,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.3702143745704633,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": 0.05590197407350994
+            },
+            "static_all_actions": {
+              "catch": 0.14711315404222103,
+              "false_alarm": 0.19938403222101453,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.47597716989717526,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": 0.047421137931713764
+            },
+            "routed": {
+              "catch": 0.165625,
+              "false_alarm": 0.27627840909090906,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.5493634683997808,
+              "observed_macro_fa_under_ceiling": false,
+              "utility": 0.027485795454545464
+            },
+            "oracle": {
+              "catch": 0.34375,
+              "false_alarm": 0.053125000000000006,
+              "average_calls": 1.190625,
+              "summed_logged_seconds": 0.34956580155849226,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": 0.3171875
+            },
+            "stop": {
+              "catch": 0.0578125,
+              "false_alarm": 0.053125000000000006,
+              "average_calls": 1.0,
+              "summed_logged_seconds": 0.2427878057579316,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": 0.03125
+            },
+            "risk_static": {
+              "catch": 0.15507530729145874,
+              "false_alarm": 0.16344945499442987,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.4714772835928217,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": 0.07335057979424381
+            },
+            "risk_routed": {
+              "catch": 0.15116905729145874,
+              "false_alarm": 0.17204320499442988,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.45922692509000945,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": 0.0651474547942438
+            }
+          },
+          "routing_minus_baseline": {
+            "ges_all_actions": {
+              "value": -0.028416178618964477,
+              "ci95": [
+                -0.08868026651720394,
+                0.031514097459767534
+              ]
+            },
+            "static_all_actions": {
+              "value": -0.0199353424771683,
+              "ci95": [
+                -0.07689320034171962,
+                0.036697120430651466
+              ]
+            }
+          },
+          "risk_routed_minus_risk_static": {
+            "value": -0.008203125000000006,
+            "ci95": [
+              -0.03277482330931264,
+              0.01571106206905836
+            ]
+          }
+        },
+        "1.0": {
+          "metrics": {
+            "repeat": {
+              "catch": 0.07354905713957778,
+              "false_alarm": 0.07560471786369265,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.36469811032160737,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": -0.002055660724114866
+            },
+            "restore": {
+              "catch": 0.0578125,
+              "false_alarm": 0.0546875,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.3721137701624435,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": 0.0031250000000000028
+            },
+            "switch": {
+              "catch": 0.1959671033715802,
+              "false_alarm": 0.24981585040283266,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.5228174854009234,
+              "observed_macro_fa_under_ceiling": false,
+              "utility": -0.053848747031252475
+            },
+            "restore_and_switch": {
+              "catch": 0.17613356489989457,
+              "false_alarm": 0.2374264598183771,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.587283860241651,
+              "observed_macro_fa_under_ceiling": false,
+              "utility": -0.06129289491848253
+            },
+            "ges_all_actions": {
+              "catch": 0.06875,
+              "false_alarm": 0.11662697124304267,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.3629624936163451,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": -0.04787697124304266
+            },
+            "static_all_actions": {
+              "catch": 0.09200831422018349,
+              "false_alarm": 0.11193947124304268,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.41342843349639186,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": -0.01993115702285919
+            },
+            "routed": {
+              "catch": 0.10312500000000001,
+              "false_alarm": 0.19687500000000002,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.40396593527996694,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": -0.09375000000000001
+            },
+            "oracle": {
+              "catch": 0.34375,
+              "false_alarm": 0.053125000000000006,
+              "average_calls": 1.190625,
+              "summed_logged_seconds": 0.34956580155849226,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": 0.290625
+            },
+            "stop": {
+              "catch": 0.0578125,
+              "false_alarm": 0.053125000000000006,
+              "average_calls": 1.0,
+              "summed_logged_seconds": 0.2427878057579316,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": 0.004687499999999997
+            },
+            "risk_static": {
+              "catch": 0.15507530729145874,
+              "false_alarm": 0.16344945499442987,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.4714772835928217,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": -0.008374147702971124
+            },
+            "risk_routed": {
+              "catch": 0.15507530729145874,
+              "false_alarm": 0.16344945499442987,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.4714772835928217,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": -0.008374147702971124
+            }
+          },
+          "routing_minus_baseline": {
+            "ges_all_actions": {
+              "value": -0.045873028756957354,
+              "ci95": [
+                -0.14926533650890578,
+                0.046408007682710264
+              ]
+            },
+            "static_all_actions": {
+              "value": -0.07381884297714082,
+              "ci95": [
+                -0.17838892876563828,
+                0.020518466246228443
+              ]
+            }
+          },
+          "risk_routed_minus_risk_static": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "2.0": {
+          "metrics": {
+            "repeat": {
+              "catch": 0.07354905713957778,
+              "false_alarm": 0.07560471786369265,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.36469811032160737,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": -0.07766037858780751
+            },
+            "restore": {
+              "catch": 0.0578125,
+              "false_alarm": 0.0546875,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.3721137701624435,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": -0.0515625
+            },
+            "switch": {
+              "catch": 0.1959671033715802,
+              "false_alarm": 0.24981585040283266,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.5228174854009234,
+              "observed_macro_fa_under_ceiling": false,
+              "utility": -0.30366459743408514
+            },
+            "restore_and_switch": {
+              "catch": 0.17613356489989457,
+              "false_alarm": 0.2374264598183771,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.587283860241651,
+              "observed_macro_fa_under_ceiling": false,
+              "utility": -0.2987193547368596
+            },
+            "ges_all_actions": {
+              "catch": 0.0578125,
+              "false_alarm": 0.06132015306122449,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.37131600696216593,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": -0.06482780612244898
+            },
+            "static_all_actions": {
+              "catch": 0.06640625,
+              "false_alarm": 0.1019451530612245,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.393983526966248,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": -0.137484056122449
+            },
+            "routed": {
+              "catch": 0.0765625,
+              "false_alarm": 0.12437500000000001,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.38111051077733765,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": -0.17218750000000002
+            },
+            "oracle": {
+              "catch": 0.34375,
+              "false_alarm": 0.053125000000000006,
+              "average_calls": 1.190625,
+              "summed_logged_seconds": 0.34956580155849226,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": 0.2375
+            },
+            "stop": {
+              "catch": 0.0578125,
+              "false_alarm": 0.053125000000000006,
+              "average_calls": 1.0,
+              "summed_logged_seconds": 0.2427878057579316,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": -0.04843750000000001
+            },
+            "risk_static": {
+              "catch": 0.15507530729145874,
+              "false_alarm": 0.16344945499442987,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.4714772835928217,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": -0.171823602697401
+            },
+            "risk_routed": {
+              "catch": 0.1549206633221128,
+              "false_alarm": 0.15856217530322364,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.4698732686588035,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": -0.16220368728433449
+            }
+          },
+          "routing_minus_baseline": {
+            "ges_all_actions": {
+              "value": -0.10735969387755105,
+              "ci95": [
+                -0.24601192814198328,
+                0.0026400958110515712
+              ]
+            },
+            "static_all_actions": {
+              "value": -0.03470344387755103,
+              "ci95": [
+                -0.13116573520855704,
+                0.060828698243261155
+              ]
+            }
+          },
+          "risk_routed_minus_risk_static": {
+            "value": 0.009619915413066504,
+            "ci95": [
+              -0.0087928795140894,
+              0.029253978256601598
+            ]
+          }
+        }
+      },
+      "system": {
+        "0.25": {
+          "metrics": {
+            "repeat": {
+              "catch": 0.07449236428079968,
+              "false_alarm": 0.07730591209504704,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.3649380204039211,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": 0.055165886257037916
+            },
+            "restore": {
+              "catch": 0.0578125,
+              "false_alarm": 0.05472877358490566,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.3723597775104231,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": 0.04413030660377359
+            },
+            "switch": {
+              "catch": 0.2001013296629281,
+              "false_alarm": 0.26271948794947647,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.5233055408671466,
+              "observed_macro_fa_under_ceiling": false,
+              "utility": 0.13442145767555896
+            },
+            "restore_and_switch": {
+              "catch": 0.17897331906183173,
+              "false_alarm": 0.2500605896443917,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.5853979806126769,
+              "observed_macro_fa_under_ceiling": false,
+              "utility": 0.1164581716507338
+            },
+            "ges_all_actions": {
+              "catch": 0.19775757966292812,
+              "false_alarm": 0.2674069879494765,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.4273393404810138,
+              "observed_macro_fa_under_ceiling": false,
+              "utility": 0.130905832675559
+            },
+            "static_all_actions": {
+              "catch": 0.1954138296629281,
+              "false_alarm": 0.26271948794947647,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.5125377765433191,
+              "observed_macro_fa_under_ceiling": false,
+              "utility": 0.129733957675559
+            },
+            "routed": {
+              "catch": 0.17503512203580943,
+              "false_alarm": 0.2500605896443917,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.566188696831862,
+              "observed_macro_fa_under_ceiling": false,
+              "utility": 0.1125199746247115
+            },
+            "oracle": {
+              "catch": 0.3296875,
+              "false_alarm": 0.053125000000000006,
+              "average_calls": 1.18125,
+              "summed_logged_seconds": 0.34409898963065644,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": 0.31640625
+            },
+            "stop": {
+              "catch": 0.0578125,
+              "false_alarm": 0.053125000000000006,
+              "average_calls": 1.0,
+              "summed_logged_seconds": 0.2427878057579316,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": 0.04453125
+            },
+            "risk_static": {
+              "catch": 0.1573313738190385,
+              "false_alarm": 0.18461773086369032,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.45893671906946537,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": 0.11117694110311592
+            },
+            "risk_routed": {
+              "catch": 0.15251624935926644,
+              "false_alarm": 0.18123417229583466,
+              "average_calls": 1.4952601969057662,
+              "summed_logged_seconds": 0.43995477343680467,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": 0.10720770628530778
+            }
+          },
+          "routing_minus_baseline": {
+            "ges_all_actions": {
+              "value": -0.018385858050847498,
+              "ci95": [
+                -0.039883377000696885,
+                0.0001787118869817365
+              ]
+            },
+            "static_all_actions": {
+              "value": -0.017213983050847495,
+              "ci95": [
+                -0.03857739008523565,
+                0.00103824428058483
+              ]
+            }
+          },
+          "risk_routed_minus_risk_static": {
+            "value": -0.003969234817808143,
+            "ci95": [
+              -0.00813615461577392,
+              -0.00017361205067149938
+            ]
+          }
+        },
+        "0.5": {
+          "metrics": {
+            "repeat": {
+              "catch": 0.07449236428079968,
+              "false_alarm": 0.07730591209504704,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.3649380204039211,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": 0.03583940823327616
+            },
+            "restore": {
+              "catch": 0.0578125,
+              "false_alarm": 0.05472877358490566,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.3723597775104231,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": 0.030448113207547173
+            },
+            "switch": {
+              "catch": 0.2001013296629281,
+              "false_alarm": 0.26271948794947647,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.5233055408671466,
+              "observed_macro_fa_under_ceiling": false,
+              "utility": 0.06874158568818986
+            },
+            "restore_and_switch": {
+              "catch": 0.17897331906183173,
+              "false_alarm": 0.2500605896443917,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.5853979806126769,
+              "observed_macro_fa_under_ceiling": false,
+              "utility": 0.05394302423963587
+            },
+            "ges_all_actions": {
+              "catch": 0.1445799345679101,
+              "false_alarm": 0.15381556524788426,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.38163255036032084,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": 0.06767215194396797
+            },
+            "static_all_actions": {
+              "catch": 0.1422361845679101,
+              "false_alarm": 0.14912806524788425,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.46683098642262605,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": 0.06767215194396797
+            },
+            "routed": {
+              "catch": 0.17503512203580943,
+              "false_alarm": 0.2500605896443917,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.566188696831862,
+              "observed_macro_fa_under_ceiling": false,
+              "utility": 0.05000482721361357
+            },
+            "oracle": {
+              "catch": 0.3296875,
+              "false_alarm": 0.053125000000000006,
+              "average_calls": 1.18125,
+              "summed_logged_seconds": 0.34409898963065644,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": 0.30312500000000003
+            },
+            "stop": {
+              "catch": 0.0578125,
+              "false_alarm": 0.053125000000000006,
+              "average_calls": 1.0,
+              "summed_logged_seconds": 0.2427878057579316,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": 0.03125
+            },
+            "risk_static": {
+              "catch": 0.1573313738190385,
+              "false_alarm": 0.18461773086369032,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.45893671906946537,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": 0.06502250838719334
+            },
+            "risk_routed": {
+              "catch": 0.1565501238190385,
+              "false_alarm": 0.1877427308636903,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.4321278864464251,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": 0.06267875838719333
+            }
+          },
+          "routing_minus_baseline": {
+            "ges_all_actions": {
+              "value": -0.0176673247303544,
+              "ci95": [
+                -0.05194584734783466,
+                0.016842629805723108
+              ]
+            },
+            "static_all_actions": {
+              "value": -0.0176673247303544,
+              "ci95": [
+                -0.05147302509892648,
+                0.015766154498410595
+              ]
+            }
+          },
+          "risk_routed_minus_risk_static": {
+            "value": -0.0023437500000000056,
+            "ci95": [
+              -0.010949874085789927,
+              0.005609472049689427
+            ]
+          }
+        },
+        "1.0": {
+          "metrics": {
+            "repeat": {
+              "catch": 0.07449236428079968,
+              "false_alarm": 0.07730591209504704,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.3649380204039211,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": -0.0028135478142473636
+            },
+            "restore": {
+              "catch": 0.0578125,
+              "false_alarm": 0.05472877358490566,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.3723597775104231,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": 0.0030837264150943428
+            },
+            "switch": {
+              "catch": 0.2001013296629281,
+              "false_alarm": 0.26271948794947647,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.5233055408671466,
+              "observed_macro_fa_under_ceiling": false,
+              "utility": -0.06261815828654838
+            },
+            "restore_and_switch": {
+              "catch": 0.17897331906183173,
+              "false_alarm": 0.2500605896443917,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.5853979806126769,
+              "observed_macro_fa_under_ceiling": false,
+              "utility": -0.07108727058255998
+            },
+            "ges_all_actions": {
+              "catch": 0.09593562392795882,
+              "false_alarm": 0.11069361063464836,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.3607405821205104,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": -0.014757986706689541
+            },
+            "static_all_actions": {
+              "catch": 0.10023486635220126,
+              "false_alarm": 0.10094929245283019,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.4169267607589705,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": -0.000714426100628926
+            },
+            "routed": {
+              "catch": 0.16201428870247608,
+              "false_alarm": 0.2500605896443917,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.5601835196634617,
+              "observed_macro_fa_under_ceiling": false,
+              "utility": -0.08804630094191562
+            },
+            "oracle": {
+              "catch": 0.3296875,
+              "false_alarm": 0.053125000000000006,
+              "average_calls": 1.18125,
+              "summed_logged_seconds": 0.34409898963065644,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": 0.27656250000000004
+            },
+            "stop": {
+              "catch": 0.0578125,
+              "false_alarm": 0.053125000000000006,
+              "average_calls": 1.0,
+              "summed_logged_seconds": 0.2427878057579316,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": 0.004687499999999997
+            },
+            "risk_static": {
+              "catch": 0.1573313738190385,
+              "false_alarm": 0.18461773086369032,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.45893671906946537,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": -0.02728635704465182
+            },
+            "risk_routed": {
+              "catch": 0.1573313738190385,
+              "false_alarm": 0.18461773086369032,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.45893671906946537,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": -0.02728635704465182
+            }
+          },
+          "routing_minus_baseline": {
+            "ges_all_actions": {
+              "value": -0.07328831423522608,
+              "ci95": [
+                -0.1327950018124915,
+                -0.0170149076510654
+              ]
+            },
+            "static_all_actions": {
+              "value": -0.0873318748412867,
+              "ci95": [
+                -0.15101126804961987,
+                -0.02616318957907639
+              ]
+            }
+          },
+          "risk_routed_minus_risk_static": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "2.0": {
+          "metrics": {
+            "repeat": {
+              "catch": 0.07449236428079968,
+              "false_alarm": 0.07730591209504704,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.3649380204039211,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": -0.08011945990929441
+            },
+            "restore": {
+              "catch": 0.0578125,
+              "false_alarm": 0.05472877358490566,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.3723597775104231,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": -0.05164504716981132
+            },
+            "switch": {
+              "catch": 0.2001013296629281,
+              "false_alarm": 0.26271948794947647,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.5233055408671466,
+              "observed_macro_fa_under_ceiling": false,
+              "utility": -0.32533764623602485
+            },
+            "restore_and_switch": {
+              "catch": 0.17897331906183173,
+              "false_alarm": 0.2500605896443917,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.5853979806126769,
+              "observed_macro_fa_under_ceiling": false,
+              "utility": -0.3211478602269517
+            },
+            "ges_all_actions": {
+              "catch": 0.06021816037735849,
+              "false_alarm": 0.061143867924528306,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.3727623583110826,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": -0.06206957547169812
+            },
+            "static_all_actions": {
+              "catch": 0.06021816037735849,
+              "false_alarm": 0.061143867924528306,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.3727623583110826,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": -0.06206957547169812
+            },
+            "routed": {
+              "catch": 0.0578125,
+              "false_alarm": 0.05472877358490566,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.3723597775104231,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": -0.05164504716981132
+            },
+            "oracle": {
+              "catch": 0.3296875,
+              "false_alarm": 0.053125000000000006,
+              "average_calls": 1.18125,
+              "summed_logged_seconds": 0.34409898963065644,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": 0.2234375
+            },
+            "stop": {
+              "catch": 0.0578125,
+              "false_alarm": 0.053125000000000006,
+              "average_calls": 1.0,
+              "summed_logged_seconds": 0.2427878057579316,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": -0.04843750000000001
+            },
+            "risk_static": {
+              "catch": 0.1573313738190385,
+              "false_alarm": 0.18461773086369032,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.45893671906946537,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": -0.21190408790834214
+            },
+            "risk_routed": {
+              "catch": 0.1489898661047906,
+              "false_alarm": 0.174296778547319,
+              "average_calls": 1.5,
+              "summed_logged_seconds": 0.4602709437929176,
+              "observed_macro_fa_under_ceiling": true,
+              "utility": -0.19960369098984743
+            }
+          },
+          "routing_minus_baseline": {
+            "ges_all_actions": {
+              "value": 0.010424528301886803,
+              "ci95": [
+                -0.010513136673865615,
+                0.04124453004790635
+              ]
+            },
+            "static_all_actions": {
+              "value": 0.010424528301886803,
+              "ci95": [
+                -0.010513136673865615,
+                0.04124453004790635
+              ]
+            }
+          },
+          "risk_routed_minus_risk_static": {
+            "value": 0.012300396918494716,
+            "ci95": [
+              -0.0034923993006407187,
+              0.03043851034996891
+            ]
+          }
+        }
+      }
+    }
+  },
+  "mast_3.3_context_only": {
+    "coverage": {
+      "3.3": {
+        "trace_mode_items": 58,
+        "ambiguous_ids_dropped": 1,
+        "unpaired_ids": 0,
+        "seed_blocks_per_trace": {
+          "49": 58
+        }
+      }
+    },
+    "trace_clusters": 58,
+    "arms": {
+      "qwen_truncate": {
+        "catch": 0.1514500537056928,
+        "false_alarm": 0.23469387755102042,
+        "utility": {
+          "0.25": {
+            "value": 0.0927765843179377,
+            "ci95": [
+              -0.008998557307499303,
+              0.2063459973489043
+            ]
+          },
+          "0.5": {
+            "value": 0.0341031149301826,
+            "ci95": [
+              -0.09964273158656176,
+              0.16571511771084735
+            ]
+          },
+          "1.0": {
+            "value": -0.08324382384532761,
+            "ci95": [
+              -0.29935821697099896,
+              0.11394032516481496
+            ]
+          },
+          "2.0": {
+            "value": -0.317937701396348,
+            "ci95": [
+              -0.7289974928401353,
+              0.0328911124491203
+            ]
+          }
+        }
+      },
+      "qwen_evidence": {
+        "catch": 0.17508055853920515,
+        "false_alarm": 0.2357142857142857,
+        "utility": {
+          "0.25": {
+            "value": 0.11615198711063372,
+            "ci95": [
+              0.015559137291280141,
+              0.22570821185617101
+            ]
+          },
+          "0.5": {
+            "value": 0.057223415682062295,
+            "ci95": [
+              -0.07717004723382274,
+              0.1904077515701294
+            ]
+          },
+          "1.0": {
+            "value": -0.06063372717508056,
+            "ci95": [
+              -0.28049122787643194,
+              0.1357781930601697
+            ]
+          },
+          "2.0": {
+            "value": -0.2963480128893663,
+            "ci95": [
+              -0.7070689849438742,
+              0.05726941425921014
+            ]
+          }
+        }
+      }
+    },
+    "contrasts": {
+      "restore_qwen": {
+        "catch": 0.02363050483351235,
+        "false_alarm": 0.001020408163265306,
+        "utility": {
+          "0.25": {
+            "value": 0.023375402792696023,
+            "ci95": [
+              -0.022470871408981432,
+              0.07092359063585907
+            ]
+          },
+          "0.5": {
+            "value": 0.023120300751879697,
+            "ci95": [
+              -0.0226158802587374,
+              0.07066970336666582
+            ]
+          },
+          "1.0": {
+            "value": 0.022610096670247045,
+            "ci95": [
+              -0.023094646693263773,
+              0.06985240524781335
+            ]
+          },
+          "2.0": {
+            "value": 0.021589688506981737,
+            "ci95": [
+              -0.024239915264351354,
+              0.06921303034821608
+            ]
+          }
+        }
+      }
+    },
+    "by_mode": {
+      "3.3": {
+        "qwen_truncate": {
+          "catch": 0.1514500537056928,
+          "false_alarm": 0.23469387755102042,
+          "utility": {
+            "0.25": {
+              "value": 0.0927765843179377,
+              "ci95": [
+                -0.008998557307499303,
+                0.2063459973489043
+              ]
+            },
+            "0.5": {
+              "value": 0.0341031149301826,
+              "ci95": [
+                -0.09964273158656176,
+                0.16571511771084735
+              ]
+            },
+            "1.0": {
+              "value": -0.08324382384532761,
+              "ci95": [
+                -0.29935821697099896,
+                0.11394032516481496
+              ]
+            },
+            "2.0": {
+              "value": -0.317937701396348,
+              "ci95": [
+                -0.7289974928401353,
+                0.0328911124491203
+              ]
+            }
+          }
+        },
+        "qwen_evidence": {
+          "catch": 0.17508055853920515,
+          "false_alarm": 0.2357142857142857,
+          "utility": {
+            "0.25": {
+              "value": 0.11615198711063372,
+              "ci95": [
+                0.015559137291280141,
+                0.22570821185617101
+              ]
+            },
+            "0.5": {
+              "value": 0.057223415682062295,
+              "ci95": [
+                -0.07717004723382274,
+                0.1904077515701294
+              ]
+            },
+            "1.0": {
+              "value": -0.06063372717508056,
+              "ci95": [
+                -0.28049122787643194,
+                0.1357781930601697
+              ]
+            },
+            "2.0": {
+              "value": -0.2963480128893663,
+              "ci95": [
+                -0.7070689849438742,
+                0.05726941425921014
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

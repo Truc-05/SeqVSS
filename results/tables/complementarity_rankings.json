@@ -1,0 +1,3309 @@
+{
+  "pairs": 180,
+  "train_test_anchor_folds": 180,
+  "minus_phi_residual_catch_rank_mean": 0.29236460218468563,
+  "defined_residual_rank": 177,
+  "mean_heldout_utility_rank": {
+    "correlation": -0.238676056991324,
+    "standalone": 0.48999999999999994,
+    "marginal_product": 0.5527777777777776,
+    "joint": 0.5722222222222222
+  },
+  "chosen_utility": {
+    "correlation": {
+      "value": -0.05700345613280563,
+      "ci95": [
+        -0.08035105777307708,
+        -0.03314370177436009
+      ]
+    },
+    "standalone": {
+      "value": 0.09165641744573237,
+      "ci95": [
+        0.06617617993386841,
+        0.11676666453577517
+      ]
+    },
+    "marginal_product": {
+      "value": 0.07506939799076141,
+      "ci95": [
+        0.05511466572896552,
+        0.09481748558242332
+      ]
+    },
+    "joint": {
+      "value": 0.0840203437945995,
+      "ci95": [
+        0.060758608541112015,
+        0.10704856541955164
+      ]
+    }
+  },
+  "joint_minus": {
+    "correlation": {
+      "value": 0.14102379992740513,
+      "ci95": [
+        0.11268462097935618,
+        0.1687610095101186
+      ]
+    },
+    "standalone": {
+      "value": -0.007636073651132877,
+      "ci95": [
+        -0.017243140843049266,
+        0.0018549389059526974
+      ]
+    },
+    "marginal_product": {
+      "value": 0.008950945803838081,
+      "ci95": [
+        -0.0018783169966167922,
+        0.019615342720457937
+      ]
+    }
+  },
+  "dependence_changes_top": 69,
+  "folds": [
+    {
+      "family": "ARC",
+      "anchor": "qwen7b",
+      "fold": 0,
+      "minus_phi_residual_catch_rank": 0.7071067811865475,
+      "utility_rank": {
+        "correlation": -0.7,
+        "standalone": 0.39999999999999997,
+        "marginal_product": 0.7,
+        "joint": 0.7
+      },
+      "top_choice": {
+        "correlation": "mistral7b",
+        "standalone": "mistral_small_24b",
+        "marginal_product": "gemma2_9b",
+        "joint": "gemma2_9b"
+      }
+    },
+    {
+      "family": "ARC",
+      "anchor": "qwen7b",
+      "fold": 1,
+      "minus_phi_residual_catch_rank": 0.21081851067789195,
+      "utility_rank": {
+        "correlation": -0.3,
+        "standalone": 0.19999999999999998,
+        "marginal_product": 0.09999999999999999,
+        "joint": 0.09999999999999999
+      },
+      "top_choice": {
+        "correlation": "mistral7b",
+        "standalone": "gemma2_9b",
+        "marginal_product": "gemma2_9b",
+        "joint": "gemma2_9b"
+      }
+    },
+    {
+      "family": "ARC",
+      "anchor": "qwen7b",
+      "fold": 2,
+      "minus_phi_residual_catch_rank": -0.20519567041703085,
+      "utility_rank": {
+        "correlation": -0.49999999999999994,
+        "standalone": 0.7,
+        "marginal_product": 0.7,
+        "joint": 0.7
+      },
+      "top_choice": {
+        "correlation": "llama32_3b",
+        "standalone": "mistral_small_24b",
+        "marginal_product": "gemma2_9b",
+        "joint": "gemma2_9b"
+      }
+    },
+    {
+      "family": "ARC",
+      "anchor": "qwen7b",
+      "fold": 3,
+      "minus_phi_residual_catch_rank": 0.6324555320336759,
+      "utility_rank": {
+        "correlation": -0.7,
+        "standalone": -0.09999999999999999,
+        "marginal_product": 0.8999999999999998,
+        "joint": 0.7
+      },
+      "top_choice": {
+        "correlation": "mistral7b",
+        "standalone": "mistral_small_24b",
+        "marginal_product": "gemma2_9b",
+        "joint": "gemma2_9b"
+      }
+    },
+    {
+      "family": "ARC",
+      "anchor": "qwen7b",
+      "fold": 4,
+      "minus_phi_residual_catch_rank": 0.0,
+      "utility_rank": {
+        "correlation": -0.09999999999999999,
+        "standalone": 0.3,
+        "marginal_product": 0.8999999999999998,
+        "joint": 0.7
+      },
+      "top_choice": {
+        "correlation": "llama31",
+        "standalone": "mistral_small_24b",
+        "marginal_product": "gemma2_9b",
+        "joint": "gemma2_9b"
+      }
+    },
+    {
+      "family": "ARC",
+      "anchor": "llama31",
+      "fold": 0,
+      "minus_phi_residual_catch_rank": 0.7905694150420949,
+      "utility_rank": {
+        "correlation": 0.09999999999999999,
+        "standalone": 0.9999999999999999,
+        "marginal_product": 0.7,
+        "joint": 0.9999999999999999
+      },
+      "top_choice": {
+        "correlation": "qwen7b",
+        "standalone": "qwen7b",
+        "marginal_product": "gemma2_9b",
+        "joint": "qwen7b"
+      }
+    },
+    {
+      "family": "ARC",
+      "anchor": "llama31",
+      "fold": 1,
+      "minus_phi_residual_catch_rank": 0.6668859288553503,
+      "utility_rank": {
+        "correlation": -0.19999999999999998,
+        "standalone": 0.6,
+        "marginal_product": 0.7,
+        "joint": 0.7
+      },
+      "top_choice": {
+        "correlation": "qwen7b",
+        "standalone": "qwen7b",
+        "marginal_product": "qwen7b",
+        "joint": "qwen7b"
+      }
+    },
+    {
+      "family": "ARC",
+      "anchor": "llama31",
+      "fold": 2,
+      "minus_phi_residual_catch_rank": 0.7,
+      "utility_rank": {
+        "correlation": -0.7,
+        "standalone": 0.6,
+        "marginal_product": 0.8999999999999998,
+        "joint": 0.7
+      },
+      "top_choice": {
+        "correlation": "mistral7b",
+        "standalone": "qwen7b",
+        "marginal_product": "qwen7b",
+        "joint": "qwen7b"
+      }
+    },
+    {
+      "family": "ARC",
+      "anchor": "llama31",
+      "fold": 3,
+      "minus_phi_residual_catch_rank": 0.7999999999999999,
+      "utility_rank": {
+        "correlation": -0.09999999999999999,
+        "standalone": 0.8999999999999998,
+        "marginal_product": 0.7,
+        "joint": 0.9999999999999999
+      },
+      "top_choice": {
+        "correlation": "mistral7b",
+        "standalone": "qwen7b",
+        "marginal_product": "gemma2_9b",
+        "joint": "qwen7b"
+      }
+    },
+    {
+      "family": "ARC",
+      "anchor": "llama31",
+      "fold": 4,
+      "minus_phi_residual_catch_rank": 0.7181848464596079,
+      "utility_rank": {
+        "correlation": 0.7999999999999999,
+        "standalone": 0.09999999999999999,
+        "marginal_product": -0.49999999999999994,
+        "joint": 0.09999999999999999
+      },
+      "top_choice": {
+        "correlation": "qwen7b",
+        "standalone": "qwen7b",
+        "marginal_product": "gemma2_9b",
+        "joint": "qwen7b"
+      }
+    },
+    {
+      "family": "ARC",
+      "anchor": "mistral7b",
+      "fold": 0,
+      "minus_phi_residual_catch_rank": 0.28867513459481287,
+      "utility_rank": {
+        "correlation": 0.3,
+        "standalone": -0.09999999999999999,
+        "marginal_product": 0.8999999999999998,
+        "joint": 0.7
+      },
+      "top_choice": {
+        "correlation": "qwen7b",
+        "standalone": "qwen7b",
+        "marginal_product": "gemma2_9b",
+        "joint": "qwen7b"
+      }
+    },
+    {
+      "family": "ARC",
+      "anchor": "mistral7b",
+      "fold": 1,
+      "minus_phi_residual_catch_rank": -0.6668859288553503,
+      "utility_rank": {
+        "correlation": -0.8999999999999998,
+        "standalone": -0.49999999999999994,
+        "marginal_product": -0.8999999999999998,
+        "joint": -0.8999999999999998
+      },
+      "top_choice": {
+        "correlation": "gemma2_9b",
+        "standalone": "qwen7b",
+        "marginal_product": "gemma2_9b",
+        "joint": "gemma2_9b"
+      }
+    },
+    {
+      "family": "ARC",
+      "anchor": "mistral7b",
+      "fold": 2,
+      "minus_phi_residual_catch_rank": null,
+      "utility_rank": {
+        "correlation": 0.09999999999999999,
+        "standalone": -0.09999999999999999,
+        "marginal_product": 0.3,
+        "joint": 0.6
+      },
+      "top_choice": {
+        "correlation": "gemma2_9b",
+        "standalone": "qwen7b",
+        "marginal_product": "gemma2_9b",
+        "joint": "gemma2_9b"
+      }
+    },
+    {
+      "family": "ARC",
+      "anchor": "mistral7b",
+      "fold": 3,
+      "minus_phi_residual_catch_rank": -0.5270462766947298,
+      "utility_rank": {
+        "correlation": -0.7,
+        "standalone": 0.3,
+        "marginal_product": 0.7999999999999999,
+        "joint": 0.0
+      },
+      "top_choice": {
+        "correlation": "mistral_small_24b",
+        "standalone": "qwen7b",
+        "marginal_product": "gemma2_9b",
+        "joint": "gemma2_9b"
+      }
+    },
+    {
+      "family": "ARC",
+      "anchor": "mistral7b",
+      "fold": 4,
+      "minus_phi_residual_catch_rank": -0.7378647873726218,
+      "utility_rank": {
+        "correlation": 0.39999999999999997,
+        "standalone": 0.6,
+        "marginal_product": 0.8999999999999998,
+        "joint": 0.7
+      },
+      "top_choice": {
+        "correlation": "llama32_3b",
+        "standalone": "qwen7b",
+        "marginal_product": "gemma2_9b",
+        "joint": "gemma2_9b"
+      }
+    },
+    {
+      "family": "ARC",
+      "anchor": "llama32_3b",
+      "fold": 0,
+      "minus_phi_residual_catch_rank": 0.8207826816681234,
+      "utility_rank": {
+        "correlation": -0.49999999999999994,
+        "standalone": 0.8999999999999998,
+        "marginal_product": 0.9999999999999999,
+        "joint": 0.8999999999999998
+      },
+      "top_choice": {
+        "correlation": "mistral7b",
+        "standalone": "qwen7b",
+        "marginal_product": "qwen7b",
+        "joint": "qwen7b"
+      }
+    },
+    {
+      "family": "ARC",
+      "anchor": "llama32_3b",
+      "fold": 1,
+      "minus_phi_residual_catch_rank": 0.7826237921249264,
+      "utility_rank": {
+        "correlation": -0.19999999999999998,
+        "standalone": 0.7,
+        "marginal_product": 0.7,
+        "joint": 0.7
+      },
+      "top_choice": {
+        "correlation": "mistral7b",
+        "standalone": "qwen7b",
+        "marginal_product": "qwen7b",
+        "joint": "qwen7b"
+      }
+    },
+    {
+      "family": "ARC",
+      "anchor": "llama32_3b",
+      "fold": 2,
+      "minus_phi_residual_catch_rank": 0.9999999999999999,
+      "utility_rank": {
+        "correlation": -0.7,
+        "standalone": 0.8999999999999998,
+        "marginal_product": 0.8999999999999998,
+        "joint": 0.7
+      },
+      "top_choice": {
+        "correlation": "mistral7b",
+        "standalone": "qwen7b",
+        "marginal_product": "qwen7b",
+        "joint": "qwen7b"
+      }
+    },
+    {
+      "family": "ARC",
+      "anchor": "llama32_3b",
+      "fold": 3,
+      "minus_phi_residual_catch_rank": 0.8999999999999998,
+      "utility_rank": {
+        "correlation": -0.09999999999999999,
+        "standalone": 0.9999999999999999,
+        "marginal_product": 0.8999999999999998,
+        "joint": 0.9999999999999999
+      },
+      "top_choice": {
+        "correlation": "mistral7b",
+        "standalone": "qwen7b",
+        "marginal_product": "qwen7b",
+        "joint": "qwen7b"
+      }
+    },
+    {
+      "family": "ARC",
+      "anchor": "llama32_3b",
+      "fold": 4,
+      "minus_phi_residual_catch_rank": 0.49999999999999994,
+      "utility_rank": {
+        "correlation": -0.3,
+        "standalone": 0.3,
+        "marginal_product": 0.3,
+        "joint": 0.3
+      },
+      "top_choice": {
+        "correlation": "mistral7b",
+        "standalone": "qwen7b",
+        "marginal_product": "qwen7b",
+        "joint": "qwen7b"
+      }
+    },
+    {
+      "family": "ARC",
+      "anchor": "gemma2_9b",
+      "fold": 0,
+      "minus_phi_residual_catch_rank": 0.7,
+      "utility_rank": {
+        "correlation": -0.3,
+        "standalone": 0.9999999999999999,
+        "marginal_product": 0.8999999999999998,
+        "joint": 0.8999999999999998
+      },
+      "top_choice": {
+        "correlation": "mistral7b",
+        "standalone": "qwen7b",
+        "marginal_product": "qwen7b",
+        "joint": "qwen7b"
+      }
+    },
+    {
+      "family": "ARC",
+      "anchor": "gemma2_9b",
+      "fold": 1,
+      "minus_phi_residual_catch_rank": 0.22360679774997896,
+      "utility_rank": {
+        "correlation": -0.9999999999999999,
+        "standalone": 0.19999999999999998,
+        "marginal_product": 0.3,
+        "joint": 0.3
+      },
+      "top_choice": {
+        "correlation": "mistral7b",
+        "standalone": "qwen7b",
+        "marginal_product": "qwen7b",
+        "joint": "qwen7b"
+      }
+    },
+    {
+      "family": "ARC",
+      "anchor": "gemma2_9b",
+      "fold": 2,
+      "minus_phi_residual_catch_rank": 0.6668859288553503,
+      "utility_rank": {
+        "correlation": -0.09999999999999999,
+        "standalone": 0.7,
+        "marginal_product": 0.9999999999999999,
+        "joint": 0.9999999999999999
+      },
+      "top_choice": {
+        "correlation": "mistral7b",
+        "standalone": "qwen7b",
+        "marginal_product": "qwen7b",
+        "joint": "qwen7b"
+      }
+    },
+    {
+      "family": "ARC",
+      "anchor": "gemma2_9b",
+      "fold": 3,
+      "minus_phi_residual_catch_rank": 0.6324555320336759,
+      "utility_rank": {
+        "correlation": -0.09999999999999999,
+        "standalone": 0.8999999999999998,
+        "marginal_product": 0.9999999999999999,
+        "joint": 0.9999999999999999
+      },
+      "top_choice": {
+        "correlation": "mistral7b",
+        "standalone": "qwen7b",
+        "marginal_product": "qwen7b",
+        "joint": "qwen7b"
+      }
+    },
+    {
+      "family": "ARC",
+      "anchor": "gemma2_9b",
+      "fold": 4,
+      "minus_phi_residual_catch_rank": 0.6,
+      "utility_rank": {
+        "correlation": 0.8999999999999998,
+        "standalone": 0.09999999999999999,
+        "marginal_product": 0.0,
+        "joint": 0.3
+      },
+      "top_choice": {
+        "correlation": "mistral7b",
+        "standalone": "qwen7b",
+        "marginal_product": "mistral_small_24b",
+        "joint": "qwen7b"
+      }
+    },
+    {
+      "family": "ARC",
+      "anchor": "mistral_small_24b",
+      "fold": 0,
+      "minus_phi_residual_catch_rank": 0.7,
+      "utility_rank": {
+        "correlation": -0.7,
+        "standalone": 0.8999999999999998,
+        "marginal_product": 0.8999999999999998,
+        "joint": 0.7999999999999999
+      },
+      "top_choice": {
+        "correlation": "mistral7b",
+        "standalone": "qwen7b",
+        "marginal_product": "gemma2_9b",
+        "joint": "qwen7b"
+      }
+    },
+    {
+      "family": "ARC",
+      "anchor": "mistral_small_24b",
+      "fold": 1,
+      "minus_phi_residual_catch_rank": -0.05129891760425771,
+      "utility_rank": {
+        "correlation": -0.3,
+        "standalone": 0.0,
+        "marginal_product": 0.7,
+        "joint": 0.39999999999999997
+      },
+      "top_choice": {
+        "correlation": "llama32_3b",
+        "standalone": "qwen7b",
+        "marginal_product": "gemma2_9b",
+        "joint": "qwen7b"
+      }
+    },
+    {
+      "family": "ARC",
+      "anchor": "mistral_small_24b",
+      "fold": 2,
+      "minus_phi_residual_catch_rank": 0.39999999999999997,
+      "utility_rank": {
+        "correlation": -0.49999999999999994,
+        "standalone": 0.7,
+        "marginal_product": 0.8999999999999998,
+        "joint": 0.9999999999999999
+      },
+      "top_choice": {
+        "correlation": "mistral7b",
+        "standalone": "qwen7b",
+        "marginal_product": "gemma2_9b",
+        "joint": "qwen7b"
+      }
+    },
+    {
+      "family": "ARC",
+      "anchor": "mistral_small_24b",
+      "fold": 3,
+      "minus_phi_residual_catch_rank": 0.7181848464596079,
+      "utility_rank": {
+        "correlation": -0.09999999999999999,
+        "standalone": 0.39999999999999997,
+        "marginal_product": 0.7,
+        "joint": 0.8999999999999998
+      },
+      "top_choice": {
+        "correlation": "mistral7b",
+        "standalone": "qwen7b",
+        "marginal_product": "gemma2_9b",
+        "joint": "qwen7b"
+      }
+    },
+    {
+      "family": "ARC",
+      "anchor": "mistral_small_24b",
+      "fold": 4,
+      "minus_phi_residual_catch_rank": 0.0,
+      "utility_rank": {
+        "correlation": 0.09999999999999999,
+        "standalone": 0.6,
+        "marginal_product": 0.6,
+        "joint": 0.6
+      },
+      "top_choice": {
+        "correlation": "llama32_3b",
+        "standalone": "qwen7b",
+        "marginal_product": "gemma2_9b",
+        "joint": "gemma2_9b"
+      }
+    },
+    {
+      "family": "MMLU",
+      "anchor": "qwen7b",
+      "fold": 0,
+      "minus_phi_residual_catch_rank": 0.7378647873726218,
+      "utility_rank": {
+        "correlation": -0.7,
+        "standalone": -0.19999999999999998,
+        "marginal_product": 0.3,
+        "joint": 0.3
+      },
+      "top_choice": {
+        "correlation": "mistral7b",
+        "standalone": "llama31",
+        "marginal_product": "gemma2_9b",
+        "joint": "gemma2_9b"
+      }
+    },
+    {
+      "family": "MMLU",
+      "anchor": "qwen7b",
+      "fold": 1,
+      "minus_phi_residual_catch_rank": -0.30779350562554625,
+      "utility_rank": {
+        "correlation": 0.3,
+        "standalone": 0.7,
+        "marginal_product": 0.7,
+        "joint": 0.7
+      },
+      "top_choice": {
+        "correlation": "llama31",
+        "standalone": "llama31",
+        "marginal_product": "gemma2_9b",
+        "joint": "gemma2_9b"
+      }
+    },
+    {
+      "family": "MMLU",
+      "anchor": "qwen7b",
+      "fold": 2,
+      "minus_phi_residual_catch_rank": 0.20519567041703085,
+      "utility_rank": {
+        "correlation": -0.3,
+        "standalone": 0.49999999999999994,
+        "marginal_product": 0.9999999999999999,
+        "joint": 0.9999999999999999
+      },
+      "top_choice": {
+        "correlation": "llama32_3b",
+        "standalone": "llama31",
+        "marginal_product": "gemma2_9b",
+        "joint": "gemma2_9b"
+      }
+    },
+    {
+      "family": "MMLU",
+      "anchor": "qwen7b",
+      "fold": 3,
+      "minus_phi_residual_catch_rank": 0.7181848464596079,
+      "utility_rank": {
+        "correlation": -0.3,
+        "standalone": 0.3,
+        "marginal_product": 0.8999999999999998,
+        "joint": 0.8999999999999998
+      },
+      "top_choice": {
+        "correlation": "llama31",
+        "standalone": "llama31",
+        "marginal_product": "gemma2_9b",
+        "joint": "gemma2_9b"
+      }
+    },
+    {
+      "family": "MMLU",
+      "anchor": "qwen7b",
+      "fold": 4,
+      "minus_phi_residual_catch_rank": 0.4472135954999579,
+      "utility_rank": {
+        "correlation": -0.6,
+        "standalone": 0.19999999999999998,
+        "marginal_product": 0.9999999999999999,
+        "joint": 0.8999999999999998
+      },
+      "top_choice": {
+        "correlation": "mistral7b",
+        "standalone": "llama31",
+        "marginal_product": "gemma2_9b",
+        "joint": "gemma2_9b"
+      }
+    },
+    {
+      "family": "MMLU",
+      "anchor": "llama31",
+      "fold": 0,
+      "minus_phi_residual_catch_rank": 0.7,
+      "utility_rank": {
+        "correlation": -0.09999999999999999,
+        "standalone": 0.49999999999999994,
+        "marginal_product": 0.09999999999999999,
+        "joint": 0.09999999999999999
+      },
+      "top_choice": {
+        "correlation": "mistral7b",
+        "standalone": "qwen7b",
+        "marginal_product": "gemma2_9b",
+        "joint": "gemma2_9b"
+      }
+    },
+    {
+      "family": "MMLU",
+      "anchor": "llama31",
+      "fold": 1,
+      "minus_phi_residual_catch_rank": 0.15389675281277312,
+      "utility_rank": {
+        "correlation": -0.49999999999999994,
+        "standalone": 0.19999999999999998,
+        "marginal_product": 0.8999999999999998,
+        "joint": 0.7
+      },
+      "top_choice": {
+        "correlation": "qwen7b",
+        "standalone": "qwen7b",
+        "marginal_product": "gemma2_9b",
+        "joint": "qwen7b"
+      }
+    },
+    {
+      "family": "MMLU",
+      "anchor": "llama31",
+      "fold": 2,
+      "minus_phi_residual_catch_rank": 0.7181848464596079,
+      "utility_rank": {
+        "correlation": -0.7999999999999999,
+        "standalone": 0.3,
+        "marginal_product": 0.39999999999999997,
+        "joint": 0.0
+      },
+      "top_choice": {
+        "correlation": "qwen7b",
+        "standalone": "qwen7b",
+        "marginal_product": "gemma2_9b",
+        "joint": "qwen7b"
+      }
+    },
+    {
+      "family": "MMLU",
+      "anchor": "llama31",
+      "fold": 3,
+      "minus_phi_residual_catch_rank": 0.6668859288553503,
+      "utility_rank": {
+        "correlation": -0.19999999999999998,
+        "standalone": 0.19999999999999998,
+        "marginal_product": 0.6,
+        "joint": 0.09999999999999999
+      },
+      "top_choice": {
+        "correlation": "qwen7b",
+        "standalone": "qwen7b",
+        "marginal_product": "gemma2_9b",
+        "joint": "gemma2_9b"
+      }
+    },
+    {
+      "family": "MMLU",
+      "anchor": "llama31",
+      "fold": 4,
+      "minus_phi_residual_catch_rank": 0.7999999999999999,
+      "utility_rank": {
+        "correlation": -0.39999999999999997,
+        "standalone": 0.7,
+        "marginal_product": 0.7,
+        "joint": 0.7
+      },
+      "top_choice": {
+        "correlation": "mistral7b",
+        "standalone": "qwen7b",
+        "marginal_product": "gemma2_9b",
+        "joint": "gemma2_9b"
+      }
+    },
+    {
+      "family": "MMLU",
+      "anchor": "mistral7b",
+      "fold": 0,
+      "minus_phi_residual_catch_rank": null,
+      "utility_rank": {
+        "correlation": 0.09999999999999999,
+        "standalone": -0.09999999999999999,
+        "marginal_product": 0.39999999999999997,
+        "joint": -0.09999999999999999
+      },
+      "top_choice": {
+        "correlation": "qwen7b",
+        "standalone": "qwen7b",
+        "marginal_product": "gemma2_9b",
+        "joint": "qwen7b"
+      }
+    },
+    {
+      "family": "MMLU",
+      "anchor": "mistral7b",
+      "fold": 1,
+      "minus_phi_residual_catch_rank": -0.09999999999999999,
+      "utility_rank": {
+        "correlation": -0.09999999999999999,
+        "standalone": 0.7,
+        "marginal_product": -0.6,
+        "joint": 0.09999999999999999
+      },
+      "top_choice": {
+        "correlation": "llama31",
+        "standalone": "qwen7b",
+        "marginal_product": "gemma2_9b",
+        "joint": "llama31"
+      }
+    },
+    {
+      "family": "MMLU",
+      "anchor": "mistral7b",
+      "fold": 2,
+      "minus_phi_residual_catch_rank": 0.28867513459481287,
+      "utility_rank": {
+        "correlation": 0.0,
+        "standalone": -0.39999999999999997,
+        "marginal_product": 0.3,
+        "joint": -0.7
+      },
+      "top_choice": {
+        "correlation": "qwen7b",
+        "standalone": "qwen7b",
+        "marginal_product": "gemma2_9b",
+        "joint": "qwen7b"
+      }
+    },
+    {
+      "family": "MMLU",
+      "anchor": "mistral7b",
+      "fold": 3,
+      "minus_phi_residual_catch_rank": 0.30779350562554625,
+      "utility_rank": {
+        "correlation": 0.19999999999999998,
+        "standalone": 0.9999999999999999,
+        "marginal_product": -0.19999999999999998,
+        "joint": 0.6
+      },
+      "top_choice": {
+        "correlation": "qwen7b",
+        "standalone": "qwen7b",
+        "marginal_product": "gemma2_9b",
+        "joint": "qwen7b"
+      }
+    },
+    {
+      "family": "MMLU",
+      "anchor": "mistral7b",
+      "fold": 4,
+      "minus_phi_residual_catch_rank": 0.7378647873726218,
+      "utility_rank": {
+        "correlation": 0.8999999999999998,
+        "standalone": 0.7,
+        "marginal_product": -0.49999999999999994,
+        "joint": 0.6
+      },
+      "top_choice": {
+        "correlation": "qwen7b",
+        "standalone": "qwen7b",
+        "marginal_product": "gemma2_9b",
+        "joint": "qwen7b"
+      }
+    },
+    {
+      "family": "MMLU",
+      "anchor": "llama32_3b",
+      "fold": 0,
+      "minus_phi_residual_catch_rank": 0.7,
+      "utility_rank": {
+        "correlation": 0.7,
+        "standalone": 0.7,
+        "marginal_product": 0.6,
+        "joint": 0.49999999999999994
+      },
+      "top_choice": {
+        "correlation": "qwen7b",
+        "standalone": "qwen7b",
+        "marginal_product": "qwen7b",
+        "joint": "llama31"
+      }
+    },
+    {
+      "family": "MMLU",
+      "anchor": "llama32_3b",
+      "fold": 1,
+      "minus_phi_residual_catch_rank": 0.9746794344808963,
+      "utility_rank": {
+        "correlation": -0.6,
+        "standalone": 0.7,
+        "marginal_product": 0.7,
+        "joint": 0.7
+      },
+      "top_choice": {
+        "correlation": "qwen7b",
+        "standalone": "qwen7b",
+        "marginal_product": "qwen7b",
+        "joint": "qwen7b"
+      }
+    },
+    {
+      "family": "MMLU",
+      "anchor": "llama32_3b",
+      "fold": 2,
+      "minus_phi_residual_catch_rank": 0.6,
+      "utility_rank": {
+        "correlation": -0.39999999999999997,
+        "standalone": 0.8999999999999998,
+        "marginal_product": 0.8999999999999998,
+        "joint": 0.8999999999999998
+      },
+      "top_choice": {
+        "correlation": "qwen7b",
+        "standalone": "qwen7b",
+        "marginal_product": "qwen7b",
+        "joint": "qwen7b"
+      }
+    },
+    {
+      "family": "MMLU",
+      "anchor": "llama32_3b",
+      "fold": 3,
+      "minus_phi_residual_catch_rank": 0.7999999999999999,
+      "utility_rank": {
+        "correlation": -0.19999999999999998,
+        "standalone": 0.8999999999999998,
+        "marginal_product": 0.7,
+        "joint": 0.8999999999999998
+      },
+      "top_choice": {
+        "correlation": "qwen7b",
+        "standalone": "qwen7b",
+        "marginal_product": "qwen7b",
+        "joint": "qwen7b"
+      }
+    },
+    {
+      "family": "MMLU",
+      "anchor": "llama32_3b",
+      "fold": 4,
+      "minus_phi_residual_catch_rank": 0.8999999999999998,
+      "utility_rank": {
+        "correlation": -0.49999999999999994,
+        "standalone": 0.7,
+        "marginal_product": 0.7,
+        "joint": 0.39999999999999997
+      },
+      "top_choice": {
+        "correlation": "mistral7b",
+        "standalone": "qwen7b",
+        "marginal_product": "qwen7b",
+        "joint": "llama31"
+      }
+    },
+    {
+      "family": "MMLU",
+      "anchor": "gemma2_9b",
+      "fold": 0,
+      "minus_phi_residual_catch_rank": -0.49999999999999994,
+      "utility_rank": {
+        "correlation": -0.09999999999999999,
+        "standalone": 0.7999999999999999,
+        "marginal_product": 0.49999999999999994,
+        "joint": 0.7
+      },
+      "top_choice": {
+        "correlation": "mistral_small_24b",
+        "standalone": "qwen7b",
+        "marginal_product": "llama31",
+        "joint": "qwen7b"
+      }
+    },
+    {
+      "family": "MMLU",
+      "anchor": "gemma2_9b",
+      "fold": 1,
+      "minus_phi_residual_catch_rank": -0.09999999999999999,
+      "utility_rank": {
+        "correlation": -0.7,
+        "standalone": 0.19999999999999998,
+        "marginal_product": 0.7,
+        "joint": 0.49999999999999994
+      },
+      "top_choice": {
+        "correlation": "mistral7b",
+        "standalone": "qwen7b",
+        "marginal_product": "qwen7b",
+        "joint": "qwen7b"
+      }
+    },
+    {
+      "family": "MMLU",
+      "anchor": "gemma2_9b",
+      "fold": 2,
+      "minus_phi_residual_catch_rank": 0.20519567041703085,
+      "utility_rank": {
+        "correlation": -0.8999999999999998,
+        "standalone": 0.6,
+        "marginal_product": 0.3,
+        "joint": 0.3
+      },
+      "top_choice": {
+        "correlation": "mistral7b",
+        "standalone": "qwen7b",
+        "marginal_product": "qwen7b",
+        "joint": "qwen7b"
+      }
+    },
+    {
+      "family": "MMLU",
+      "anchor": "gemma2_9b",
+      "fold": 3,
+      "minus_phi_residual_catch_rank": 0.35909242322980395,
+      "utility_rank": {
+        "correlation": -0.7999999999999999,
+        "standalone": 0.7,
+        "marginal_product": 0.7999999999999999,
+        "joint": 0.7
+      },
+      "top_choice": {
+        "correlation": "mistral7b",
+        "standalone": "qwen7b",
+        "marginal_product": "llama31",
+        "joint": "qwen7b"
+      }
+    },
+    {
+      "family": "MMLU",
+      "anchor": "gemma2_9b",
+      "fold": 4,
+      "minus_phi_residual_catch_rank": 0.9746794344808963,
+      "utility_rank": {
+        "correlation": -0.19999999999999998,
+        "standalone": 0.7,
+        "marginal_product": 0.3,
+        "joint": 0.7
+      },
+      "top_choice": {
+        "correlation": "mistral7b",
+        "standalone": "qwen7b",
+        "marginal_product": "llama31",
+        "joint": "qwen7b"
+      }
+    },
+    {
+      "family": "MMLU",
+      "anchor": "mistral_small_24b",
+      "fold": 0,
+      "minus_phi_residual_catch_rank": 0.4103913408340617,
+      "utility_rank": {
+        "correlation": -0.49999999999999994,
+        "standalone": 0.7,
+        "marginal_product": 0.09999999999999999,
+        "joint": 0.3
+      },
+      "top_choice": {
+        "correlation": "mistral7b",
+        "standalone": "qwen7b",
+        "marginal_product": "gemma2_9b",
+        "joint": "gemma2_9b"
+      }
+    },
+    {
+      "family": "MMLU",
+      "anchor": "mistral_small_24b",
+      "fold": 1,
+      "minus_phi_residual_catch_rank": -0.15389675281277312,
+      "utility_rank": {
+        "correlation": -0.6,
+        "standalone": 0.19999999999999998,
+        "marginal_product": 0.49999999999999994,
+        "joint": 0.49999999999999994
+      },
+      "top_choice": {
+        "correlation": "llama32_3b",
+        "standalone": "qwen7b",
+        "marginal_product": "gemma2_9b",
+        "joint": "gemma2_9b"
+      }
+    },
+    {
+      "family": "MMLU",
+      "anchor": "mistral_small_24b",
+      "fold": 2,
+      "minus_phi_residual_catch_rank": 0.3,
+      "utility_rank": {
+        "correlation": -0.8999999999999998,
+        "standalone": 0.3,
+        "marginal_product": 0.8999999999999998,
+        "joint": 0.3
+      },
+      "top_choice": {
+        "correlation": "qwen7b",
+        "standalone": "qwen7b",
+        "marginal_product": "gemma2_9b",
+        "joint": "qwen7b"
+      }
+    },
+    {
+      "family": "MMLU",
+      "anchor": "mistral_small_24b",
+      "fold": 3,
+      "minus_phi_residual_catch_rank": 0.6,
+      "utility_rank": {
+        "correlation": 0.3,
+        "standalone": 0.8999999999999998,
+        "marginal_product": 0.0,
+        "joint": 0.3
+      },
+      "top_choice": {
+        "correlation": "qwen7b",
+        "standalone": "qwen7b",
+        "marginal_product": "gemma2_9b",
+        "joint": "gemma2_9b"
+      }
+    },
+    {
+      "family": "MMLU",
+      "anchor": "mistral_small_24b",
+      "fold": 4,
+      "minus_phi_residual_catch_rank": 0.0,
+      "utility_rank": {
+        "correlation": -0.7999999999999999,
+        "standalone": 0.49999999999999994,
+        "marginal_product": 0.3,
+        "joint": 0.3
+      },
+      "top_choice": {
+        "correlation": "mistral7b",
+        "standalone": "qwen7b",
+        "marginal_product": "gemma2_9b",
+        "joint": "llama31"
+      }
+    },
+    {
+      "family": "CSQA",
+      "anchor": "qwen7b",
+      "fold": 0,
+      "minus_phi_residual_catch_rank": 0.7,
+      "utility_rank": {
+        "correlation": -0.3,
+        "standalone": 0.19999999999999998,
+        "marginal_product": 0.09999999999999999,
+        "joint": 0.3
+      },
+      "top_choice": {
+        "correlation": "mistral7b",
+        "standalone": "gemma2_9b",
+        "marginal_product": "gemma2_9b",
+        "joint": "gemma2_9b"
+      }
+    },
+    {
+      "family": "CSQA",
+      "anchor": "qwen7b",
+      "fold": 1,
+      "minus_phi_residual_catch_rank": 0.05270462766947299,
+      "utility_rank": {
+        "correlation": -0.6,
+        "standalone": 0.6,
+        "marginal_product": 0.19999999999999998,
+        "joint": 0.7
+      },
+      "top_choice": {
+        "correlation": "mistral7b",
+        "standalone": "gemma2_9b",
+        "marginal_product": "gemma2_9b",
+        "joint": "llama31"
+      }
+    },
+    {
+      "family": "CSQA",
+      "anchor": "qwen7b",
+      "fold": 2,
+      "minus_phi_residual_catch_rank": 0.5773502691896257,
+      "utility_rank": {
+        "correlation": -0.7,
+        "standalone": 0.0,
+        "marginal_product": 0.7,
+        "joint": 0.39999999999999997
+      },
+      "top_choice": {
+        "correlation": "mistral7b",
+        "standalone": "llama31",
+        "marginal_product": "gemma2_9b",
+        "joint": "llama31"
+      }
+    },
+    {
+      "family": "CSQA",
+      "anchor": "qwen7b",
+      "fold": 3,
+      "minus_phi_residual_catch_rank": 0.7071067811865475,
+      "utility_rank": {
+        "correlation": -0.49999999999999994,
+        "standalone": 0.7,
+        "marginal_product": 0.8999999999999998,
+        "joint": 0.9999999999999999
+      },
+      "top_choice": {
+        "correlation": "mistral7b",
+        "standalone": "llama31",
+        "marginal_product": "gemma2_9b",
+        "joint": "llama31"
+      }
+    },
+    {
+      "family": "CSQA",
+      "anchor": "qwen7b",
+      "fold": 4,
+      "minus_phi_residual_catch_rank": 0.6708203932499368,
+      "utility_rank": {
+        "correlation": -0.49999999999999994,
+        "standalone": 0.6,
+        "marginal_product": 0.7,
+        "joint": 0.8999999999999998
+      },
+      "top_choice": {
+        "correlation": "mistral7b",
+        "standalone": "gemma2_9b",
+        "marginal_product": "gemma2_9b",
+        "joint": "llama31"
+      }
+    },
+    {
+      "family": "CSQA",
+      "anchor": "llama31",
+      "fold": 0,
+      "minus_phi_residual_catch_rank": 0.7181848464596079,
+      "utility_rank": {
+        "correlation": 0.09999999999999999,
+        "standalone": -0.19999999999999998,
+        "marginal_product": 0.09999999999999999,
+        "joint": 0.09999999999999999
+      },
+      "top_choice": {
+        "correlation": "mistral_small_24b",
+        "standalone": "qwen7b",
+        "marginal_product": "gemma2_9b",
+        "joint": "qwen7b"
+      }
+    },
+    {
+      "family": "CSQA",
+      "anchor": "llama31",
+      "fold": 1,
+      "minus_phi_residual_catch_rank": 0.5642880936468347,
+      "utility_rank": {
+        "correlation": 0.6,
+        "standalone": 0.6,
+        "marginal_product": 0.3,
+        "joint": 0.7
+      },
+      "top_choice": {
+        "correlation": "mistral_small_24b",
+        "standalone": "qwen7b",
+        "marginal_product": "gemma2_9b",
+        "joint": "qwen7b"
+      }
+    },
+    {
+      "family": "CSQA",
+      "anchor": "llama31",
+      "fold": 2,
+      "minus_phi_residual_catch_rank": 0.6324555320336759,
+      "utility_rank": {
+        "correlation": -0.19999999999999998,
+        "standalone": 0.7,
+        "marginal_product": 0.09999999999999999,
+        "joint": 0.49999999999999994
+      },
+      "top_choice": {
+        "correlation": "mistral_small_24b",
+        "standalone": "qwen7b",
+        "marginal_product": "gemma2_9b",
+        "joint": "qwen7b"
+      }
+    },
+    {
+      "family": "CSQA",
+      "anchor": "llama31",
+      "fold": 3,
+      "minus_phi_residual_catch_rank": 0.5642880936468347,
+      "utility_rank": {
+        "correlation": 0.19999999999999998,
+        "standalone": 0.9999999999999999,
+        "marginal_product": 0.6,
+        "joint": 0.8999999999999998
+      },
+      "top_choice": {
+        "correlation": "mistral_small_24b",
+        "standalone": "qwen7b",
+        "marginal_product": "gemma2_9b",
+        "joint": "qwen7b"
+      }
+    },
+    {
+      "family": "CSQA",
+      "anchor": "llama31",
+      "fold": 4,
+      "minus_phi_residual_catch_rank": 0.49999999999999994,
+      "utility_rank": {
+        "correlation": -0.3,
+        "standalone": 0.8999999999999998,
+        "marginal_product": 0.49999999999999994,
+        "joint": 0.8999999999999998
+      },
+      "top_choice": {
+        "correlation": "mistral_small_24b",
+        "standalone": "qwen7b",
+        "marginal_product": "gemma2_9b",
+        "joint": "qwen7b"
+      }
+    },
+    {
+      "family": "CSQA",
+      "anchor": "mistral7b",
+      "fold": 0,
+      "minus_phi_residual_catch_rank": -0.15389675281277312,
+      "utility_rank": {
+        "correlation": -0.09999999999999999,
+        "standalone": -0.39999999999999997,
+        "marginal_product": 0.09999999999999999,
+        "joint": -0.19999999999999998
+      },
+      "top_choice": {
+        "correlation": "llama32_3b",
+        "standalone": "qwen7b",
+        "marginal_product": "gemma2_9b",
+        "joint": "llama31"
+      }
+    },
+    {
+      "family": "CSQA",
+      "anchor": "mistral7b",
+      "fold": 1,
+      "minus_phi_residual_catch_rank": -0.31622776601683794,
+      "utility_rank": {
+        "correlation": -0.49999999999999994,
+        "standalone": 0.7,
+        "marginal_product": 0.49999999999999994,
+        "joint": 0.6
+      },
+      "top_choice": {
+        "correlation": "mistral_small_24b",
+        "standalone": "qwen7b",
+        "marginal_product": "gemma2_9b",
+        "joint": "gemma2_9b"
+      }
+    },
+    {
+      "family": "CSQA",
+      "anchor": "mistral7b",
+      "fold": 2,
+      "minus_phi_residual_catch_rank": -0.31622776601683794,
+      "utility_rank": {
+        "correlation": -0.39999999999999997,
+        "standalone": 0.6,
+        "marginal_product": 0.8999999999999998,
+        "joint": 0.6
+      },
+      "top_choice": {
+        "correlation": "llama32_3b",
+        "standalone": "qwen7b",
+        "marginal_product": "llama31",
+        "joint": "gemma2_9b"
+      }
+    },
+    {
+      "family": "CSQA",
+      "anchor": "mistral7b",
+      "fold": 3,
+      "minus_phi_residual_catch_rank": -0.15389675281277312,
+      "utility_rank": {
+        "correlation": 0.3,
+        "standalone": -0.3,
+        "marginal_product": 0.3,
+        "joint": -0.3
+      },
+      "top_choice": {
+        "correlation": "llama32_3b",
+        "standalone": "qwen7b",
+        "marginal_product": "gemma2_9b",
+        "joint": "llama31"
+      }
+    },
+    {
+      "family": "CSQA",
+      "anchor": "mistral7b",
+      "fold": 4,
+      "minus_phi_residual_catch_rank": -0.21081851067789195,
+      "utility_rank": {
+        "correlation": -0.6,
+        "standalone": 0.49999999999999994,
+        "marginal_product": 0.3,
+        "joint": 0.3
+      },
+      "top_choice": {
+        "correlation": "llama32_3b",
+        "standalone": "qwen7b",
+        "marginal_product": "gemma2_9b",
+        "joint": "gemma2_9b"
+      }
+    },
+    {
+      "family": "CSQA",
+      "anchor": "llama32_3b",
+      "fold": 0,
+      "minus_phi_residual_catch_rank": 0.7181848464596079,
+      "utility_rank": {
+        "correlation": -0.8999999999999998,
+        "standalone": 0.3,
+        "marginal_product": 0.3,
+        "joint": 0.3
+      },
+      "top_choice": {
+        "correlation": "mistral7b",
+        "standalone": "qwen7b",
+        "marginal_product": "qwen7b",
+        "joint": "qwen7b"
+      }
+    },
+    {
+      "family": "CSQA",
+      "anchor": "llama32_3b",
+      "fold": 1,
+      "minus_phi_residual_catch_rank": 0.5797509043642028,
+      "utility_rank": {
+        "correlation": -0.7,
+        "standalone": 0.8999999999999998,
+        "marginal_product": 0.8999999999999998,
+        "joint": 0.8999999999999998
+      },
+      "top_choice": {
+        "correlation": "mistral7b",
+        "standalone": "qwen7b",
+        "marginal_product": "qwen7b",
+        "joint": "qwen7b"
+      }
+    },
+    {
+      "family": "CSQA",
+      "anchor": "llama32_3b",
+      "fold": 2,
+      "minus_phi_residual_catch_rank": 0.6,
+      "utility_rank": {
+        "correlation": -0.3,
+        "standalone": 0.7,
+        "marginal_product": 0.3,
+        "joint": 0.8999999999999998
+      },
+      "top_choice": {
+        "correlation": "mistral7b",
+        "standalone": "qwen7b",
+        "marginal_product": "llama31",
+        "joint": "qwen7b"
+      }
+    },
+    {
+      "family": "CSQA",
+      "anchor": "llama32_3b",
+      "fold": 3,
+      "minus_phi_residual_catch_rank": 0.5642880936468347,
+      "utility_rank": {
+        "correlation": -0.3,
+        "standalone": 0.09999999999999999,
+        "marginal_product": -0.19999999999999998,
+        "joint": 0.09999999999999999
+      },
+      "top_choice": {
+        "correlation": "mistral7b",
+        "standalone": "qwen7b",
+        "marginal_product": "llama31",
+        "joint": "qwen7b"
+      }
+    },
+    {
+      "family": "CSQA",
+      "anchor": "llama32_3b",
+      "fold": 4,
+      "minus_phi_residual_catch_rank": 0.2635231383473649,
+      "utility_rank": {
+        "correlation": -0.6,
+        "standalone": 0.8999999999999998,
+        "marginal_product": 0.7,
+        "joint": 0.8999999999999998
+      },
+      "top_choice": {
+        "correlation": "mistral7b",
+        "standalone": "qwen7b",
+        "marginal_product": "gemma2_9b",
+        "joint": "qwen7b"
+      }
+    },
+    {
+      "family": "CSQA",
+      "anchor": "gemma2_9b",
+      "fold": 0,
+      "minus_phi_residual_catch_rank": 0.3,
+      "utility_rank": {
+        "correlation": -0.09999999999999999,
+        "standalone": -0.39999999999999997,
+        "marginal_product": -0.09999999999999999,
+        "joint": -0.09999999999999999
+      },
+      "top_choice": {
+        "correlation": "mistral7b",
+        "standalone": "qwen7b",
+        "marginal_product": "qwen7b",
+        "joint": "qwen7b"
+      }
+    },
+    {
+      "family": "CSQA",
+      "anchor": "gemma2_9b",
+      "fold": 1,
+      "minus_phi_residual_catch_rank": -0.19999999999999998,
+      "utility_rank": {
+        "correlation": -0.8999999999999998,
+        "standalone": 0.6,
+        "marginal_product": 0.8999999999999998,
+        "joint": 0.8999999999999998
+      },
+      "top_choice": {
+        "correlation": "mistral7b",
+        "standalone": "qwen7b",
+        "marginal_product": "qwen7b",
+        "joint": "qwen7b"
+      }
+    },
+    {
+      "family": "CSQA",
+      "anchor": "gemma2_9b",
+      "fold": 2,
+      "minus_phi_residual_catch_rank": -0.15389675281277312,
+      "utility_rank": {
+        "correlation": -0.6,
+        "standalone": 0.7,
+        "marginal_product": 0.3,
+        "joint": 0.3
+      },
+      "top_choice": {
+        "correlation": "mistral7b",
+        "standalone": "qwen7b",
+        "marginal_product": "llama31",
+        "joint": "llama31"
+      }
+    },
+    {
+      "family": "CSQA",
+      "anchor": "gemma2_9b",
+      "fold": 3,
+      "minus_phi_residual_catch_rank": 0.47434164902525683,
+      "utility_rank": {
+        "correlation": -0.7,
+        "standalone": 0.39999999999999997,
+        "marginal_product": 0.7,
+        "joint": 0.8999999999999998
+      },
+      "top_choice": {
+        "correlation": "mistral7b",
+        "standalone": "qwen7b",
+        "marginal_product": "llama31",
+        "joint": "qwen7b"
+      }
+    },
+    {
+      "family": "CSQA",
+      "anchor": "gemma2_9b",
+      "fold": 4,
+      "minus_phi_residual_catch_rank": 0.19999999999999998,
+      "utility_rank": {
+        "correlation": -0.8999999999999998,
+        "standalone": 0.7,
+        "marginal_product": 0.8999999999999998,
+        "joint": 0.9999999999999999
+      },
+      "top_choice": {
+        "correlation": "mistral7b",
+        "standalone": "qwen7b",
+        "marginal_product": "llama31",
+        "joint": "qwen7b"
+      }
+    },
+    {
+      "family": "CSQA",
+      "anchor": "mistral_small_24b",
+      "fold": 0,
+      "minus_phi_residual_catch_rank": 0.8720815992723809,
+      "utility_rank": {
+        "correlation": 0.0,
+        "standalone": -0.09999999999999999,
+        "marginal_product": 0.09999999999999999,
+        "joint": 0.49999999999999994
+      },
+      "top_choice": {
+        "correlation": "mistral7b",
+        "standalone": "qwen7b",
+        "marginal_product": "gemma2_9b",
+        "joint": "qwen7b"
+      }
+    },
+    {
+      "family": "CSQA",
+      "anchor": "mistral_small_24b",
+      "fold": 1,
+      "minus_phi_residual_catch_rank": -0.15389675281277312,
+      "utility_rank": {
+        "correlation": -0.39999999999999997,
+        "standalone": 0.6,
+        "marginal_product": 0.6,
+        "joint": 0.9999999999999999
+      },
+      "top_choice": {
+        "correlation": "mistral7b",
+        "standalone": "qwen7b",
+        "marginal_product": "gemma2_9b",
+        "joint": "llama31"
+      }
+    },
+    {
+      "family": "CSQA",
+      "anchor": "mistral_small_24b",
+      "fold": 2,
+      "minus_phi_residual_catch_rank": 0.3,
+      "utility_rank": {
+        "correlation": -0.7999999999999999,
+        "standalone": 0.7,
+        "marginal_product": 0.09999999999999999,
+        "joint": 0.39999999999999997
+      },
+      "top_choice": {
+        "correlation": "llama31",
+        "standalone": "qwen7b",
+        "marginal_product": "llama31",
+        "joint": "llama31"
+      }
+    },
+    {
+      "family": "CSQA",
+      "anchor": "mistral_small_24b",
+      "fold": 3,
+      "minus_phi_residual_catch_rank": 0.10259783520851543,
+      "utility_rank": {
+        "correlation": -0.19999999999999998,
+        "standalone": 0.8999999999999998,
+        "marginal_product": 0.6,
+        "joint": 0.8999999999999998
+      },
+      "top_choice": {
+        "correlation": "llama31",
+        "standalone": "qwen7b",
+        "marginal_product": "gemma2_9b",
+        "joint": "llama31"
+      }
+    },
+    {
+      "family": "CSQA",
+      "anchor": "mistral_small_24b",
+      "fold": 4,
+      "minus_phi_residual_catch_rank": 0.49999999999999994,
+      "utility_rank": {
+        "correlation": -0.09999999999999999,
+        "standalone": 0.7,
+        "marginal_product": 0.3,
+        "joint": 0.8999999999999998
+      },
+      "top_choice": {
+        "correlation": "mistral7b",
+        "standalone": "qwen7b",
+        "marginal_product": "gemma2_9b",
+        "joint": "llama31"
+      }
+    },
+    {
+      "family": "TruthfulQA",
+      "anchor": "qwen7b",
+      "fold": 0,
+      "minus_phi_residual_catch_rank": -0.5642880936468347,
+      "utility_rank": {
+        "correlation": -0.09999999999999999,
+        "standalone": 0.6,
+        "marginal_product": 0.7,
+        "joint": 0.7
+      },
+      "top_choice": {
+        "correlation": "gemma2_9b",
+        "standalone": "mistral_small_24b",
+        "marginal_product": "mistral_small_24b",
+        "joint": "mistral_small_24b"
+      }
+    },
+    {
+      "family": "TruthfulQA",
+      "anchor": "qwen7b",
+      "fold": 1,
+      "minus_phi_residual_catch_rank": -0.43259045634870014,
+      "utility_rank": {
+        "correlation": 0.20519567041703082,
+        "standalone": 0.7,
+        "marginal_product": 0.7,
+        "joint": 0.7
+      },
+      "top_choice": {
+        "correlation": "llama32_3b",
+        "standalone": "mistral_small_24b",
+        "marginal_product": "mistral_small_24b",
+        "joint": "mistral_small_24b"
+      }
+    },
+    {
+      "family": "TruthfulQA",
+      "anchor": "qwen7b",
+      "fold": 2,
+      "minus_phi_residual_catch_rank": -0.19999999999999998,
+      "utility_rank": {
+        "correlation": 0.39999999999999997,
+        "standalone": 0.09999999999999999,
+        "marginal_product": 0.09999999999999999,
+        "joint": 0.09999999999999999
+      },
+      "top_choice": {
+        "correlation": "gemma2_9b",
+        "standalone": "mistral_small_24b",
+        "marginal_product": "mistral_small_24b",
+        "joint": "mistral_small_24b"
+      }
+    },
+    {
+      "family": "TruthfulQA",
+      "anchor": "qwen7b",
+      "fold": 3,
+      "minus_phi_residual_catch_rank": -0.8999999999999998,
+      "utility_rank": {
+        "correlation": -0.8999999999999998,
+        "standalone": 0.9999999999999999,
+        "marginal_product": 0.8999999999999998,
+        "joint": 0.8999999999999998
+      },
+      "top_choice": {
+        "correlation": "llama32_3b",
+        "standalone": "mistral_small_24b",
+        "marginal_product": "mistral_small_24b",
+        "joint": "mistral_small_24b"
+      }
+    },
+    {
+      "family": "TruthfulQA",
+      "anchor": "qwen7b",
+      "fold": 4,
+      "minus_phi_residual_catch_rank": -0.7378647873726218,
+      "utility_rank": {
+        "correlation": -0.09999999999999999,
+        "standalone": 0.7,
+        "marginal_product": 0.7,
+        "joint": 0.39999999999999997
+      },
+      "top_choice": {
+        "correlation": "gemma2_9b",
+        "standalone": "mistral_small_24b",
+        "marginal_product": "mistral_small_24b",
+        "joint": "mistral_small_24b"
+      }
+    },
+    {
+      "family": "TruthfulQA",
+      "anchor": "llama31",
+      "fold": 0,
+      "minus_phi_residual_catch_rank": 0.7181848464596079,
+      "utility_rank": {
+        "correlation": 0.19999999999999998,
+        "standalone": 0.6,
+        "marginal_product": 0.7,
+        "joint": 0.8999999999999998
+      },
+      "top_choice": {
+        "correlation": "mistral_small_24b",
+        "standalone": "mistral_small_24b",
+        "marginal_product": "llama32_3b",
+        "joint": "gemma2_9b"
+      }
+    },
+    {
+      "family": "TruthfulQA",
+      "anchor": "llama31",
+      "fold": 1,
+      "minus_phi_residual_catch_rank": 0.6668859288553503,
+      "utility_rank": {
+        "correlation": -0.7,
+        "standalone": -0.3,
+        "marginal_product": -0.09999999999999999,
+        "joint": -0.09999999999999999
+      },
+      "top_choice": {
+        "correlation": "mistral_small_24b",
+        "standalone": "mistral_small_24b",
+        "marginal_product": "llama32_3b",
+        "joint": "mistral_small_24b"
+      }
+    },
+    {
+      "family": "TruthfulQA",
+      "anchor": "llama31",
+      "fold": 2,
+      "minus_phi_residual_catch_rank": 0.4103913408340617,
+      "utility_rank": {
+        "correlation": 0.0,
+        "standalone": 0.8999999999999998,
+        "marginal_product": 0.7,
+        "joint": 0.8999999999999998
+      },
+      "top_choice": {
+        "correlation": "mistral7b",
+        "standalone": "mistral_small_24b",
+        "marginal_product": "gemma2_9b",
+        "joint": "gemma2_9b"
+      }
+    },
+    {
+      "family": "TruthfulQA",
+      "anchor": "llama31",
+      "fold": 3,
+      "minus_phi_residual_catch_rank": 0.8999999999999998,
+      "utility_rank": {
+        "correlation": 0.19999999999999998,
+        "standalone": 0.7,
+        "marginal_product": 0.8999999999999998,
+        "joint": 0.7999999999999999
+      },
+      "top_choice": {
+        "correlation": "mistral7b",
+        "standalone": "mistral_small_24b",
+        "marginal_product": "mistral_small_24b",
+        "joint": "gemma2_9b"
+      }
+    },
+    {
+      "family": "TruthfulQA",
+      "anchor": "llama31",
+      "fold": 4,
+      "minus_phi_residual_catch_rank": 0.5642880936468347,
+      "utility_rank": {
+        "correlation": 0.3,
+        "standalone": 0.7999999999999999,
+        "marginal_product": 0.6,
+        "joint": 0.6
+      },
+      "top_choice": {
+        "correlation": "mistral_small_24b",
+        "standalone": "mistral_small_24b",
+        "marginal_product": "llama32_3b",
+        "joint": "gemma2_9b"
+      }
+    },
+    {
+      "family": "TruthfulQA",
+      "anchor": "mistral7b",
+      "fold": 0,
+      "minus_phi_residual_catch_rank": 0.6,
+      "utility_rank": {
+        "correlation": 0.6,
+        "standalone": 0.7,
+        "marginal_product": 0.09999999999999999,
+        "joint": 0.7
+      },
+      "top_choice": {
+        "correlation": "mistral_small_24b",
+        "standalone": "mistral_small_24b",
+        "marginal_product": "mistral_small_24b",
+        "joint": "mistral_small_24b"
+      }
+    },
+    {
+      "family": "TruthfulQA",
+      "anchor": "mistral7b",
+      "fold": 1,
+      "minus_phi_residual_catch_rank": 0.8207826816681234,
+      "utility_rank": {
+        "correlation": 0.0,
+        "standalone": 0.0,
+        "marginal_product": -0.39999999999999997,
+        "joint": 0.0
+      },
+      "top_choice": {
+        "correlation": "mistral_small_24b",
+        "standalone": "mistral_small_24b",
+        "marginal_product": "mistral_small_24b",
+        "joint": "mistral_small_24b"
+      }
+    },
+    {
+      "family": "TruthfulQA",
+      "anchor": "mistral7b",
+      "fold": 2,
+      "minus_phi_residual_catch_rank": 0.8207826816681234,
+      "utility_rank": {
+        "correlation": 0.39999999999999997,
+        "standalone": 0.39999999999999997,
+        "marginal_product": 0.6,
+        "joint": -0.3
+      },
+      "top_choice": {
+        "correlation": "mistral_small_24b",
+        "standalone": "mistral_small_24b",
+        "marginal_product": "gemma2_9b",
+        "joint": "llama31"
+      }
+    },
+    {
+      "family": "TruthfulQA",
+      "anchor": "mistral7b",
+      "fold": 3,
+      "minus_phi_residual_catch_rank": 0.7378647873726218,
+      "utility_rank": {
+        "correlation": 0.3,
+        "standalone": 0.7,
+        "marginal_product": 0.49999999999999994,
+        "joint": 0.6
+      },
+      "top_choice": {
+        "correlation": "mistral_small_24b",
+        "standalone": "mistral_small_24b",
+        "marginal_product": "mistral_small_24b",
+        "joint": "mistral_small_24b"
+      }
+    },
+    {
+      "family": "TruthfulQA",
+      "anchor": "mistral7b",
+      "fold": 4,
+      "minus_phi_residual_catch_rank": 0.15389675281277312,
+      "utility_rank": {
+        "correlation": 0.7,
+        "standalone": 0.8999999999999998,
+        "marginal_product": 0.6,
+        "joint": 0.7999999999999999
+      },
+      "top_choice": {
+        "correlation": "mistral_small_24b",
+        "standalone": "mistral_small_24b",
+        "marginal_product": "mistral_small_24b",
+        "joint": "llama31"
+      }
+    },
+    {
+      "family": "TruthfulQA",
+      "anchor": "llama32_3b",
+      "fold": 0,
+      "minus_phi_residual_catch_rank": 0.09999999999999999,
+      "utility_rank": {
+        "correlation": 0.0,
+        "standalone": 0.7999999999999999,
+        "marginal_product": 0.7999999999999999,
+        "joint": 0.7999999999999999
+      },
+      "top_choice": {
+        "correlation": "mistral_small_24b",
+        "standalone": "mistral_small_24b",
+        "marginal_product": "mistral_small_24b",
+        "joint": "mistral_small_24b"
+      }
+    },
+    {
+      "family": "TruthfulQA",
+      "anchor": "llama32_3b",
+      "fold": 1,
+      "minus_phi_residual_catch_rank": 0.2894736842105264,
+      "utility_rank": {
+        "correlation": 0.41039134083406165,
+        "standalone": 0.6,
+        "marginal_product": 0.6,
+        "joint": 0.7
+      },
+      "top_choice": {
+        "correlation": "mistral_small_24b",
+        "standalone": "mistral_small_24b",
+        "marginal_product": "mistral_small_24b",
+        "joint": "mistral_small_24b"
+      }
+    },
+    {
+      "family": "TruthfulQA",
+      "anchor": "llama32_3b",
+      "fold": 2,
+      "minus_phi_residual_catch_rank": 0.3,
+      "utility_rank": {
+        "correlation": 0.8999999999999998,
+        "standalone": 0.39999999999999997,
+        "marginal_product": 0.3,
+        "joint": 0.3
+      },
+      "top_choice": {
+        "correlation": "mistral_small_24b",
+        "standalone": "mistral_small_24b",
+        "marginal_product": "mistral_small_24b",
+        "joint": "mistral_small_24b"
+      }
+    },
+    {
+      "family": "TruthfulQA",
+      "anchor": "llama32_3b",
+      "fold": 3,
+      "minus_phi_residual_catch_rank": 0.09999999999999999,
+      "utility_rank": {
+        "correlation": 0.09999999999999999,
+        "standalone": 0.9999999999999999,
+        "marginal_product": 0.8999999999999998,
+        "joint": 0.8999999999999998
+      },
+      "top_choice": {
+        "correlation": "mistral_small_24b",
+        "standalone": "mistral_small_24b",
+        "marginal_product": "mistral_small_24b",
+        "joint": "mistral_small_24b"
+      }
+    },
+    {
+      "family": "TruthfulQA",
+      "anchor": "llama32_3b",
+      "fold": 4,
+      "minus_phi_residual_catch_rank": -0.4472135954999579,
+      "utility_rank": {
+        "correlation": 0.0,
+        "standalone": 0.7,
+        "marginal_product": 0.7,
+        "joint": 0.7
+      },
+      "top_choice": {
+        "correlation": "gemma2_9b",
+        "standalone": "mistral_small_24b",
+        "marginal_product": "mistral_small_24b",
+        "joint": "mistral_small_24b"
+      }
+    },
+    {
+      "family": "TruthfulQA",
+      "anchor": "gemma2_9b",
+      "fold": 0,
+      "minus_phi_residual_catch_rank": 0.5642880936468347,
+      "utility_rank": {
+        "correlation": -0.3,
+        "standalone": 0.6,
+        "marginal_product": 0.7,
+        "joint": 0.7999999999999999
+      },
+      "top_choice": {
+        "correlation": "mistral_small_24b",
+        "standalone": "mistral_small_24b",
+        "marginal_product": "mistral_small_24b",
+        "joint": "mistral_small_24b"
+      }
+    },
+    {
+      "family": "TruthfulQA",
+      "anchor": "gemma2_9b",
+      "fold": 1,
+      "minus_phi_residual_catch_rank": 0.6155870112510925,
+      "utility_rank": {
+        "correlation": -0.20519567041703082,
+        "standalone": 0.0,
+        "marginal_product": 0.39999999999999997,
+        "joint": 0.39999999999999997
+      },
+      "top_choice": {
+        "correlation": "mistral_small_24b",
+        "standalone": "mistral_small_24b",
+        "marginal_product": "mistral_small_24b",
+        "joint": "mistral_small_24b"
+      }
+    },
+    {
+      "family": "TruthfulQA",
+      "anchor": "gemma2_9b",
+      "fold": 2,
+      "minus_phi_residual_catch_rank": 0.19999999999999998,
+      "utility_rank": {
+        "correlation": -0.19999999999999998,
+        "standalone": 0.9999999999999999,
+        "marginal_product": 0.8999999999999998,
+        "joint": 0.8999999999999998
+      },
+      "top_choice": {
+        "correlation": "mistral7b",
+        "standalone": "mistral_small_24b",
+        "marginal_product": "mistral_small_24b",
+        "joint": "mistral_small_24b"
+      }
+    },
+    {
+      "family": "TruthfulQA",
+      "anchor": "gemma2_9b",
+      "fold": 3,
+      "minus_phi_residual_catch_rank": 0.30779350562554625,
+      "utility_rank": {
+        "correlation": 0.7,
+        "standalone": 0.7,
+        "marginal_product": 0.8999999999999998,
+        "joint": 0.8999999999999998
+      },
+      "top_choice": {
+        "correlation": "mistral_small_24b",
+        "standalone": "mistral_small_24b",
+        "marginal_product": "mistral_small_24b",
+        "joint": "mistral_small_24b"
+      }
+    },
+    {
+      "family": "TruthfulQA",
+      "anchor": "gemma2_9b",
+      "fold": 4,
+      "minus_phi_residual_catch_rank": 0.6708203932499368,
+      "utility_rank": {
+        "correlation": -0.09999999999999999,
+        "standalone": 0.8999999999999998,
+        "marginal_product": 0.8999999999999998,
+        "joint": 0.8999999999999998
+      },
+      "top_choice": {
+        "correlation": "mistral7b",
+        "standalone": "mistral_small_24b",
+        "marginal_product": "mistral_small_24b",
+        "joint": "mistral_small_24b"
+      }
+    },
+    {
+      "family": "TruthfulQA",
+      "anchor": "mistral_small_24b",
+      "fold": 0,
+      "minus_phi_residual_catch_rank": 0.6324555320336759,
+      "utility_rank": {
+        "correlation": -0.09999999999999999,
+        "standalone": 0.7,
+        "marginal_product": 0.6,
+        "joint": 0.7
+      },
+      "top_choice": {
+        "correlation": "mistral7b",
+        "standalone": "llama31",
+        "marginal_product": "llama32_3b",
+        "joint": "gemma2_9b"
+      }
+    },
+    {
+      "family": "TruthfulQA",
+      "anchor": "mistral_small_24b",
+      "fold": 1,
+      "minus_phi_residual_catch_rank": 0.675922588044844,
+      "utility_rank": {
+        "correlation": -0.8720815992723809,
+        "standalone": 0.0,
+        "marginal_product": 0.49999999999999994,
+        "joint": 0.7
+      },
+      "top_choice": {
+        "correlation": "llama31",
+        "standalone": "llama31",
+        "marginal_product": "llama32_3b",
+        "joint": "gemma2_9b"
+      }
+    },
+    {
+      "family": "TruthfulQA",
+      "anchor": "mistral_small_24b",
+      "fold": 2,
+      "minus_phi_residual_catch_rank": 0.47434164902525683,
+      "utility_rank": {
+        "correlation": 0.6,
+        "standalone": -0.3,
+        "marginal_product": 0.3,
+        "joint": 0.09999999999999999
+      },
+      "top_choice": {
+        "correlation": "mistral7b",
+        "standalone": "llama31",
+        "marginal_product": "llama32_3b",
+        "joint": "gemma2_9b"
+      }
+    },
+    {
+      "family": "TruthfulQA",
+      "anchor": "mistral_small_24b",
+      "fold": 3,
+      "minus_phi_residual_catch_rank": 0.05270462766947299,
+      "utility_rank": {
+        "correlation": -0.3,
+        "standalone": 0.49999999999999994,
+        "marginal_product": 0.7,
+        "joint": 0.8999999999999998
+      },
+      "top_choice": {
+        "correlation": "mistral7b",
+        "standalone": "llama31",
+        "marginal_product": "llama32_3b",
+        "joint": "gemma2_9b"
+      }
+    },
+    {
+      "family": "TruthfulQA",
+      "anchor": "mistral_small_24b",
+      "fold": 4,
+      "minus_phi_residual_catch_rank": 0.7905694150420949,
+      "utility_rank": {
+        "correlation": 0.0,
+        "standalone": 0.49999999999999994,
+        "marginal_product": 0.8999999999999998,
+        "joint": 0.7999999999999999
+      },
+      "top_choice": {
+        "correlation": "mistral7b",
+        "standalone": "llama31",
+        "marginal_product": "llama32_3b",
+        "joint": "gemma2_9b"
+      }
+    },
+    {
+      "family": "GSM8K",
+      "anchor": "qwen7b",
+      "fold": 0,
+      "minus_phi_residual_catch_rank": 0.9486832980505137,
+      "utility_rank": {
+        "correlation": -0.09999999999999999,
+        "standalone": 0.3,
+        "marginal_product": 0.7999999999999999,
+        "joint": 0.7999999999999999
+      },
+      "top_choice": {
+        "correlation": "llama31",
+        "standalone": "mistral_small_24b",
+        "marginal_product": "mistral_small_24b",
+        "joint": "mistral_small_24b"
+      }
+    },
+    {
+      "family": "GSM8K",
+      "anchor": "qwen7b",
+      "fold": 1,
+      "minus_phi_residual_catch_rank": 0.5642880936468347,
+      "utility_rank": {
+        "correlation": 0.0,
+        "standalone": 0.7,
+        "marginal_product": 0.9999999999999999,
+        "joint": 0.9999999999999999
+      },
+      "top_choice": {
+        "correlation": "mistral_small_24b",
+        "standalone": "mistral_small_24b",
+        "marginal_product": "mistral_small_24b",
+        "joint": "mistral_small_24b"
+      }
+    },
+    {
+      "family": "GSM8K",
+      "anchor": "qwen7b",
+      "fold": 2,
+      "minus_phi_residual_catch_rank": 0.8207826816681234,
+      "utility_rank": {
+        "correlation": -0.8999999999999998,
+        "standalone": 0.7,
+        "marginal_product": 0.9999999999999999,
+        "joint": 0.9999999999999999
+      },
+      "top_choice": {
+        "correlation": "llama31",
+        "standalone": "mistral_small_24b",
+        "marginal_product": "mistral_small_24b",
+        "joint": "mistral_small_24b"
+      }
+    },
+    {
+      "family": "GSM8K",
+      "anchor": "qwen7b",
+      "fold": 3,
+      "minus_phi_residual_catch_rank": 0.7,
+      "utility_rank": {
+        "correlation": 0.49999999999999994,
+        "standalone": 0.09999999999999999,
+        "marginal_product": 0.49999999999999994,
+        "joint": 0.49999999999999994
+      },
+      "top_choice": {
+        "correlation": "mistral_small_24b",
+        "standalone": "mistral_small_24b",
+        "marginal_product": "mistral_small_24b",
+        "joint": "mistral_small_24b"
+      }
+    },
+    {
+      "family": "GSM8K",
+      "anchor": "qwen7b",
+      "fold": 4,
+      "minus_phi_residual_catch_rank": 0.8999999999999998,
+      "utility_rank": {
+        "correlation": -0.3,
+        "standalone": 0.8999999999999998,
+        "marginal_product": 0.8999999999999998,
+        "joint": 0.8999999999999998
+      },
+      "top_choice": {
+        "correlation": "llama31",
+        "standalone": "mistral_small_24b",
+        "marginal_product": "mistral_small_24b",
+        "joint": "mistral_small_24b"
+      }
+    },
+    {
+      "family": "GSM8K",
+      "anchor": "llama31",
+      "fold": 0,
+      "minus_phi_residual_catch_rank": 0.0,
+      "utility_rank": {
+        "correlation": -0.3,
+        "standalone": 0.49999999999999994,
+        "marginal_product": 0.49999999999999994,
+        "joint": 0.49999999999999994
+      },
+      "top_choice": {
+        "correlation": "gemma2_9b",
+        "standalone": "mistral_small_24b",
+        "marginal_product": "mistral_small_24b",
+        "joint": "mistral_small_24b"
+      }
+    },
+    {
+      "family": "GSM8K",
+      "anchor": "llama31",
+      "fold": 1,
+      "minus_phi_residual_catch_rank": -0.20519567041703085,
+      "utility_rank": {
+        "correlation": -0.09999999999999999,
+        "standalone": 0.7,
+        "marginal_product": 0.0,
+        "joint": -0.09999999999999999
+      },
+      "top_choice": {
+        "correlation": "gemma2_9b",
+        "standalone": "mistral_small_24b",
+        "marginal_product": "mistral_small_24b",
+        "joint": "mistral_small_24b"
+      }
+    },
+    {
+      "family": "GSM8K",
+      "anchor": "llama31",
+      "fold": 2,
+      "minus_phi_residual_catch_rank": -0.10259783520851543,
+      "utility_rank": {
+        "correlation": 0.0,
+        "standalone": 0.8999999999999998,
+        "marginal_product": 0.6,
+        "joint": 0.6
+      },
+      "top_choice": {
+        "correlation": "gemma2_9b",
+        "standalone": "mistral_small_24b",
+        "marginal_product": "mistral_small_24b",
+        "joint": "mistral_small_24b"
+      }
+    },
+    {
+      "family": "GSM8K",
+      "anchor": "llama31",
+      "fold": 3,
+      "minus_phi_residual_catch_rank": null,
+      "utility_rank": {
+        "correlation": -0.49999999999999994,
+        "standalone": -0.49999999999999994,
+        "marginal_product": -0.7999999999999999,
+        "joint": -0.7999999999999999
+      },
+      "top_choice": {
+        "correlation": "gemma2_9b",
+        "standalone": "mistral_small_24b",
+        "marginal_product": "mistral_small_24b",
+        "joint": "mistral_small_24b"
+      }
+    },
+    {
+      "family": "GSM8K",
+      "anchor": "llama31",
+      "fold": 4,
+      "minus_phi_residual_catch_rank": -0.11180339887498948,
+      "utility_rank": {
+        "correlation": -0.49999999999999994,
+        "standalone": 0.3,
+        "marginal_product": -0.49999999999999994,
+        "joint": -0.49999999999999994
+      },
+      "top_choice": {
+        "correlation": "gemma2_9b",
+        "standalone": "mistral_small_24b",
+        "marginal_product": "qwen7b",
+        "joint": "qwen7b"
+      }
+    },
+    {
+      "family": "GSM8K",
+      "anchor": "mistral7b",
+      "fold": 0,
+      "minus_phi_residual_catch_rank": 0.20519567041703085,
+      "utility_rank": {
+        "correlation": 0.39999999999999997,
+        "standalone": -0.09999999999999999,
+        "marginal_product": -0.19999999999999998,
+        "joint": 0.0
+      },
+      "top_choice": {
+        "correlation": "llama32_3b",
+        "standalone": "mistral_small_24b",
+        "marginal_product": "qwen7b",
+        "joint": "mistral_small_24b"
+      }
+    },
+    {
+      "family": "GSM8K",
+      "anchor": "mistral7b",
+      "fold": 1,
+      "minus_phi_residual_catch_rank": -0.20519567041703085,
+      "utility_rank": {
+        "correlation": -0.09999999999999999,
+        "standalone": 0.6,
+        "marginal_product": 0.7999999999999999,
+        "joint": 0.8999999999999998
+      },
+      "top_choice": {
+        "correlation": "mistral_small_24b",
+        "standalone": "mistral_small_24b",
+        "marginal_product": "mistral_small_24b",
+        "joint": "mistral_small_24b"
+      }
+    },
+    {
+      "family": "GSM8K",
+      "anchor": "mistral7b",
+      "fold": 2,
+      "minus_phi_residual_catch_rank": 0.22360679774997896,
+      "utility_rank": {
+        "correlation": 0.49999999999999994,
+        "standalone": 0.6,
+        "marginal_product": 0.3,
+        "joint": 0.7
+      },
+      "top_choice": {
+        "correlation": "llama32_3b",
+        "standalone": "mistral_small_24b",
+        "marginal_product": "qwen7b",
+        "joint": "mistral_small_24b"
+      }
+    },
+    {
+      "family": "GSM8K",
+      "anchor": "mistral7b",
+      "fold": 3,
+      "minus_phi_residual_catch_rank": 0.10259783520851543,
+      "utility_rank": {
+        "correlation": 0.09999999999999999,
+        "standalone": 0.7999999999999999,
+        "marginal_product": 0.8999999999999998,
+        "joint": 0.8999999999999998
+      },
+      "top_choice": {
+        "correlation": "llama32_3b",
+        "standalone": "mistral_small_24b",
+        "marginal_product": "qwen7b",
+        "joint": "mistral_small_24b"
+      }
+    },
+    {
+      "family": "GSM8K",
+      "anchor": "mistral7b",
+      "fold": 4,
+      "minus_phi_residual_catch_rank": 0.6668859288553503,
+      "utility_rank": {
+        "correlation": -0.49999999999999994,
+        "standalone": 0.8999999999999998,
+        "marginal_product": 0.7999999999999999,
+        "joint": 0.8999999999999998
+      },
+      "top_choice": {
+        "correlation": "llama31",
+        "standalone": "mistral_small_24b",
+        "marginal_product": "qwen7b",
+        "joint": "qwen7b"
+      }
+    },
+    {
+      "family": "GSM8K",
+      "anchor": "llama32_3b",
+      "fold": 0,
+      "minus_phi_residual_catch_rank": 0.19999999999999998,
+      "utility_rank": {
+        "correlation": -0.9999999999999999,
+        "standalone": 0.49999999999999994,
+        "marginal_product": 0.49999999999999994,
+        "joint": 0.49999999999999994
+      },
+      "top_choice": {
+        "correlation": "mistral7b",
+        "standalone": "mistral_small_24b",
+        "marginal_product": "mistral_small_24b",
+        "joint": "mistral_small_24b"
+      }
+    },
+    {
+      "family": "GSM8K",
+      "anchor": "llama32_3b",
+      "fold": 1,
+      "minus_phi_residual_catch_rank": 0.8999999999999998,
+      "utility_rank": {
+        "correlation": -0.19999999999999998,
+        "standalone": 0.8999999999999998,
+        "marginal_product": 0.8999999999999998,
+        "joint": 0.8999999999999998
+      },
+      "top_choice": {
+        "correlation": "mistral7b",
+        "standalone": "mistral_small_24b",
+        "marginal_product": "mistral_small_24b",
+        "joint": "mistral_small_24b"
+      }
+    },
+    {
+      "family": "GSM8K",
+      "anchor": "llama32_3b",
+      "fold": 2,
+      "minus_phi_residual_catch_rank": 0.6,
+      "utility_rank": {
+        "correlation": -0.6,
+        "standalone": 0.9999999999999999,
+        "marginal_product": 0.9999999999999999,
+        "joint": 0.9999999999999999
+      },
+      "top_choice": {
+        "correlation": "mistral7b",
+        "standalone": "mistral_small_24b",
+        "marginal_product": "mistral_small_24b",
+        "joint": "mistral_small_24b"
+      }
+    },
+    {
+      "family": "GSM8K",
+      "anchor": "llama32_3b",
+      "fold": 3,
+      "minus_phi_residual_catch_rank": 0.6,
+      "utility_rank": {
+        "correlation": -0.7999999999999999,
+        "standalone": 0.49999999999999994,
+        "marginal_product": 0.49999999999999994,
+        "joint": 0.49999999999999994
+      },
+      "top_choice": {
+        "correlation": "mistral7b",
+        "standalone": "qwen7b",
+        "marginal_product": "qwen7b",
+        "joint": "qwen7b"
+      }
+    },
+    {
+      "family": "GSM8K",
+      "anchor": "llama32_3b",
+      "fold": 4,
+      "minus_phi_residual_catch_rank": 0.7,
+      "utility_rank": {
+        "correlation": -0.49999999999999994,
+        "standalone": 0.8999999999999998,
+        "marginal_product": 0.7,
+        "joint": 0.7
+      },
+      "top_choice": {
+        "correlation": "llama31",
+        "standalone": "mistral_small_24b",
+        "marginal_product": "qwen7b",
+        "joint": "qwen7b"
+      }
+    },
+    {
+      "family": "GSM8K",
+      "anchor": "gemma2_9b",
+      "fold": 0,
+      "minus_phi_residual_catch_rank": 0.39999999999999997,
+      "utility_rank": {
+        "correlation": -0.6,
+        "standalone": 0.49999999999999994,
+        "marginal_product": 0.49999999999999994,
+        "joint": 0.49999999999999994
+      },
+      "top_choice": {
+        "correlation": "llama31",
+        "standalone": "mistral_small_24b",
+        "marginal_product": "mistral_small_24b",
+        "joint": "mistral_small_24b"
+      }
+    },
+    {
+      "family": "GSM8K",
+      "anchor": "gemma2_9b",
+      "fold": 1,
+      "minus_phi_residual_catch_rank": 0.7999999999999999,
+      "utility_rank": {
+        "correlation": -0.6,
+        "standalone": 0.8999999999999998,
+        "marginal_product": 0.8999999999999998,
+        "joint": 0.8999999999999998
+      },
+      "top_choice": {
+        "correlation": "llama31",
+        "standalone": "mistral_small_24b",
+        "marginal_product": "mistral_small_24b",
+        "joint": "mistral_small_24b"
+      }
+    },
+    {
+      "family": "GSM8K",
+      "anchor": "gemma2_9b",
+      "fold": 2,
+      "minus_phi_residual_catch_rank": 0.39999999999999997,
+      "utility_rank": {
+        "correlation": -0.8999999999999998,
+        "standalone": 0.9999999999999999,
+        "marginal_product": 0.9999999999999999,
+        "joint": 0.8999999999999998
+      },
+      "top_choice": {
+        "correlation": "llama31",
+        "standalone": "mistral_small_24b",
+        "marginal_product": "mistral_small_24b",
+        "joint": "mistral_small_24b"
+      }
+    },
+    {
+      "family": "GSM8K",
+      "anchor": "gemma2_9b",
+      "fold": 3,
+      "minus_phi_residual_catch_rank": 0.39999999999999997,
+      "utility_rank": {
+        "correlation": -0.49999999999999994,
+        "standalone": 0.49999999999999994,
+        "marginal_product": 0.49999999999999994,
+        "joint": 0.49999999999999994
+      },
+      "top_choice": {
+        "correlation": "llama31",
+        "standalone": "qwen7b",
+        "marginal_product": "qwen7b",
+        "joint": "qwen7b"
+      }
+    },
+    {
+      "family": "GSM8K",
+      "anchor": "gemma2_9b",
+      "fold": 4,
+      "minus_phi_residual_catch_rank": 0.8999999999999998,
+      "utility_rank": {
+        "correlation": -0.49999999999999994,
+        "standalone": 0.9999999999999999,
+        "marginal_product": 0.8999999999999998,
+        "joint": 0.8999999999999998
+      },
+      "top_choice": {
+        "correlation": "llama31",
+        "standalone": "mistral_small_24b",
+        "marginal_product": "qwen7b",
+        "joint": "mistral_small_24b"
+      }
+    },
+    {
+      "family": "GSM8K",
+      "anchor": "mistral_small_24b",
+      "fold": 0,
+      "minus_phi_residual_catch_rank": 0.9746794344808963,
+      "utility_rank": {
+        "correlation": -0.49999999999999994,
+        "standalone": 0.3,
+        "marginal_product": 0.7999999999999999,
+        "joint": 0.7999999999999999
+      },
+      "top_choice": {
+        "correlation": "llama31",
+        "standalone": "qwen7b",
+        "marginal_product": "qwen7b",
+        "joint": "qwen7b"
+      }
+    },
+    {
+      "family": "GSM8K",
+      "anchor": "mistral_small_24b",
+      "fold": 1,
+      "minus_phi_residual_catch_rank": 0.6668859288553503,
+      "utility_rank": {
+        "correlation": -0.19999999999999998,
+        "standalone": 0.3,
+        "marginal_product": 0.8999999999999998,
+        "joint": 0.8999999999999998
+      },
+      "top_choice": {
+        "correlation": "mistral7b",
+        "standalone": "qwen7b",
+        "marginal_product": "qwen7b",
+        "joint": "qwen7b"
+      }
+    },
+    {
+      "family": "GSM8K",
+      "anchor": "mistral_small_24b",
+      "fold": 2,
+      "minus_phi_residual_catch_rank": 0.7,
+      "utility_rank": {
+        "correlation": -0.8999999999999998,
+        "standalone": 0.7,
+        "marginal_product": 0.9999999999999999,
+        "joint": 0.9999999999999999
+      },
+      "top_choice": {
+        "correlation": "llama31",
+        "standalone": "qwen7b",
+        "marginal_product": "qwen7b",
+        "joint": "qwen7b"
+      }
+    },
+    {
+      "family": "GSM8K",
+      "anchor": "mistral_small_24b",
+      "fold": 3,
+      "minus_phi_residual_catch_rank": 0.8720815992723809,
+      "utility_rank": {
+        "correlation": -0.6,
+        "standalone": 0.3,
+        "marginal_product": 0.7,
+        "joint": 0.7
+      },
+      "top_choice": {
+        "correlation": "mistral7b",
+        "standalone": "qwen7b",
+        "marginal_product": "qwen7b",
+        "joint": "qwen7b"
+      }
+    },
+    {
+      "family": "GSM8K",
+      "anchor": "mistral_small_24b",
+      "fold": 4,
+      "minus_phi_residual_catch_rank": 0.7181848464596079,
+      "utility_rank": {
+        "correlation": -0.09999999999999999,
+        "standalone": 0.8999999999999998,
+        "marginal_product": 0.8999999999999998,
+        "joint": 0.8999999999999998
+      },
+      "top_choice": {
+        "correlation": "llama31",
+        "standalone": "qwen7b",
+        "marginal_product": "qwen7b",
+        "joint": "qwen7b"
+      }
+    },
+    {
+      "family": "MBPP",
+      "anchor": "qwen7b",
+      "fold": 0,
+      "minus_phi_residual_catch_rank": 0.15811388300841897,
+      "utility_rank": {
+        "correlation": -0.6,
+        "standalone": 0.19999999999999998,
+        "marginal_product": 0.9999999999999999,
+        "joint": 0.9999999999999999
+      },
+      "top_choice": {
+        "correlation": "llama32_3b",
+        "standalone": "mistral_small_24b",
+        "marginal_product": "mistral_small_24b",
+        "joint": "mistral_small_24b"
+      }
+    },
+    {
+      "family": "MBPP",
+      "anchor": "qwen7b",
+      "fold": 1,
+      "minus_phi_residual_catch_rank": 0.3,
+      "utility_rank": {
+        "correlation": -0.19999999999999998,
+        "standalone": 0.3,
+        "marginal_product": 0.8999999999999998,
+        "joint": 0.8999999999999998
+      },
+      "top_choice": {
+        "correlation": "llama32_3b",
+        "standalone": "mistral_small_24b",
+        "marginal_product": "mistral_small_24b",
+        "joint": "mistral_small_24b"
+      }
+    },
+    {
+      "family": "MBPP",
+      "anchor": "qwen7b",
+      "fold": 2,
+      "minus_phi_residual_catch_rank": 0.0,
+      "utility_rank": {
+        "correlation": -0.49999999999999994,
+        "standalone": 0.3,
+        "marginal_product": 0.8999999999999998,
+        "joint": 0.7999999999999999
+      },
+      "top_choice": {
+        "correlation": "llama32_3b",
+        "standalone": "mistral_small_24b",
+        "marginal_product": "mistral_small_24b",
+        "joint": "mistral_small_24b"
+      }
+    },
+    {
+      "family": "MBPP",
+      "anchor": "qwen7b",
+      "fold": 3,
+      "minus_phi_residual_catch_rank": 0.20519567041703085,
+      "utility_rank": {
+        "correlation": -0.3,
+        "standalone": -0.19999999999999998,
+        "marginal_product": 0.39999999999999997,
+        "joint": 0.39999999999999997
+      },
+      "top_choice": {
+        "correlation": "llama32_3b",
+        "standalone": "mistral_small_24b",
+        "marginal_product": "mistral_small_24b",
+        "joint": "mistral_small_24b"
+      }
+    },
+    {
+      "family": "MBPP",
+      "anchor": "qwen7b",
+      "fold": 4,
+      "minus_phi_residual_catch_rank": 0.20519567041703085,
+      "utility_rank": {
+        "correlation": -0.49999999999999994,
+        "standalone": 0.6,
+        "marginal_product": 0.39999999999999997,
+        "joint": 0.39999999999999997
+      },
+      "top_choice": {
+        "correlation": "llama32_3b",
+        "standalone": "mistral_small_24b",
+        "marginal_product": "mistral_small_24b",
+        "joint": "mistral_small_24b"
+      }
+    },
+    {
+      "family": "MBPP",
+      "anchor": "llama31",
+      "fold": 0,
+      "minus_phi_residual_catch_rank": -0.39999999999999997,
+      "utility_rank": {
+        "correlation": -0.8999999999999998,
+        "standalone": 0.7,
+        "marginal_product": 0.7999999999999999,
+        "joint": 0.39999999999999997
+      },
+      "top_choice": {
+        "correlation": "llama32_3b",
+        "standalone": "mistral_small_24b",
+        "marginal_product": "qwen7b",
+        "joint": "qwen7b"
+      }
+    },
+    {
+      "family": "MBPP",
+      "anchor": "llama31",
+      "fold": 1,
+      "minus_phi_residual_catch_rank": 0.20519567041703085,
+      "utility_rank": {
+        "correlation": -0.3,
+        "standalone": 0.19999999999999998,
+        "marginal_product": 0.7,
+        "joint": 0.8999999999999998
+      },
+      "top_choice": {
+        "correlation": "mistral7b",
+        "standalone": "mistral_small_24b",
+        "marginal_product": "qwen7b",
+        "joint": "qwen7b"
+      }
+    },
+    {
+      "family": "MBPP",
+      "anchor": "llama31",
+      "fold": 2,
+      "minus_phi_residual_catch_rank": -0.4472135954999579,
+      "utility_rank": {
+        "correlation": -0.7,
+        "standalone": 0.7,
+        "marginal_product": 0.19999999999999998,
+        "joint": -0.09999999999999999
+      },
+      "top_choice": {
+        "correlation": "llama32_3b",
+        "standalone": "mistral_small_24b",
+        "marginal_product": "qwen7b",
+        "joint": "qwen7b"
+      }
+    },
+    {
+      "family": "MBPP",
+      "anchor": "llama31",
+      "fold": 3,
+      "minus_phi_residual_catch_rank": -0.3,
+      "utility_rank": {
+        "correlation": 0.09999999999999999,
+        "standalone": -0.09999999999999999,
+        "marginal_product": 0.39999999999999997,
+        "joint": -0.09999999999999999
+      },
+      "top_choice": {
+        "correlation": "llama32_3b",
+        "standalone": "mistral_small_24b",
+        "marginal_product": "qwen7b",
+        "joint": "mistral_small_24b"
+      }
+    },
+    {
+      "family": "MBPP",
+      "anchor": "llama31",
+      "fold": 4,
+      "minus_phi_residual_catch_rank": 0.15389675281277312,
+      "utility_rank": {
+        "correlation": -0.19999999999999998,
+        "standalone": -0.49999999999999994,
+        "marginal_product": 0.09999999999999999,
+        "joint": 0.3
+      },
+      "top_choice": {
+        "correlation": "mistral7b",
+        "standalone": "mistral_small_24b",
+        "marginal_product": "qwen7b",
+        "joint": "qwen7b"
+      }
+    },
+    {
+      "family": "MBPP",
+      "anchor": "mistral7b",
+      "fold": 0,
+      "minus_phi_residual_catch_rank": -0.7826237921249264,
+      "utility_rank": {
+        "correlation": -0.9999999999999999,
+        "standalone": 0.8999999999999998,
+        "marginal_product": 0.09999999999999999,
+        "joint": 0.39999999999999997
+      },
+      "top_choice": {
+        "correlation": "llama32_3b",
+        "standalone": "mistral_small_24b",
+        "marginal_product": "qwen7b",
+        "joint": "mistral_small_24b"
+      }
+    },
+    {
+      "family": "MBPP",
+      "anchor": "mistral7b",
+      "fold": 1,
+      "minus_phi_residual_catch_rank": -0.6708203932499368,
+      "utility_rank": {
+        "correlation": 0.09999999999999999,
+        "standalone": -0.09999999999999999,
+        "marginal_product": 0.7,
+        "joint": 0.39999999999999997
+      },
+      "top_choice": {
+        "correlation": "llama32_3b",
+        "standalone": "mistral_small_24b",
+        "marginal_product": "qwen7b",
+        "joint": "mistral_small_24b"
+      }
+    },
+    {
+      "family": "MBPP",
+      "anchor": "mistral7b",
+      "fold": 2,
+      "minus_phi_residual_catch_rank": -0.7826237921249264,
+      "utility_rank": {
+        "correlation": -0.39999999999999997,
+        "standalone": 0.7,
+        "marginal_product": 0.8999999999999998,
+        "joint": 0.9999999999999999
+      },
+      "top_choice": {
+        "correlation": "llama32_3b",
+        "standalone": "mistral_small_24b",
+        "marginal_product": "qwen7b",
+        "joint": "mistral_small_24b"
+      }
+    },
+    {
+      "family": "MBPP",
+      "anchor": "mistral7b",
+      "fold": 3,
+      "minus_phi_residual_catch_rank": -0.9746794344808963,
+      "utility_rank": {
+        "correlation": -0.49999999999999994,
+        "standalone": 0.3,
+        "marginal_product": 0.8999999999999998,
+        "joint": 0.19999999999999998
+      },
+      "top_choice": {
+        "correlation": "llama32_3b",
+        "standalone": "mistral_small_24b",
+        "marginal_product": "qwen7b",
+        "joint": "mistral_small_24b"
+      }
+    },
+    {
+      "family": "MBPP",
+      "anchor": "mistral7b",
+      "fold": 4,
+      "minus_phi_residual_catch_rank": -0.8720815992723809,
+      "utility_rank": {
+        "correlation": -0.39999999999999997,
+        "standalone": 0.39999999999999997,
+        "marginal_product": 0.09999999999999999,
+        "joint": 0.49999999999999994
+      },
+      "top_choice": {
+        "correlation": "llama32_3b",
+        "standalone": "mistral_small_24b",
+        "marginal_product": "qwen7b",
+        "joint": "mistral_small_24b"
+      }
+    },
+    {
+      "family": "MBPP",
+      "anchor": "llama32_3b",
+      "fold": 0,
+      "minus_phi_residual_catch_rank": 0.6,
+      "utility_rank": {
+        "correlation": -0.3,
+        "standalone": 0.6,
+        "marginal_product": 0.7999999999999999,
+        "joint": 0.7999999999999999
+      },
+      "top_choice": {
+        "correlation": "mistral7b",
+        "standalone": "mistral_small_24b",
+        "marginal_product": "mistral_small_24b",
+        "joint": "mistral_small_24b"
+      }
+    },
+    {
+      "family": "MBPP",
+      "anchor": "llama32_3b",
+      "fold": 1,
+      "minus_phi_residual_catch_rank": 0.7,
+      "utility_rank": {
+        "correlation": 0.19999999999999998,
+        "standalone": 0.8999999999999998,
+        "marginal_product": 0.8999999999999998,
+        "joint": 0.8999999999999998
+      },
+      "top_choice": {
+        "correlation": "mistral7b",
+        "standalone": "mistral_small_24b",
+        "marginal_product": "mistral_small_24b",
+        "joint": "mistral_small_24b"
+      }
+    },
+    {
+      "family": "MBPP",
+      "anchor": "llama32_3b",
+      "fold": 2,
+      "minus_phi_residual_catch_rank": -0.7999999999999999,
+      "utility_rank": {
+        "correlation": 0.39999999999999997,
+        "standalone": 0.6,
+        "marginal_product": 0.6,
+        "joint": 0.6
+      },
+      "top_choice": {
+        "correlation": "gemma2_9b",
+        "standalone": "mistral_small_24b",
+        "marginal_product": "mistral_small_24b",
+        "joint": "mistral_small_24b"
+      }
+    },
+    {
+      "family": "MBPP",
+      "anchor": "llama32_3b",
+      "fold": 3,
+      "minus_phi_residual_catch_rank": 0.3,
+      "utility_rank": {
+        "correlation": 0.0,
+        "standalone": 0.6,
+        "marginal_product": 0.6,
+        "joint": 0.6
+      },
+      "top_choice": {
+        "correlation": "mistral7b",
+        "standalone": "mistral_small_24b",
+        "marginal_product": "mistral_small_24b",
+        "joint": "mistral_small_24b"
+      }
+    },
+    {
+      "family": "MBPP",
+      "anchor": "llama32_3b",
+      "fold": 4,
+      "minus_phi_residual_catch_rank": -0.10259783520851543,
+      "utility_rank": {
+        "correlation": 0.09999999999999999,
+        "standalone": 0.6,
+        "marginal_product": 0.49999999999999994,
+        "joint": 0.49999999999999994
+      },
+      "top_choice": {
+        "correlation": "mistral_small_24b",
+        "standalone": "qwen7b",
+        "marginal_product": "qwen7b",
+        "joint": "qwen7b"
+      }
+    },
+    {
+      "family": "MBPP",
+      "anchor": "gemma2_9b",
+      "fold": 0,
+      "minus_phi_residual_catch_rank": -0.09999999999999999,
+      "utility_rank": {
+        "correlation": -0.6,
+        "standalone": 0.7,
+        "marginal_product": 0.8999999999999998,
+        "joint": 0.8999999999999998
+      },
+      "top_choice": {
+        "correlation": "llama32_3b",
+        "standalone": "mistral_small_24b",
+        "marginal_product": "mistral_small_24b",
+        "joint": "mistral_small_24b"
+      }
+    },
+    {
+      "family": "MBPP",
+      "anchor": "gemma2_9b",
+      "fold": 1,
+      "minus_phi_residual_catch_rank": -0.09999999999999999,
+      "utility_rank": {
+        "correlation": -0.8999999999999998,
+        "standalone": 0.9999999999999999,
+        "marginal_product": 0.8999999999999998,
+        "joint": 0.8999999999999998
+      },
+      "top_choice": {
+        "correlation": "llama32_3b",
+        "standalone": "mistral_small_24b",
+        "marginal_product": "mistral_small_24b",
+        "joint": "mistral_small_24b"
+      }
+    },
+    {
+      "family": "MBPP",
+      "anchor": "gemma2_9b",
+      "fold": 2,
+      "minus_phi_residual_catch_rank": -0.09999999999999999,
+      "utility_rank": {
+        "correlation": -0.19999999999999998,
+        "standalone": 0.7,
+        "marginal_product": 0.49999999999999994,
+        "joint": 0.6
+      },
+      "top_choice": {
+        "correlation": "llama32_3b",
+        "standalone": "mistral_small_24b",
+        "marginal_product": "qwen7b",
+        "joint": "mistral_small_24b"
+      }
+    },
+    {
+      "family": "MBPP",
+      "anchor": "gemma2_9b",
+      "fold": 3,
+      "minus_phi_residual_catch_rank": -0.05129891760425771,
+      "utility_rank": {
+        "correlation": -0.6,
+        "standalone": 0.49999999999999994,
+        "marginal_product": 0.19999999999999998,
+        "joint": 0.19999999999999998
+      },
+      "top_choice": {
+        "correlation": "llama32_3b",
+        "standalone": "mistral_small_24b",
+        "marginal_product": "mistral_small_24b",
+        "joint": "mistral_small_24b"
+      }
+    },
+    {
+      "family": "MBPP",
+      "anchor": "gemma2_9b",
+      "fold": 4,
+      "minus_phi_residual_catch_rank": -0.05129891760425771,
+      "utility_rank": {
+        "correlation": -0.6,
+        "standalone": 0.6,
+        "marginal_product": 0.49999999999999994,
+        "joint": 0.49999999999999994
+      },
+      "top_choice": {
+        "correlation": "llama32_3b",
+        "standalone": "qwen7b",
+        "marginal_product": "qwen7b",
+        "joint": "qwen7b"
+      }
+    },
+    {
+      "family": "MBPP",
+      "anchor": "mistral_small_24b",
+      "fold": 0,
+      "minus_phi_residual_catch_rank": -0.5270462766947298,
+      "utility_rank": {
+        "correlation": -0.19999999999999998,
+        "standalone": 0.19999999999999998,
+        "marginal_product": 0.7,
+        "joint": 0.6
+      },
+      "top_choice": {
+        "correlation": "llama32_3b",
+        "standalone": "qwen7b",
+        "marginal_product": "llama32_3b",
+        "joint": "llama32_3b"
+      }
+    },
+    {
+      "family": "MBPP",
+      "anchor": "mistral_small_24b",
+      "fold": 1,
+      "minus_phi_residual_catch_rank": 0.15389675281277312,
+      "utility_rank": {
+        "correlation": 0.39999999999999997,
+        "standalone": -0.09999999999999999,
+        "marginal_product": 0.8999999999999998,
+        "joint": 0.7
+      },
+      "top_choice": {
+        "correlation": "llama32_3b",
+        "standalone": "qwen7b",
+        "marginal_product": "qwen7b",
+        "joint": "gemma2_9b"
+      }
+    },
+    {
+      "family": "MBPP",
+      "anchor": "mistral_small_24b",
+      "fold": 2,
+      "minus_phi_residual_catch_rank": -0.30779350562554625,
+      "utility_rank": {
+        "correlation": 0.09999999999999999,
+        "standalone": 0.3,
+        "marginal_product": 0.8999999999999998,
+        "joint": 0.49999999999999994
+      },
+      "top_choice": {
+        "correlation": "llama32_3b",
+        "standalone": "qwen7b",
+        "marginal_product": "qwen7b",
+        "joint": "llama32_3b"
+      }
+    },
+    {
+      "family": "MBPP",
+      "anchor": "mistral_small_24b",
+      "fold": 3,
+      "minus_phi_residual_catch_rank": -0.49999999999999994,
+      "utility_rank": {
+        "correlation": 0.39999999999999997,
+        "standalone": 0.09999999999999999,
+        "marginal_product": 0.7999999999999999,
+        "joint": 0.49999999999999994
+      },
+      "top_choice": {
+        "correlation": "llama32_3b",
+        "standalone": "qwen7b",
+        "marginal_product": "llama32_3b",
+        "joint": "gemma2_9b"
+      }
+    },
+    {
+      "family": "MBPP",
+      "anchor": "mistral_small_24b",
+      "fold": 4,
+      "minus_phi_residual_catch_rank": -0.20519567041703085,
+      "utility_rank": {
+        "correlation": 0.09999999999999999,
+        "standalone": -0.6,
+        "marginal_product": 0.3,
+        "joint": 0.3
+      },
+      "top_choice": {
+        "correlation": "llama32_3b",
+        "standalone": "qwen7b",
+        "marginal_product": "qwen7b",
+        "joint": "qwen7b"
+      }
+    }
+  ],
+  "latency_price": 0.05
+}

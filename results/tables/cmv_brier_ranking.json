@@ -1,0 +1,395 @@
+{
+  "protocol": "One common OR follow-up after initial accept; match verifier pool and call count.",
+  "scope": "Restricted Brier-based ranker of the next verifier, without learned fusion or specialist routing.",
+  "paired_bootstrap_draws": 5000,
+  "families": [
+    "ARC",
+    "MMLU",
+    "CSQA",
+    "TruthfulQA",
+    "GSM8K",
+    "MBPP"
+  ],
+  "results": {
+    "0.25": {
+      "macro": {
+        "cmv": {
+          "utility": 0.7727777777777778,
+          "additional_call_rate": 0.4703703703703703,
+          "additional_logged_seconds": 0.528827898068595
+        },
+        "brier": {
+          "utility": 0.7661111111111111,
+          "additional_call_rate": 0.4703703703703703,
+          "additional_logged_seconds": 0.6102454795683216
+        }
+      },
+      "families": {
+        "ARC": {
+          "cmv": {
+            "utility": 0.8666666666666666,
+            "additional_call_rate": 0.3466666666666667,
+            "additional_logged_seconds": 0.5316864148620516
+          },
+          "brier": {
+            "utility": 0.8433333333333333,
+            "additional_call_rate": 0.3466666666666667,
+            "additional_logged_seconds": 0.4539461147485094
+          }
+        },
+        "MMLU": {
+          "cmv": {
+            "utility": 0.7866666666666667,
+            "additional_call_rate": 0.3288888888888889,
+            "additional_logged_seconds": 0.13755121728405356
+          },
+          "brier": {
+            "utility": 0.7866666666666667,
+            "additional_call_rate": 0.3288888888888889,
+            "additional_logged_seconds": 0.13755121728405356
+          }
+        },
+        "CSQA": {
+          "cmv": {
+            "utility": 0.8366666666666667,
+            "additional_call_rate": 0.3111111111111111,
+            "additional_logged_seconds": 0.11108506983249551
+          },
+          "brier": {
+            "utility": 0.8099999999999999,
+            "additional_call_rate": 0.3111111111111111,
+            "additional_logged_seconds": 0.28000840657804577
+          }
+        },
+        "TruthfulQA": {
+          "cmv": {
+            "utility": 0.77,
+            "additional_call_rate": 0.5333333333333333,
+            "additional_logged_seconds": 0.7614590485797574
+          },
+          "brier": {
+            "utility": 0.77,
+            "additional_call_rate": 0.5333333333333333,
+            "additional_logged_seconds": 0.7614590485797574
+          }
+        },
+        "GSM8K": {
+          "cmv": {
+            "utility": 0.67,
+            "additional_call_rate": 0.7155555555555555,
+            "additional_logged_seconds": 0.9327262292098668
+          },
+          "brier": {
+            "utility": 0.66,
+            "additional_call_rate": 0.7155555555555555,
+            "additional_logged_seconds": 1.1744748093508597
+          }
+        },
+        "MBPP": {
+          "cmv": {
+            "utility": 0.7066666666666667,
+            "additional_call_rate": 0.5866666666666667,
+            "additional_logged_seconds": 0.698459408643345
+          },
+          "brier": {
+            "utility": 0.7266666666666667,
+            "additional_call_rate": 0.5866666666666667,
+            "additional_logged_seconds": 0.8540332808687041
+          }
+        }
+      },
+      "cmv_minus_brier": {
+        "utility": 0.00666666666666671,
+        "ci95": [
+          -0.009334601793200495,
+          0.02280655904441009
+        ]
+      }
+    },
+    "0.5": {
+      "macro": {
+        "cmv": {
+          "utility": 0.6833333333333332,
+          "additional_call_rate": 0.4703703703703703,
+          "additional_logged_seconds": 0.5950483067963203
+        },
+        "brier": {
+          "utility": 0.6644444444444445,
+          "additional_call_rate": 0.4703703703703703,
+          "additional_logged_seconds": 0.6102454795683216
+        }
+      },
+      "families": {
+        "ARC": {
+          "cmv": {
+            "utility": 0.7933333333333332,
+            "additional_call_rate": 0.3466666666666667,
+            "additional_logged_seconds": 0.5316864148620516
+          },
+          "brier": {
+            "utility": 0.7466666666666666,
+            "additional_call_rate": 0.3466666666666667,
+            "additional_logged_seconds": 0.4539461147485094
+          }
+        },
+        "MMLU": {
+          "cmv": {
+            "utility": 0.6533333333333333,
+            "additional_call_rate": 0.3288888888888889,
+            "additional_logged_seconds": 0.13755121728405356
+          },
+          "brier": {
+            "utility": 0.6533333333333333,
+            "additional_call_rate": 0.3288888888888889,
+            "additional_logged_seconds": 0.13755121728405356
+          }
+        },
+        "CSQA": {
+          "cmv": {
+            "utility": 0.7466666666666666,
+            "additional_call_rate": 0.3111111111111111,
+            "additional_logged_seconds": 0.11108506983249551
+          },
+          "brier": {
+            "utility": 0.6799999999999999,
+            "additional_call_rate": 0.3111111111111111,
+            "additional_logged_seconds": 0.28000840657804577
+          }
+        },
+        "TruthfulQA": {
+          "cmv": {
+            "utility": 0.66,
+            "additional_call_rate": 0.5333333333333333,
+            "additional_logged_seconds": 0.7614590485797574
+          },
+          "brier": {
+            "utility": 0.66,
+            "additional_call_rate": 0.5333333333333333,
+            "additional_logged_seconds": 0.7614590485797574
+          }
+        },
+        "GSM8K": {
+          "cmv": {
+            "utility": 0.6066666666666667,
+            "additional_call_rate": 0.7155555555555555,
+            "additional_logged_seconds": 1.1744748093508597
+          },
+          "brier": {
+            "utility": 0.6066666666666667,
+            "additional_call_rate": 0.7155555555555555,
+            "additional_logged_seconds": 1.1744748093508597
+          }
+        },
+        "MBPP": {
+          "cmv": {
+            "utility": 0.64,
+            "additional_call_rate": 0.5866666666666667,
+            "additional_logged_seconds": 0.8540332808687041
+          },
+          "brier": {
+            "utility": 0.64,
+            "additional_call_rate": 0.5866666666666667,
+            "additional_logged_seconds": 0.8540332808687041
+          }
+        }
+      },
+      "cmv_minus_brier": {
+        "utility": 0.018888888888888733,
+        "ci95": [
+          0.006647165890077305,
+          0.03179848025842744
+        ]
+      }
+    },
+    "1.0": {
+      "macro": {
+        "cmv": {
+          "utility": 0.5011111111111112,
+          "additional_call_rate": 0.4703703703703703,
+          "additional_logged_seconds": 0.5950483067963203
+        },
+        "brier": {
+          "utility": 0.4611111111111111,
+          "additional_call_rate": 0.4703703703703703,
+          "additional_logged_seconds": 0.6102454795683216
+        }
+      },
+      "families": {
+        "ARC": {
+          "cmv": {
+            "utility": 0.6466666666666666,
+            "additional_call_rate": 0.3466666666666667,
+            "additional_logged_seconds": 0.5316864148620516
+          },
+          "brier": {
+            "utility": 0.5533333333333332,
+            "additional_call_rate": 0.3466666666666667,
+            "additional_logged_seconds": 0.4539461147485094
+          }
+        },
+        "MMLU": {
+          "cmv": {
+            "utility": 0.3866666666666667,
+            "additional_call_rate": 0.3288888888888889,
+            "additional_logged_seconds": 0.13755121728405356
+          },
+          "brier": {
+            "utility": 0.3866666666666667,
+            "additional_call_rate": 0.3288888888888889,
+            "additional_logged_seconds": 0.13755121728405356
+          }
+        },
+        "CSQA": {
+          "cmv": {
+            "utility": 0.5666666666666667,
+            "additional_call_rate": 0.3111111111111111,
+            "additional_logged_seconds": 0.11108506983249551
+          },
+          "brier": {
+            "utility": 0.41999999999999993,
+            "additional_call_rate": 0.3111111111111111,
+            "additional_logged_seconds": 0.28000840657804577
+          }
+        },
+        "TruthfulQA": {
+          "cmv": {
+            "utility": 0.44,
+            "additional_call_rate": 0.5333333333333333,
+            "additional_logged_seconds": 0.7614590485797574
+          },
+          "brier": {
+            "utility": 0.44,
+            "additional_call_rate": 0.5333333333333333,
+            "additional_logged_seconds": 0.7614590485797574
+          }
+        },
+        "GSM8K": {
+          "cmv": {
+            "utility": 0.5,
+            "additional_call_rate": 0.7155555555555555,
+            "additional_logged_seconds": 1.1744748093508597
+          },
+          "brier": {
+            "utility": 0.5,
+            "additional_call_rate": 0.7155555555555555,
+            "additional_logged_seconds": 1.1744748093508597
+          }
+        },
+        "MBPP": {
+          "cmv": {
+            "utility": 0.4666666666666667,
+            "additional_call_rate": 0.5866666666666667,
+            "additional_logged_seconds": 0.8540332808687041
+          },
+          "brier": {
+            "utility": 0.4666666666666667,
+            "additional_call_rate": 0.5866666666666667,
+            "additional_logged_seconds": 0.8540332808687041
+          }
+        }
+      },
+      "cmv_minus_brier": {
+        "utility": 0.04000000000000009,
+        "ci95": [
+          0.019949027661746957,
+          0.06165618783552711
+        ]
+      }
+    },
+    "2.0": {
+      "macro": {
+        "cmv": {
+          "utility": 0.12555555555555556,
+          "additional_call_rate": 0.4703703703703703,
+          "additional_logged_seconds": 0.6073382588726021
+        },
+        "brier": {
+          "utility": 0.054444444444444434,
+          "additional_call_rate": 0.4703703703703703,
+          "additional_logged_seconds": 0.6102454795683216
+        }
+      },
+      "families": {
+        "ARC": {
+          "cmv": {
+            "utility": 0.3533333333333333,
+            "additional_call_rate": 0.3466666666666667,
+            "additional_logged_seconds": 0.5316864148620516
+          },
+          "brier": {
+            "utility": 0.16666666666666663,
+            "additional_call_rate": 0.3466666666666667,
+            "additional_logged_seconds": 0.4539461147485094
+          }
+        },
+        "MMLU": {
+          "cmv": {
+            "utility": -0.21333333333333337,
+            "additional_call_rate": 0.3288888888888889,
+            "additional_logged_seconds": 0.21129092974174354
+          },
+          "brier": {
+            "utility": -0.1466666666666666,
+            "additional_call_rate": 0.3288888888888889,
+            "additional_logged_seconds": 0.13755121728405356
+          }
+        },
+        "CSQA": {
+          "cmv": {
+            "utility": 0.20666666666666667,
+            "additional_call_rate": 0.3111111111111111,
+            "additional_logged_seconds": 0.11108506983249551
+          },
+          "brier": {
+            "utility": -0.10000000000000009,
+            "additional_call_rate": 0.3111111111111111,
+            "additional_logged_seconds": 0.28000840657804577
+          }
+        },
+        "TruthfulQA": {
+          "cmv": {
+            "utility": 0.0,
+            "additional_call_rate": 0.5333333333333333,
+            "additional_logged_seconds": 0.7614590485797574
+          },
+          "brier": {
+            "utility": 0.0,
+            "additional_call_rate": 0.5333333333333333,
+            "additional_logged_seconds": 0.7614590485797574
+          }
+        },
+        "GSM8K": {
+          "cmv": {
+            "utility": 0.2866666666666667,
+            "additional_call_rate": 0.7155555555555555,
+            "additional_logged_seconds": 1.1744748093508597
+          },
+          "brier": {
+            "utility": 0.2866666666666667,
+            "additional_call_rate": 0.7155555555555555,
+            "additional_logged_seconds": 1.1744748093508597
+          }
+        },
+        "MBPP": {
+          "cmv": {
+            "utility": 0.12,
+            "additional_call_rate": 0.5866666666666667,
+            "additional_logged_seconds": 0.8540332808687041
+          },
+          "brier": {
+            "utility": 0.12,
+            "additional_call_rate": 0.5866666666666667,
+            "additional_logged_seconds": 0.8540332808687041
+          }
+        }
+      },
+      "cmv_minus_brier": {
+        "utility": 0.07111111111111112,
+        "ci95": [
+          0.028849964085888892,
+          0.11519190334936286
+        ]
+      }
+    }
+  }
+}

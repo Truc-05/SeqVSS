@@ -1,0 +1,690 @@
+{
+  "0.25": {
+    "families": {
+      "ARC": {
+        "cmv": {
+          "utility": 0.8433333333333334,
+          "proxy": 1.1879177059495196
+        },
+        "ges": {
+          "utility": 0.8266666666666667,
+          "proxy": 3.083951676681155
+        },
+        "ges_cost_penalty": {
+          "utility": 0.8433333333333334,
+          "proxy": 1.1879177059495196
+        },
+        "ges_under_cap": {
+          "utility": 0.8433333333333334,
+          "proxy": 1.1879177059495196
+        },
+        "exhaustive_under_cap": {
+          "utility": 0.8433333333333334,
+          "proxy": 1.1879177059495196
+        },
+        "same_selection_fraction": 1.0
+      },
+      "MMLU": {
+        "cmv": {
+          "utility": 0.74,
+          "proxy": 1.1693948580098998
+        },
+        "ges": {
+          "utility": 0.7333333333333334,
+          "proxy": 4.6221263408252895
+        },
+        "ges_cost_penalty": {
+          "utility": 0.74,
+          "proxy": 1.1693948580098998
+        },
+        "ges_under_cap": {
+          "utility": 0.74,
+          "proxy": 1.1693948580098998
+        },
+        "exhaustive_under_cap": {
+          "utility": 0.74,
+          "proxy": 1.1693948580098998
+        },
+        "same_selection_fraction": 1.0
+      },
+      "CSQA": {
+        "cmv": {
+          "utility": 0.8166666666666667,
+          "proxy": 1.0
+        },
+        "ges": {
+          "utility": 0.8133333333333334,
+          "proxy": 2.0363456499892023
+        },
+        "ges_cost_penalty": {
+          "utility": 0.8166666666666667,
+          "proxy": 1.0
+        },
+        "ges_under_cap": {
+          "utility": 0.8166666666666667,
+          "proxy": 1.0
+        },
+        "exhaustive_under_cap": {
+          "utility": 0.8166666666666667,
+          "proxy": 1.0
+        },
+        "same_selection_fraction": 1.0
+      },
+      "TruthfulQA": {
+        "cmv": {
+          "utility": 0.7066666666666667,
+          "proxy": 1.0
+        },
+        "ges": {
+          "utility": 0.6666666666666666,
+          "proxy": 3.046306344486699
+        },
+        "ges_cost_penalty": {
+          "utility": 0.7066666666666667,
+          "proxy": 1.0
+        },
+        "ges_under_cap": {
+          "utility": 0.7066666666666667,
+          "proxy": 1.0
+        },
+        "exhaustive_under_cap": {
+          "utility": 0.7066666666666667,
+          "proxy": 1.0
+        },
+        "same_selection_fraction": 1.0
+      },
+      "GSM8K": {
+        "cmv": {
+          "utility": 0.72,
+          "proxy": 3.68040281728098
+        },
+        "ges": {
+          "utility": 0.72,
+          "proxy": 6.245397493676644
+        },
+        "ges_cost_penalty": {
+          "utility": 0.72,
+          "proxy": 3.68040281728098
+        },
+        "ges_under_cap": {
+          "utility": 0.72,
+          "proxy": 3.68040281728098
+        },
+        "exhaustive_under_cap": {
+          "utility": 0.72,
+          "proxy": 3.68040281728098
+        },
+        "same_selection_fraction": 1.0
+      },
+      "MBPP": {
+        "cmv": {
+          "utility": 0.6900000000000001,
+          "proxy": 1.0
+        },
+        "ges": {
+          "utility": 0.7466666666666667,
+          "proxy": 4.46051799778394
+        },
+        "ges_cost_penalty": {
+          "utility": 0.6900000000000001,
+          "proxy": 1.0
+        },
+        "ges_under_cap": {
+          "utility": 0.6900000000000001,
+          "proxy": 1.0
+        },
+        "exhaustive_under_cap": {
+          "utility": 0.6900000000000001,
+          "proxy": 1.0
+        },
+        "same_selection_fraction": 1.0
+      }
+    },
+    "contrasts": {
+      "cmv_minus_ges": {
+        "estimate": 0.001666666666666668,
+        "ci95": [
+          -0.014853819822104642,
+          0.017404375449196232
+        ]
+      },
+      "cmv_minus_ges_cost_penalty": {
+        "estimate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "cmv_minus_ges_under_cap": {
+        "estimate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "cmv_minus_exhaustive_under_cap": {
+        "estimate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "0.5": {
+    "families": {
+      "ARC": {
+        "cmv": {
+          "utility": 0.7866666666666667,
+          "proxy": 1.1879177059495196
+        },
+        "ges": {
+          "utility": 0.78,
+          "proxy": 1.5656954837272976
+        },
+        "ges_cost_penalty": {
+          "utility": 0.7866666666666667,
+          "proxy": 1.1879177059495196
+        },
+        "ges_under_cap": {
+          "utility": 0.7866666666666667,
+          "proxy": 1.1879177059495196
+        },
+        "exhaustive_under_cap": {
+          "utility": 0.7866666666666667,
+          "proxy": 1.1879177059495196
+        },
+        "same_selection_fraction": 1.0
+      },
+      "MMLU": {
+        "cmv": {
+          "utility": 0.6533333333333333,
+          "proxy": 1.1693948580098998
+        },
+        "ges": {
+          "utility": 0.6333333333333333,
+          "proxy": 1.8047061615697562
+        },
+        "ges_cost_penalty": {
+          "utility": 0.6533333333333333,
+          "proxy": 1.1693948580098998
+        },
+        "ges_under_cap": {
+          "utility": 0.6533333333333333,
+          "proxy": 1.1693948580098998
+        },
+        "exhaustive_under_cap": {
+          "utility": 0.6533333333333333,
+          "proxy": 1.1693948580098998
+        },
+        "same_selection_fraction": 1.0
+      },
+      "CSQA": {
+        "cmv": {
+          "utility": 0.74,
+          "proxy": 1.0
+        },
+        "ges": {
+          "utility": 0.7266666666666667,
+          "proxy": 1.2944163778378415
+        },
+        "ges_cost_penalty": {
+          "utility": 0.74,
+          "proxy": 1.0
+        },
+        "ges_under_cap": {
+          "utility": 0.74,
+          "proxy": 1.0
+        },
+        "exhaustive_under_cap": {
+          "utility": 0.74,
+          "proxy": 1.0
+        },
+        "same_selection_fraction": 1.0
+      },
+      "TruthfulQA": {
+        "cmv": {
+          "utility": 0.6533333333333333,
+          "proxy": 1.0
+        },
+        "ges": {
+          "utility": 0.6533333333333333,
+          "proxy": 1.0
+        },
+        "ges_cost_penalty": {
+          "utility": 0.6533333333333333,
+          "proxy": 1.0
+        },
+        "ges_under_cap": {
+          "utility": 0.6533333333333333,
+          "proxy": 1.0
+        },
+        "exhaustive_under_cap": {
+          "utility": 0.6533333333333333,
+          "proxy": 1.0
+        },
+        "same_selection_fraction": 1.0
+      },
+      "GSM8K": {
+        "cmv": {
+          "utility": 0.3,
+          "proxy": 1.0180436152085048
+        },
+        "ges": {
+          "utility": 0.48,
+          "proxy": 5.785732035495316
+        },
+        "ges_cost_penalty": {
+          "utility": 0.3,
+          "proxy": 1.0180436152085048
+        },
+        "ges_under_cap": {
+          "utility": 0.3,
+          "proxy": 1.0180436152085048
+        },
+        "exhaustive_under_cap": {
+          "utility": 0.3,
+          "proxy": 1.0180436152085048
+        },
+        "same_selection_fraction": 1.0
+      },
+      "MBPP": {
+        "cmv": {
+          "utility": 0.5266666666666667,
+          "proxy": 1.326069182225246
+        },
+        "ges": {
+          "utility": 0.5933333333333333,
+          "proxy": 3.104193091202047
+        },
+        "ges_cost_penalty": {
+          "utility": 0.5266666666666667,
+          "proxy": 1.326069182225246
+        },
+        "ges_under_cap": {
+          "utility": 0.5266666666666667,
+          "proxy": 1.326069182225246
+        },
+        "exhaustive_under_cap": {
+          "utility": 0.5266666666666667,
+          "proxy": 1.326069182225246
+        },
+        "same_selection_fraction": 1.0
+      }
+    },
+    "contrasts": {
+      "cmv_minus_ges": {
+        "estimate": -0.034444444444444416,
+        "ci95": [
+          -0.05449003986394904,
+          -0.014314960257645398
+        ]
+      },
+      "cmv_minus_ges_cost_penalty": {
+        "estimate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "cmv_minus_ges_under_cap": {
+        "estimate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "cmv_minus_exhaustive_under_cap": {
+        "estimate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "1.0": {
+    "families": {
+      "ARC": {
+        "cmv": {
+          "utility": 0.6733333333333333,
+          "proxy": 1.1879177059495196
+        },
+        "ges": {
+          "utility": 0.66,
+          "proxy": 1.3879177059495198
+        },
+        "ges_cost_penalty": {
+          "utility": 0.6733333333333333,
+          "proxy": 1.1879177059495196
+        },
+        "ges_under_cap": {
+          "utility": 0.6733333333333333,
+          "proxy": 1.1879177059495196
+        },
+        "exhaustive_under_cap": {
+          "utility": 0.6733333333333333,
+          "proxy": 1.1879177059495196
+        },
+        "same_selection_fraction": 1.0
+      },
+      "MMLU": {
+        "cmv": {
+          "utility": 0.48,
+          "proxy": 1.1693948580098998
+        },
+        "ges": {
+          "utility": 0.48,
+          "proxy": 1.1693948580098998
+        },
+        "ges_cost_penalty": {
+          "utility": 0.48,
+          "proxy": 1.1693948580098998
+        },
+        "ges_under_cap": {
+          "utility": 0.48,
+          "proxy": 1.1693948580098998
+        },
+        "exhaustive_under_cap": {
+          "utility": 0.48,
+          "proxy": 1.1693948580098998
+        },
+        "same_selection_fraction": 1.0
+      },
+      "CSQA": {
+        "cmv": {
+          "utility": 0.5866666666666667,
+          "proxy": 1.0
+        },
+        "ges": {
+          "utility": 0.5866666666666667,
+          "proxy": 1.0
+        },
+        "ges_cost_penalty": {
+          "utility": 0.5866666666666667,
+          "proxy": 1.0
+        },
+        "ges_under_cap": {
+          "utility": 0.5866666666666667,
+          "proxy": 1.0
+        },
+        "exhaustive_under_cap": {
+          "utility": 0.5866666666666667,
+          "proxy": 1.0
+        },
+        "same_selection_fraction": 1.0
+      },
+      "TruthfulQA": {
+        "cmv": {
+          "utility": 0.5466666666666666,
+          "proxy": 1.0
+        },
+        "ges": {
+          "utility": 0.5466666666666666,
+          "proxy": 1.0
+        },
+        "ges_cost_penalty": {
+          "utility": 0.5466666666666666,
+          "proxy": 1.0
+        },
+        "ges_under_cap": {
+          "utility": 0.5466666666666666,
+          "proxy": 1.0
+        },
+        "exhaustive_under_cap": {
+          "utility": 0.5466666666666666,
+          "proxy": 1.0
+        },
+        "same_selection_fraction": 1.0
+      },
+      "GSM8K": {
+        "cmv": {
+          "utility": 0.24666666666666665,
+          "proxy": 1.0180436152085048
+        },
+        "ges": {
+          "utility": 0.24666666666666665,
+          "proxy": 1.0180436152085048
+        },
+        "ges_cost_penalty": {
+          "utility": 0.24666666666666665,
+          "proxy": 1.0180436152085048
+        },
+        "ges_under_cap": {
+          "utility": 0.24666666666666665,
+          "proxy": 1.0180436152085048
+        },
+        "exhaustive_under_cap": {
+          "utility": 0.24666666666666665,
+          "proxy": 1.0180436152085048
+        },
+        "same_selection_fraction": 1.0
+      },
+      "MBPP": {
+        "cmv": {
+          "utility": 0.32666666666666666,
+          "proxy": 1.7097719457151688
+        },
+        "ges": {
+          "utility": 0.3266666666666667,
+          "proxy": 3.2218309731332284
+        },
+        "ges_cost_penalty": {
+          "utility": 0.32666666666666666,
+          "proxy": 1.7097719457151688
+        },
+        "ges_under_cap": {
+          "utility": 0.32666666666666666,
+          "proxy": 1.7097719457151688
+        },
+        "exhaustive_under_cap": {
+          "utility": 0.32666666666666666,
+          "proxy": 1.7097719457151688
+        },
+        "same_selection_fraction": 1.0
+      }
+    },
+    "contrasts": {
+      "cmv_minus_ges": {
+        "estimate": 0.0022222222222222088,
+        "ci95": [
+          -0.010695003590571392,
+          0.01582879434589147
+        ]
+      },
+      "cmv_minus_ges_cost_penalty": {
+        "estimate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "cmv_minus_ges_under_cap": {
+        "estimate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "cmv_minus_exhaustive_under_cap": {
+        "estimate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "2.0": {
+    "families": {
+      "ARC": {
+        "cmv": {
+          "utility": 0.4466666666666667,
+          "proxy": 1.1879177059495196
+        },
+        "ges": {
+          "utility": 0.42000000000000004,
+          "proxy": 1.3879177059495198
+        },
+        "ges_cost_penalty": {
+          "utility": 0.4466666666666667,
+          "proxy": 1.1879177059495196
+        },
+        "ges_under_cap": {
+          "utility": 0.4466666666666667,
+          "proxy": 1.1879177059495196
+        },
+        "exhaustive_under_cap": {
+          "utility": 0.4466666666666667,
+          "proxy": 1.1879177059495196
+        },
+        "same_selection_fraction": 1.0
+      },
+      "MMLU": {
+        "cmv": {
+          "utility": 0.1333333333333333,
+          "proxy": 1.1693948580098998
+        },
+        "ges": {
+          "utility": 0.1333333333333333,
+          "proxy": 1.1693948580098998
+        },
+        "ges_cost_penalty": {
+          "utility": 0.1333333333333333,
+          "proxy": 1.1693948580098998
+        },
+        "ges_under_cap": {
+          "utility": 0.1333333333333333,
+          "proxy": 1.1693948580098998
+        },
+        "exhaustive_under_cap": {
+          "utility": 0.1333333333333333,
+          "proxy": 1.1693948580098998
+        },
+        "same_selection_fraction": 1.0
+      },
+      "CSQA": {
+        "cmv": {
+          "utility": 0.09333333333333338,
+          "proxy": 1.124173947658865
+        },
+        "ges": {
+          "utility": 0.09333333333333338,
+          "proxy": 1.124173947658865
+        },
+        "ges_cost_penalty": {
+          "utility": 0.09333333333333338,
+          "proxy": 1.124173947658865
+        },
+        "ges_under_cap": {
+          "utility": 0.09333333333333338,
+          "proxy": 1.124173947658865
+        },
+        "exhaustive_under_cap": {
+          "utility": 0.09333333333333338,
+          "proxy": 1.124173947658865
+        },
+        "same_selection_fraction": 1.0
+      },
+      "TruthfulQA": {
+        "cmv": {
+          "utility": 0.3333333333333333,
+          "proxy": 1.0
+        },
+        "ges": {
+          "utility": 0.3333333333333333,
+          "proxy": 1.0
+        },
+        "ges_cost_penalty": {
+          "utility": 0.3333333333333333,
+          "proxy": 1.0
+        },
+        "ges_under_cap": {
+          "utility": 0.3333333333333333,
+          "proxy": 1.0
+        },
+        "exhaustive_under_cap": {
+          "utility": 0.3333333333333333,
+          "proxy": 1.0
+        },
+        "same_selection_fraction": 1.0
+      },
+      "GSM8K": {
+        "cmv": {
+          "utility": 0.13999999999999999,
+          "proxy": 1.0180436152085048
+        },
+        "ges": {
+          "utility": 0.13999999999999999,
+          "proxy": 1.0180436152085048
+        },
+        "ges_cost_penalty": {
+          "utility": 0.13999999999999999,
+          "proxy": 1.0180436152085048
+        },
+        "ges_under_cap": {
+          "utility": 0.13999999999999999,
+          "proxy": 1.0180436152085048
+        },
+        "exhaustive_under_cap": {
+          "utility": 0.13999999999999999,
+          "proxy": 1.0180436152085048
+        },
+        "same_selection_fraction": 1.0
+      },
+      "MBPP": {
+        "cmv": {
+          "utility": 0.22000000000000003,
+          "proxy": 1.6361857955291053
+        },
+        "ges": {
+          "utility": 0.24000000000000005,
+          "proxy": 5.397482468705271
+        },
+        "ges_cost_penalty": {
+          "utility": 0.22000000000000003,
+          "proxy": 1.6361857955291053
+        },
+        "ges_under_cap": {
+          "utility": 0.22000000000000003,
+          "proxy": 1.6361857955291053
+        },
+        "exhaustive_under_cap": {
+          "utility": 0.22000000000000003,
+          "proxy": 1.6361857955291053
+        },
+        "same_selection_fraction": 1.0
+      }
+    },
+    "contrasts": {
+      "cmv_minus_ges": {
+        "estimate": 0.001111111111111109,
+        "ci95": [
+          -0.006369426751592356,
+          0.011835720488452106
+        ]
+      },
+      "cmv_minus_ges_cost_penalty": {
+        "estimate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "cmv_minus_ges_under_cap": {
+        "estimate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "cmv_minus_exhaustive_under_cap": {
+        "estimate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  }
+}

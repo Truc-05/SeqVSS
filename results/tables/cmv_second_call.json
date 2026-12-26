@@ -1,0 +1,1990 @@
+{
+  "0.25": {
+    "families": {
+      "ARC": {
+        "cmv": {
+          "catch": 0.94,
+          "false_alarm": 0.29333333333333333,
+          "utility": 0.8666666666666666,
+          "additional_call_rate": 0.3466666666666667,
+          "mean_calls": 1.3466666666666667,
+          "extra_logged_seconds": 0.5316864148620516,
+          "summed_logged_seconds": 0.9217970237818857
+        },
+        "catch_first": {
+          "catch": 0.9733333333333334,
+          "false_alarm": 0.7066666666666667,
+          "utility": 0.7966666666666667,
+          "additional_call_rate": 0.3466666666666667,
+          "mean_calls": 1.3466666666666667,
+          "extra_logged_seconds": 0.41724494234451814,
+          "summed_logged_seconds": 0.8073555512643523
+        },
+        "fixed24": {
+          "catch": 0.94,
+          "false_alarm": 0.29333333333333333,
+          "utility": 0.8666666666666666,
+          "additional_call_rate": 0.3466666666666667,
+          "mean_calls": 1.3466666666666667,
+          "extra_logged_seconds": 0.5316864148620516,
+          "summed_logged_seconds": 0.9217970237818857
+        },
+        "cmv_stop": {
+          "catch": 0.94,
+          "false_alarm": 0.29333333333333333,
+          "utility": 0.8666666666666666,
+          "additional_call_rate": 0.3466666666666667,
+          "mean_calls": 1.3466666666666667,
+          "extra_logged_seconds": 0.5316864148620516,
+          "summed_logged_seconds": 0.9217970237818857
+        },
+        "cmv_stop_catch_guard": {
+          "catch": 0.94,
+          "false_alarm": 0.29333333333333333,
+          "utility": 0.8666666666666666,
+          "additional_call_rate": 0.3466666666666667,
+          "mean_calls": 1.3466666666666667,
+          "extra_logged_seconds": 0.5316864148620516,
+          "summed_logged_seconds": 0.9217970237818857
+        },
+        "stop": {
+          "catch": 0.88,
+          "false_alarm": 0.2,
+          "utility": 0.83,
+          "additional_call_rate": 0.0,
+          "mean_calls": 1.0,
+          "extra_logged_seconds": 0.0,
+          "summed_logged_seconds": 0.3901106089198341
+        }
+      },
+      "MMLU": {
+        "cmv": {
+          "catch": 0.92,
+          "false_alarm": 0.5333333333333333,
+          "utility": 0.7866666666666667,
+          "additional_call_rate": 0.3288888888888889,
+          "mean_calls": 1.3288888888888888,
+          "extra_logged_seconds": 0.13755121728405356,
+          "summed_logged_seconds": 0.4186230633645836
+        },
+        "catch_first": {
+          "catch": 0.9666666666666667,
+          "false_alarm": 0.8,
+          "utility": 0.7666666666666666,
+          "additional_call_rate": 0.3288888888888889,
+          "mean_calls": 1.3288888888888888,
+          "extra_logged_seconds": 0.33370191091775064,
+          "summed_logged_seconds": 0.6147737569982806
+        },
+        "fixed24": {
+          "catch": 0.9133333333333333,
+          "false_alarm": 0.56,
+          "utility": 0.7733333333333333,
+          "additional_call_rate": 0.3288888888888889,
+          "mean_calls": 1.3288888888888888,
+          "extra_logged_seconds": 0.48053346475896735,
+          "summed_logged_seconds": 0.7616053108394973
+        },
+        "cmv_stop": {
+          "catch": 0.92,
+          "false_alarm": 0.5333333333333333,
+          "utility": 0.7866666666666667,
+          "additional_call_rate": 0.3288888888888889,
+          "mean_calls": 1.3288888888888888,
+          "extra_logged_seconds": 0.13755121728405356,
+          "summed_logged_seconds": 0.4186230633645836
+        },
+        "cmv_stop_catch_guard": {
+          "catch": 0.92,
+          "false_alarm": 0.5333333333333333,
+          "utility": 0.7866666666666667,
+          "additional_call_rate": 0.3288888888888889,
+          "mean_calls": 1.3288888888888888,
+          "extra_logged_seconds": 0.13755121728405356,
+          "summed_logged_seconds": 0.4186230633645836
+        },
+        "stop": {
+          "catch": 0.82,
+          "false_alarm": 0.37333333333333335,
+          "utility": 0.7266666666666666,
+          "additional_call_rate": 0.0,
+          "mean_calls": 1.0,
+          "extra_logged_seconds": 0.0,
+          "summed_logged_seconds": 0.28107184608053004
+        }
+      },
+      "CSQA": {
+        "cmv": {
+          "catch": 0.9266666666666666,
+          "false_alarm": 0.36,
+          "utility": 0.8366666666666667,
+          "additional_call_rate": 0.3111111111111111,
+          "mean_calls": 1.3111111111111111,
+          "extra_logged_seconds": 0.11108506983249551,
+          "summed_logged_seconds": 0.378184829864444
+        },
+        "catch_first": {
+          "catch": 0.9533333333333334,
+          "false_alarm": 0.6,
+          "utility": 0.8033333333333333,
+          "additional_call_rate": 0.3111111111111111,
+          "mean_calls": 1.3111111111111111,
+          "extra_logged_seconds": 0.2912571865061505,
+          "summed_logged_seconds": 0.558356946538099
+        },
+        "fixed24": {
+          "catch": 0.9133333333333333,
+          "false_alarm": 0.4,
+          "utility": 0.8133333333333334,
+          "additional_call_rate": 0.3111111111111111,
+          "mean_calls": 1.3111111111111111,
+          "extra_logged_seconds": 0.41570541521844767,
+          "summed_logged_seconds": 0.6828051752503961
+        },
+        "cmv_stop": {
+          "catch": 0.9266666666666666,
+          "false_alarm": 0.36,
+          "utility": 0.8366666666666667,
+          "additional_call_rate": 0.3111111111111111,
+          "mean_calls": 1.3111111111111111,
+          "extra_logged_seconds": 0.11108506983249551,
+          "summed_logged_seconds": 0.378184829864444
+        },
+        "cmv_stop_catch_guard": {
+          "catch": 0.9266666666666666,
+          "false_alarm": 0.36,
+          "utility": 0.8366666666666667,
+          "additional_call_rate": 0.3111111111111111,
+          "mean_calls": 1.3111111111111111,
+          "extra_logged_seconds": 0.11108506983249551,
+          "summed_logged_seconds": 0.378184829864444
+        },
+        "stop": {
+          "catch": 0.8866666666666667,
+          "false_alarm": 0.29333333333333333,
+          "utility": 0.8133333333333334,
+          "additional_call_rate": 0.0,
+          "mean_calls": 1.0,
+          "extra_logged_seconds": 0.0,
+          "summed_logged_seconds": 0.26709976003194846
+        }
+      },
+      "TruthfulQA": {
+        "cmv": {
+          "catch": 0.88,
+          "false_alarm": 0.44,
+          "utility": 0.77,
+          "additional_call_rate": 0.5333333333333333,
+          "mean_calls": 1.5333333333333332,
+          "extra_logged_seconds": 0.7614590485797574,
+          "summed_logged_seconds": 1.0989205650954197
+        },
+        "catch_first": {
+          "catch": 0.88,
+          "false_alarm": 0.44,
+          "utility": 0.77,
+          "additional_call_rate": 0.5333333333333333,
+          "mean_calls": 1.5333333333333332,
+          "extra_logged_seconds": 0.7614590485797574,
+          "summed_logged_seconds": 1.0989205650954197
+        },
+        "fixed24": {
+          "catch": 0.88,
+          "false_alarm": 0.44,
+          "utility": 0.77,
+          "additional_call_rate": 0.5333333333333333,
+          "mean_calls": 1.5333333333333332,
+          "extra_logged_seconds": 0.7614590485797574,
+          "summed_logged_seconds": 1.0989205650954197
+        },
+        "cmv_stop": {
+          "catch": 0.88,
+          "false_alarm": 0.44,
+          "utility": 0.77,
+          "additional_call_rate": 0.5333333333333333,
+          "mean_calls": 1.5333333333333332,
+          "extra_logged_seconds": 0.7614590485797574,
+          "summed_logged_seconds": 1.0989205650954197
+        },
+        "cmv_stop_catch_guard": {
+          "catch": 0.88,
+          "false_alarm": 0.44,
+          "utility": 0.77,
+          "additional_call_rate": 0.5333333333333333,
+          "mean_calls": 1.5333333333333332,
+          "extra_logged_seconds": 0.7614590485797574,
+          "summed_logged_seconds": 1.0989205650954197
+        },
+        "stop": {
+          "catch": 0.5333333333333333,
+          "false_alarm": 0.3333333333333333,
+          "utility": 0.45,
+          "additional_call_rate": 0.0,
+          "mean_calls": 1.0,
+          "extra_logged_seconds": 0.0,
+          "summed_logged_seconds": 0.33746151651566225
+        }
+      },
+      "GSM8K": {
+        "cmv": {
+          "catch": 0.8533333333333334,
+          "false_alarm": 0.7333333333333333,
+          "utility": 0.67,
+          "additional_call_rate": 0.7155555555555555,
+          "mean_calls": 1.7155555555555555,
+          "extra_logged_seconds": 0.9327262292098668,
+          "summed_logged_seconds": 1.2276568243642234
+        },
+        "catch_first": {
+          "catch": 0.92,
+          "false_alarm": 0.8933333333333333,
+          "utility": 0.6966666666666668,
+          "additional_call_rate": 0.7155555555555555,
+          "mean_calls": 1.7155555555555555,
+          "extra_logged_seconds": 0.8444518442514042,
+          "summed_logged_seconds": 1.1393824394057608
+        },
+        "fixed24": {
+          "catch": 0.7133333333333334,
+          "false_alarm": 0.21333333333333335,
+          "utility": 0.66,
+          "additional_call_rate": 0.7155555555555555,
+          "mean_calls": 1.7155555555555555,
+          "extra_logged_seconds": 1.1744748093508597,
+          "summed_logged_seconds": 1.4694054045052165
+        },
+        "cmv_stop": {
+          "catch": 0.8533333333333334,
+          "false_alarm": 0.7333333333333333,
+          "utility": 0.67,
+          "additional_call_rate": 0.7155555555555555,
+          "mean_calls": 1.7155555555555555,
+          "extra_logged_seconds": 0.9327262292098668,
+          "summed_logged_seconds": 1.2276568243642234
+        },
+        "cmv_stop_catch_guard": {
+          "catch": 0.8533333333333334,
+          "false_alarm": 0.7333333333333333,
+          "utility": 0.67,
+          "additional_call_rate": 0.7155555555555555,
+          "mean_calls": 1.7155555555555555,
+          "extra_logged_seconds": 0.9327262292098668,
+          "summed_logged_seconds": 1.2276568243642234
+        },
+        "stop": {
+          "catch": 0.38666666666666666,
+          "false_alarm": 0.08,
+          "utility": 0.36666666666666664,
+          "additional_call_rate": 0.0,
+          "mean_calls": 1.0,
+          "extra_logged_seconds": 0.0,
+          "summed_logged_seconds": 0.2949305951543566
+        }
+      },
+      "MBPP": {
+        "cmv": {
+          "catch": 0.82,
+          "false_alarm": 0.4533333333333333,
+          "utility": 0.7066666666666667,
+          "additional_call_rate": 0.5866666666666667,
+          "mean_calls": 1.5866666666666667,
+          "extra_logged_seconds": 0.698459408643345,
+          "summed_logged_seconds": 0.973344701246048
+        },
+        "catch_first": {
+          "catch": 0.8866666666666667,
+          "false_alarm": 0.72,
+          "utility": 0.7066666666666668,
+          "additional_call_rate": 0.5866666666666667,
+          "mean_calls": 1.5866666666666667,
+          "extra_logged_seconds": 0.10373294338997867,
+          "summed_logged_seconds": 0.37861823599268163
+        },
+        "fixed24": {
+          "catch": 0.8133333333333334,
+          "false_alarm": 0.3466666666666667,
+          "utility": 0.7266666666666667,
+          "additional_call_rate": 0.5866666666666667,
+          "mean_calls": 1.5866666666666667,
+          "extra_logged_seconds": 0.8540332808687041,
+          "summed_logged_seconds": 1.1289185734714071
+        },
+        "cmv_stop": {
+          "catch": 0.82,
+          "false_alarm": 0.4533333333333333,
+          "utility": 0.7066666666666667,
+          "additional_call_rate": 0.5866666666666667,
+          "mean_calls": 1.5866666666666667,
+          "extra_logged_seconds": 0.698459408643345,
+          "summed_logged_seconds": 0.973344701246048
+        },
+        "cmv_stop_catch_guard": {
+          "catch": 0.82,
+          "false_alarm": 0.4533333333333333,
+          "utility": 0.7066666666666667,
+          "additional_call_rate": 0.5866666666666667,
+          "mean_calls": 1.5866666666666667,
+          "extra_logged_seconds": 0.698459408643345,
+          "summed_logged_seconds": 0.973344701246048
+        },
+        "stop": {
+          "catch": 0.54,
+          "false_alarm": 0.16,
+          "utility": 0.5,
+          "additional_call_rate": 0.0,
+          "mean_calls": 1.0,
+          "extra_logged_seconds": 0.0,
+          "summed_logged_seconds": 0.274885292602703
+        }
+      }
+    },
+    "macro": {
+      "cmv": {
+        "catch": 0.89,
+        "false_alarm": 0.46888888888888886,
+        "utility": 0.7727777777777778,
+        "additional_call_rate": 0.4703703703703703,
+        "mean_calls": 1.47037037037037,
+        "extra_logged_seconds": 0.528827898068595,
+        "summed_logged_seconds": 0.8364211679527674
+      },
+      "catch_first": {
+        "catch": 0.93,
+        "false_alarm": 0.6933333333333334,
+        "utility": 0.7566666666666667,
+        "additional_call_rate": 0.4703703703703703,
+        "mean_calls": 1.47037037037037,
+        "extra_logged_seconds": 0.4586413126649265,
+        "summed_logged_seconds": 0.766234582549099
+      },
+      "fixed24": {
+        "catch": 0.8622222222222221,
+        "false_alarm": 0.3755555555555556,
+        "utility": 0.7683333333333334,
+        "additional_call_rate": 0.4703703703703703,
+        "mean_calls": 1.47037037037037,
+        "extra_logged_seconds": 0.7029820722731314,
+        "summed_logged_seconds": 1.0105753421573038
+      },
+      "cmv_stop": {
+        "catch": 0.89,
+        "false_alarm": 0.46888888888888886,
+        "utility": 0.7727777777777778,
+        "additional_call_rate": 0.4703703703703703,
+        "mean_calls": 1.47037037037037,
+        "extra_logged_seconds": 0.528827898068595,
+        "summed_logged_seconds": 0.8364211679527674
+      },
+      "cmv_stop_catch_guard": {
+        "catch": 0.89,
+        "false_alarm": 0.46888888888888886,
+        "utility": 0.7727777777777778,
+        "additional_call_rate": 0.4703703703703703,
+        "mean_calls": 1.47037037037037,
+        "extra_logged_seconds": 0.528827898068595,
+        "summed_logged_seconds": 0.8364211679527674
+      },
+      "stop": {
+        "catch": 0.6744444444444445,
+        "false_alarm": 0.24,
+        "utility": 0.6144444444444445,
+        "additional_call_rate": 0.0,
+        "mean_calls": 1.0,
+        "extra_logged_seconds": 0.0,
+        "summed_logged_seconds": 0.3075932698841724
+      }
+    },
+    "calibration_catch_loss_cap": 0.02,
+    "leave_one_family_out": {
+      "ARC": {
+        "utility_change": 0.0,
+        "seconds_saved_per_item": 0.0
+      },
+      "MMLU": {
+        "utility_change": 0.0,
+        "seconds_saved_per_item": 0.0
+      },
+      "CSQA": {
+        "utility_change": 0.0,
+        "seconds_saved_per_item": 0.0
+      },
+      "TruthfulQA": {
+        "utility_change": 0.0,
+        "seconds_saved_per_item": 0.0
+      },
+      "GSM8K": {
+        "utility_change": 0.0,
+        "seconds_saved_per_item": 0.0
+      },
+      "MBPP": {
+        "utility_change": 0.0,
+        "seconds_saved_per_item": 0.0
+      }
+    },
+    "resources_saved_by_stopping": {
+      "second_calls_saved_per_item": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "relative_second_calls_saved": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "relative_total_calls_saved": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "summed_logged_seconds_saved_per_item": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "relative_summed_logged_seconds_saved": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "contrasts": {
+      "cmv_minus_catch_first": {
+        "difference": 0.016111111111111076,
+        "ci95": [
+          -0.002536343051741744,
+          0.03507834352821394
+        ]
+      },
+      "cmv_minus_fixed24": {
+        "difference": 0.004444444444444362,
+        "ci95": [
+          -0.012885423716684653,
+          0.022087337069524097
+        ]
+      },
+      "cmv_minus_stop": {
+        "difference": 0.15833333333333333,
+        "ci95": [
+          0.1322672666645035,
+          0.1842442970704359
+        ]
+      },
+      "cmv_stop_minus_stop": {
+        "difference": 0.15833333333333333,
+        "ci95": [
+          0.1322672666645035,
+          0.1842442970704359
+        ]
+      },
+      "cmv_stop_minus_cmv": {
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "0.5": {
+    "families": {
+      "ARC": {
+        "cmv": {
+          "catch": 0.94,
+          "false_alarm": 0.29333333333333333,
+          "utility": 0.7933333333333332,
+          "additional_call_rate": 0.3466666666666667,
+          "mean_calls": 1.3466666666666667,
+          "extra_logged_seconds": 0.5316864148620516,
+          "summed_logged_seconds": 0.9217970237818857
+        },
+        "catch_first": {
+          "catch": 0.9733333333333334,
+          "false_alarm": 0.7066666666666667,
+          "utility": 0.6200000000000001,
+          "additional_call_rate": 0.3466666666666667,
+          "mean_calls": 1.3466666666666667,
+          "extra_logged_seconds": 0.41724494234451814,
+          "summed_logged_seconds": 0.8073555512643523
+        },
+        "fixed24": {
+          "catch": 0.94,
+          "false_alarm": 0.29333333333333333,
+          "utility": 0.7933333333333332,
+          "additional_call_rate": 0.3466666666666667,
+          "mean_calls": 1.3466666666666667,
+          "extra_logged_seconds": 0.5316864148620516,
+          "summed_logged_seconds": 0.9217970237818857
+        },
+        "cmv_stop": {
+          "catch": 0.9066666666666666,
+          "false_alarm": 0.29333333333333333,
+          "utility": 0.76,
+          "additional_call_rate": 0.2577777777777778,
+          "mean_calls": 1.2577777777777777,
+          "extra_logged_seconds": 0.36029197194096113,
+          "summed_logged_seconds": 0.7504025808607953
+        },
+        "cmv_stop_catch_guard": {
+          "catch": 0.94,
+          "false_alarm": 0.29333333333333333,
+          "utility": 0.7933333333333332,
+          "additional_call_rate": 0.3466666666666667,
+          "mean_calls": 1.3466666666666667,
+          "extra_logged_seconds": 0.5316864148620516,
+          "summed_logged_seconds": 0.9217970237818857
+        },
+        "stop": {
+          "catch": 0.88,
+          "false_alarm": 0.2,
+          "utility": 0.78,
+          "additional_call_rate": 0.0,
+          "mean_calls": 1.0,
+          "extra_logged_seconds": 0.0,
+          "summed_logged_seconds": 0.3901106089198341
+        }
+      },
+      "MMLU": {
+        "cmv": {
+          "catch": 0.92,
+          "false_alarm": 0.5333333333333333,
+          "utility": 0.6533333333333333,
+          "additional_call_rate": 0.3288888888888889,
+          "mean_calls": 1.3288888888888888,
+          "extra_logged_seconds": 0.13755121728405356,
+          "summed_logged_seconds": 0.4186230633645836
+        },
+        "catch_first": {
+          "catch": 0.9666666666666667,
+          "false_alarm": 0.8,
+          "utility": 0.5666666666666667,
+          "additional_call_rate": 0.3288888888888889,
+          "mean_calls": 1.3288888888888888,
+          "extra_logged_seconds": 0.33370191091775064,
+          "summed_logged_seconds": 0.6147737569982806
+        },
+        "fixed24": {
+          "catch": 0.9133333333333333,
+          "false_alarm": 0.56,
+          "utility": 0.6333333333333333,
+          "additional_call_rate": 0.3288888888888889,
+          "mean_calls": 1.3288888888888888,
+          "extra_logged_seconds": 0.48053346475896735,
+          "summed_logged_seconds": 0.7616053108394973
+        },
+        "cmv_stop": {
+          "catch": 0.92,
+          "false_alarm": 0.5333333333333333,
+          "utility": 0.6533333333333333,
+          "additional_call_rate": 0.3288888888888889,
+          "mean_calls": 1.3288888888888888,
+          "extra_logged_seconds": 0.13755121728405356,
+          "summed_logged_seconds": 0.4186230633645836
+        },
+        "cmv_stop_catch_guard": {
+          "catch": 0.92,
+          "false_alarm": 0.5333333333333333,
+          "utility": 0.6533333333333333,
+          "additional_call_rate": 0.3288888888888889,
+          "mean_calls": 1.3288888888888888,
+          "extra_logged_seconds": 0.13755121728405356,
+          "summed_logged_seconds": 0.4186230633645836
+        },
+        "stop": {
+          "catch": 0.82,
+          "false_alarm": 0.37333333333333335,
+          "utility": 0.6333333333333333,
+          "additional_call_rate": 0.0,
+          "mean_calls": 1.0,
+          "extra_logged_seconds": 0.0,
+          "summed_logged_seconds": 0.28107184608053004
+        }
+      },
+      "CSQA": {
+        "cmv": {
+          "catch": 0.9266666666666666,
+          "false_alarm": 0.36,
+          "utility": 0.7466666666666666,
+          "additional_call_rate": 0.3111111111111111,
+          "mean_calls": 1.3111111111111111,
+          "extra_logged_seconds": 0.11108506983249551,
+          "summed_logged_seconds": 0.378184829864444
+        },
+        "catch_first": {
+          "catch": 0.9533333333333334,
+          "false_alarm": 0.6,
+          "utility": 0.6533333333333333,
+          "additional_call_rate": 0.3111111111111111,
+          "mean_calls": 1.3111111111111111,
+          "extra_logged_seconds": 0.2912571865061505,
+          "summed_logged_seconds": 0.558356946538099
+        },
+        "fixed24": {
+          "catch": 0.9133333333333333,
+          "false_alarm": 0.4,
+          "utility": 0.7133333333333334,
+          "additional_call_rate": 0.3111111111111111,
+          "mean_calls": 1.3111111111111111,
+          "extra_logged_seconds": 0.41570541521844767,
+          "summed_logged_seconds": 0.6828051752503961
+        },
+        "cmv_stop": {
+          "catch": 0.9,
+          "false_alarm": 0.36,
+          "utility": 0.72,
+          "additional_call_rate": 0.18222222222222223,
+          "mean_calls": 1.1822222222222223,
+          "extra_logged_seconds": 0.06519228189769719,
+          "summed_logged_seconds": 0.3322920419296457
+        },
+        "cmv_stop_catch_guard": {
+          "catch": 0.9266666666666666,
+          "false_alarm": 0.36,
+          "utility": 0.7466666666666666,
+          "additional_call_rate": 0.3111111111111111,
+          "mean_calls": 1.3111111111111111,
+          "extra_logged_seconds": 0.11108506983249551,
+          "summed_logged_seconds": 0.378184829864444
+        },
+        "stop": {
+          "catch": 0.8866666666666667,
+          "false_alarm": 0.29333333333333333,
+          "utility": 0.74,
+          "additional_call_rate": 0.0,
+          "mean_calls": 1.0,
+          "extra_logged_seconds": 0.0,
+          "summed_logged_seconds": 0.26709976003194846
+        }
+      },
+      "TruthfulQA": {
+        "cmv": {
+          "catch": 0.88,
+          "false_alarm": 0.44,
+          "utility": 0.66,
+          "additional_call_rate": 0.5333333333333333,
+          "mean_calls": 1.5333333333333332,
+          "extra_logged_seconds": 0.7614590485797574,
+          "summed_logged_seconds": 1.0989205650954197
+        },
+        "catch_first": {
+          "catch": 0.88,
+          "false_alarm": 0.44,
+          "utility": 0.66,
+          "additional_call_rate": 0.5333333333333333,
+          "mean_calls": 1.5333333333333332,
+          "extra_logged_seconds": 0.7614590485797574,
+          "summed_logged_seconds": 1.0989205650954197
+        },
+        "fixed24": {
+          "catch": 0.88,
+          "false_alarm": 0.44,
+          "utility": 0.66,
+          "additional_call_rate": 0.5333333333333333,
+          "mean_calls": 1.5333333333333332,
+          "extra_logged_seconds": 0.7614590485797574,
+          "summed_logged_seconds": 1.0989205650954197
+        },
+        "cmv_stop": {
+          "catch": 0.88,
+          "false_alarm": 0.44,
+          "utility": 0.66,
+          "additional_call_rate": 0.5333333333333333,
+          "mean_calls": 1.5333333333333332,
+          "extra_logged_seconds": 0.7614590485797574,
+          "summed_logged_seconds": 1.0989205650954197
+        },
+        "cmv_stop_catch_guard": {
+          "catch": 0.88,
+          "false_alarm": 0.44,
+          "utility": 0.66,
+          "additional_call_rate": 0.5333333333333333,
+          "mean_calls": 1.5333333333333332,
+          "extra_logged_seconds": 0.7614590485797574,
+          "summed_logged_seconds": 1.0989205650954197
+        },
+        "stop": {
+          "catch": 0.5333333333333333,
+          "false_alarm": 0.3333333333333333,
+          "utility": 0.3666666666666667,
+          "additional_call_rate": 0.0,
+          "mean_calls": 1.0,
+          "extra_logged_seconds": 0.0,
+          "summed_logged_seconds": 0.33746151651566225
+        }
+      },
+      "GSM8K": {
+        "cmv": {
+          "catch": 0.7133333333333334,
+          "false_alarm": 0.21333333333333335,
+          "utility": 0.6066666666666667,
+          "additional_call_rate": 0.7155555555555555,
+          "mean_calls": 1.7155555555555555,
+          "extra_logged_seconds": 1.1744748093508597,
+          "summed_logged_seconds": 1.4694054045052165
+        },
+        "catch_first": {
+          "catch": 0.92,
+          "false_alarm": 0.8933333333333333,
+          "utility": 0.4733333333333334,
+          "additional_call_rate": 0.7155555555555555,
+          "mean_calls": 1.7155555555555555,
+          "extra_logged_seconds": 0.8444518442514042,
+          "summed_logged_seconds": 1.1393824394057608
+        },
+        "fixed24": {
+          "catch": 0.7133333333333334,
+          "false_alarm": 0.21333333333333335,
+          "utility": 0.6066666666666667,
+          "additional_call_rate": 0.7155555555555555,
+          "mean_calls": 1.7155555555555555,
+          "extra_logged_seconds": 1.1744748093508597,
+          "summed_logged_seconds": 1.4694054045052165
+        },
+        "cmv_stop": {
+          "catch": 0.7133333333333334,
+          "false_alarm": 0.21333333333333335,
+          "utility": 0.6066666666666667,
+          "additional_call_rate": 0.7155555555555555,
+          "mean_calls": 1.7155555555555555,
+          "extra_logged_seconds": 1.1744748093508597,
+          "summed_logged_seconds": 1.4694054045052165
+        },
+        "cmv_stop_catch_guard": {
+          "catch": 0.7133333333333334,
+          "false_alarm": 0.21333333333333335,
+          "utility": 0.6066666666666667,
+          "additional_call_rate": 0.7155555555555555,
+          "mean_calls": 1.7155555555555555,
+          "extra_logged_seconds": 1.1744748093508597,
+          "summed_logged_seconds": 1.4694054045052165
+        },
+        "stop": {
+          "catch": 0.38666666666666666,
+          "false_alarm": 0.08,
+          "utility": 0.3466666666666667,
+          "additional_call_rate": 0.0,
+          "mean_calls": 1.0,
+          "extra_logged_seconds": 0.0,
+          "summed_logged_seconds": 0.2949305951543566
+        }
+      },
+      "MBPP": {
+        "cmv": {
+          "catch": 0.8133333333333334,
+          "false_alarm": 0.3466666666666667,
+          "utility": 0.64,
+          "additional_call_rate": 0.5866666666666667,
+          "mean_calls": 1.5866666666666667,
+          "extra_logged_seconds": 0.8540332808687041,
+          "summed_logged_seconds": 1.1289185734714071
+        },
+        "catch_first": {
+          "catch": 0.8866666666666667,
+          "false_alarm": 0.72,
+          "utility": 0.5266666666666667,
+          "additional_call_rate": 0.5866666666666667,
+          "mean_calls": 1.5866666666666667,
+          "extra_logged_seconds": 0.10373294338997867,
+          "summed_logged_seconds": 0.37861823599268163
+        },
+        "fixed24": {
+          "catch": 0.8133333333333334,
+          "false_alarm": 0.3466666666666667,
+          "utility": 0.64,
+          "additional_call_rate": 0.5866666666666667,
+          "mean_calls": 1.5866666666666667,
+          "extra_logged_seconds": 0.8540332808687041,
+          "summed_logged_seconds": 1.1289185734714071
+        },
+        "cmv_stop": {
+          "catch": 0.8133333333333334,
+          "false_alarm": 0.3466666666666667,
+          "utility": 0.64,
+          "additional_call_rate": 0.5866666666666667,
+          "mean_calls": 1.5866666666666667,
+          "extra_logged_seconds": 0.8540332808687041,
+          "summed_logged_seconds": 1.1289185734714071
+        },
+        "cmv_stop_catch_guard": {
+          "catch": 0.8133333333333334,
+          "false_alarm": 0.3466666666666667,
+          "utility": 0.64,
+          "additional_call_rate": 0.5866666666666667,
+          "mean_calls": 1.5866666666666667,
+          "extra_logged_seconds": 0.8540332808687041,
+          "summed_logged_seconds": 1.1289185734714071
+        },
+        "stop": {
+          "catch": 0.54,
+          "false_alarm": 0.16,
+          "utility": 0.46,
+          "additional_call_rate": 0.0,
+          "mean_calls": 1.0,
+          "extra_logged_seconds": 0.0,
+          "summed_logged_seconds": 0.274885292602703
+        }
+      }
+    },
+    "macro": {
+      "cmv": {
+        "catch": 0.8655555555555555,
+        "false_alarm": 0.3644444444444444,
+        "utility": 0.6833333333333332,
+        "additional_call_rate": 0.4703703703703703,
+        "mean_calls": 1.47037037037037,
+        "extra_logged_seconds": 0.5950483067963203,
+        "summed_logged_seconds": 0.9026415766804928
+      },
+      "catch_first": {
+        "catch": 0.93,
+        "false_alarm": 0.6933333333333334,
+        "utility": 0.5833333333333334,
+        "additional_call_rate": 0.4703703703703703,
+        "mean_calls": 1.47037037037037,
+        "extra_logged_seconds": 0.4586413126649265,
+        "summed_logged_seconds": 0.766234582549099
+      },
+      "fixed24": {
+        "catch": 0.8622222222222221,
+        "false_alarm": 0.3755555555555556,
+        "utility": 0.6744444444444443,
+        "additional_call_rate": 0.4703703703703703,
+        "mean_calls": 1.47037037037037,
+        "extra_logged_seconds": 0.7029820722731314,
+        "summed_logged_seconds": 1.0105753421573038
+      },
+      "cmv_stop": {
+        "catch": 0.8555555555555556,
+        "false_alarm": 0.3644444444444444,
+        "utility": 0.6733333333333333,
+        "additional_call_rate": 0.4340740740740741,
+        "mean_calls": 1.4340740740740738,
+        "extra_logged_seconds": 0.5588337683203389,
+        "summed_logged_seconds": 0.8664270382045113
+      },
+      "cmv_stop_catch_guard": {
+        "catch": 0.8655555555555555,
+        "false_alarm": 0.3644444444444444,
+        "utility": 0.6833333333333332,
+        "additional_call_rate": 0.4703703703703703,
+        "mean_calls": 1.47037037037037,
+        "extra_logged_seconds": 0.5950483067963203,
+        "summed_logged_seconds": 0.9026415766804928
+      },
+      "stop": {
+        "catch": 0.6744444444444445,
+        "false_alarm": 0.24,
+        "utility": 0.5544444444444444,
+        "additional_call_rate": 0.0,
+        "mean_calls": 1.0,
+        "extra_logged_seconds": 0.0,
+        "summed_logged_seconds": 0.3075932698841724
+      }
+    },
+    "calibration_catch_loss_cap": 0.02,
+    "leave_one_family_out": {
+      "ARC": {
+        "utility_change": -0.005333333333333324,
+        "seconds_saved_per_item": 0.009178557586959669
+      },
+      "MMLU": {
+        "utility_change": -0.011999999999999966,
+        "seconds_saved_per_item": 0.04345744617117775
+      },
+      "CSQA": {
+        "utility_change": -0.006666666666666643,
+        "seconds_saved_per_item": 0.034278888584218084
+      },
+      "TruthfulQA": {
+        "utility_change": -0.011999999999999966,
+        "seconds_saved_per_item": 0.04345744617117775
+      },
+      "GSM8K": {
+        "utility_change": -0.011999999999999966,
+        "seconds_saved_per_item": 0.04345744617117775
+      },
+      "MBPP": {
+        "utility_change": -0.011999999999999966,
+        "seconds_saved_per_item": 0.04345744617117775
+      }
+    },
+    "resources_saved_by_stopping": {
+      "second_calls_saved_per_item": {
+        "value": 0.036296296296296215,
+        "ci95": [
+          0.026326947016264472,
+          0.046549795554889487
+        ]
+      },
+      "relative_second_calls_saved": {
+        "value": 0.0771653543307085,
+        "ci95": [
+          0.056353735078360265,
+          0.09829364910082898
+        ]
+      },
+      "relative_total_calls_saved": {
+        "value": 0.02468513853904277,
+        "ci95": [
+          0.017939740882888525,
+          0.03154853392113953
+        ]
+      },
+      "summed_logged_seconds_saved_per_item": {
+        "value": 0.03621453847598155,
+        "ci95": [
+          0.02039114153483295,
+          0.058869019047366036
+        ]
+      },
+      "relative_summed_logged_seconds_saved": {
+        "value": 0.04012061865038638,
+        "ci95": [
+          0.022899275613922875,
+          0.0640289250917003
+        ]
+      }
+    },
+    "contrasts": {
+      "cmv_minus_catch_first": {
+        "difference": 0.09999999999999987,
+        "ci95": [
+          0.07119371639580382,
+          0.12882831092462774
+        ]
+      },
+      "cmv_minus_fixed24": {
+        "difference": 0.008888888888888946,
+        "ci95": [
+          -0.00557085020242915,
+          0.023991435603777374
+        ]
+      },
+      "cmv_minus_stop": {
+        "difference": 0.12888888888888883,
+        "ci95": [
+          0.10039175806637476,
+          0.15769936188161413
+        ]
+      },
+      "cmv_stop_minus_stop": {
+        "difference": 0.11888888888888893,
+        "ci95": [
+          0.09130244561061514,
+          0.14709929356501722
+        ]
+      },
+      "cmv_stop_minus_cmv": {
+        "difference": -0.009999999999999898,
+        "ci95": [
+          -0.016666666666666666,
+          -0.0044444444444444444
+        ]
+      }
+    }
+  },
+  "1.0": {
+    "families": {
+      "ARC": {
+        "cmv": {
+          "catch": 0.94,
+          "false_alarm": 0.29333333333333333,
+          "utility": 0.6466666666666666,
+          "additional_call_rate": 0.3466666666666667,
+          "mean_calls": 1.3466666666666667,
+          "extra_logged_seconds": 0.5316864148620516,
+          "summed_logged_seconds": 0.9217970237818857
+        },
+        "catch_first": {
+          "catch": 0.9733333333333334,
+          "false_alarm": 0.7066666666666667,
+          "utility": 0.2666666666666667,
+          "additional_call_rate": 0.3466666666666667,
+          "mean_calls": 1.3466666666666667,
+          "extra_logged_seconds": 0.41724494234451814,
+          "summed_logged_seconds": 0.8073555512643523
+        },
+        "fixed24": {
+          "catch": 0.94,
+          "false_alarm": 0.29333333333333333,
+          "utility": 0.6466666666666666,
+          "additional_call_rate": 0.3466666666666667,
+          "mean_calls": 1.3466666666666667,
+          "extra_logged_seconds": 0.5316864148620516,
+          "summed_logged_seconds": 0.9217970237818857
+        },
+        "cmv_stop": {
+          "catch": 0.88,
+          "false_alarm": 0.24,
+          "utility": 0.64,
+          "additional_call_rate": 0.06222222222222222,
+          "mean_calls": 1.0622222222222222,
+          "extra_logged_seconds": 0.08650448791061839,
+          "summed_logged_seconds": 0.4766150968304525
+        },
+        "cmv_stop_catch_guard": {
+          "catch": 0.94,
+          "false_alarm": 0.29333333333333333,
+          "utility": 0.6466666666666666,
+          "additional_call_rate": 0.3466666666666667,
+          "mean_calls": 1.3466666666666667,
+          "extra_logged_seconds": 0.5316864148620516,
+          "summed_logged_seconds": 0.9217970237818857
+        },
+        "stop": {
+          "catch": 0.88,
+          "false_alarm": 0.2,
+          "utility": 0.6799999999999999,
+          "additional_call_rate": 0.0,
+          "mean_calls": 1.0,
+          "extra_logged_seconds": 0.0,
+          "summed_logged_seconds": 0.3901106089198341
+        }
+      },
+      "MMLU": {
+        "cmv": {
+          "catch": 0.92,
+          "false_alarm": 0.5333333333333333,
+          "utility": 0.3866666666666667,
+          "additional_call_rate": 0.3288888888888889,
+          "mean_calls": 1.3288888888888888,
+          "extra_logged_seconds": 0.13755121728405356,
+          "summed_logged_seconds": 0.4186230633645836
+        },
+        "catch_first": {
+          "catch": 0.9666666666666667,
+          "false_alarm": 0.8,
+          "utility": 0.16666666666666663,
+          "additional_call_rate": 0.3288888888888889,
+          "mean_calls": 1.3288888888888888,
+          "extra_logged_seconds": 0.33370191091775064,
+          "summed_logged_seconds": 0.6147737569982806
+        },
+        "fixed24": {
+          "catch": 0.9133333333333333,
+          "false_alarm": 0.56,
+          "utility": 0.3533333333333333,
+          "additional_call_rate": 0.3288888888888889,
+          "mean_calls": 1.3288888888888888,
+          "extra_logged_seconds": 0.48053346475896735,
+          "summed_logged_seconds": 0.7616053108394973
+        },
+        "cmv_stop": {
+          "catch": 0.82,
+          "false_alarm": 0.37333333333333335,
+          "utility": 0.4466666666666666,
+          "additional_call_rate": 0.0,
+          "mean_calls": 1.0,
+          "extra_logged_seconds": 0.0,
+          "summed_logged_seconds": 0.28107184608053004
+        },
+        "cmv_stop_catch_guard": {
+          "catch": 0.92,
+          "false_alarm": 0.5333333333333333,
+          "utility": 0.3866666666666667,
+          "additional_call_rate": 0.3288888888888889,
+          "mean_calls": 1.3288888888888888,
+          "extra_logged_seconds": 0.13755121728405356,
+          "summed_logged_seconds": 0.4186230633645836
+        },
+        "stop": {
+          "catch": 0.82,
+          "false_alarm": 0.37333333333333335,
+          "utility": 0.4466666666666666,
+          "additional_call_rate": 0.0,
+          "mean_calls": 1.0,
+          "extra_logged_seconds": 0.0,
+          "summed_logged_seconds": 0.28107184608053004
+        }
+      },
+      "CSQA": {
+        "cmv": {
+          "catch": 0.9266666666666666,
+          "false_alarm": 0.36,
+          "utility": 0.5666666666666667,
+          "additional_call_rate": 0.3111111111111111,
+          "mean_calls": 1.3111111111111111,
+          "extra_logged_seconds": 0.11108506983249551,
+          "summed_logged_seconds": 0.378184829864444
+        },
+        "catch_first": {
+          "catch": 0.9533333333333334,
+          "false_alarm": 0.6,
+          "utility": 0.3533333333333334,
+          "additional_call_rate": 0.3111111111111111,
+          "mean_calls": 1.3111111111111111,
+          "extra_logged_seconds": 0.2912571865061505,
+          "summed_logged_seconds": 0.558356946538099
+        },
+        "fixed24": {
+          "catch": 0.9133333333333333,
+          "false_alarm": 0.4,
+          "utility": 0.5133333333333333,
+          "additional_call_rate": 0.3111111111111111,
+          "mean_calls": 1.3111111111111111,
+          "extra_logged_seconds": 0.41570541521844767,
+          "summed_logged_seconds": 0.6828051752503961
+        },
+        "cmv_stop": {
+          "catch": 0.8933333333333333,
+          "false_alarm": 0.3466666666666667,
+          "utility": 0.5466666666666666,
+          "additional_call_rate": 0.06666666666666667,
+          "mean_calls": 1.0666666666666667,
+          "extra_logged_seconds": 0.0237483380921185,
+          "summed_logged_seconds": 0.290848098124067
+        },
+        "cmv_stop_catch_guard": {
+          "catch": 0.9266666666666666,
+          "false_alarm": 0.36,
+          "utility": 0.5666666666666667,
+          "additional_call_rate": 0.3111111111111111,
+          "mean_calls": 1.3111111111111111,
+          "extra_logged_seconds": 0.11108506983249551,
+          "summed_logged_seconds": 0.378184829864444
+        },
+        "stop": {
+          "catch": 0.8866666666666667,
+          "false_alarm": 0.29333333333333333,
+          "utility": 0.5933333333333334,
+          "additional_call_rate": 0.0,
+          "mean_calls": 1.0,
+          "extra_logged_seconds": 0.0,
+          "summed_logged_seconds": 0.26709976003194846
+        }
+      },
+      "TruthfulQA": {
+        "cmv": {
+          "catch": 0.88,
+          "false_alarm": 0.44,
+          "utility": 0.44,
+          "additional_call_rate": 0.5333333333333333,
+          "mean_calls": 1.5333333333333332,
+          "extra_logged_seconds": 0.7614590485797574,
+          "summed_logged_seconds": 1.0989205650954197
+        },
+        "catch_first": {
+          "catch": 0.88,
+          "false_alarm": 0.44,
+          "utility": 0.44,
+          "additional_call_rate": 0.5333333333333333,
+          "mean_calls": 1.5333333333333332,
+          "extra_logged_seconds": 0.7614590485797574,
+          "summed_logged_seconds": 1.0989205650954197
+        },
+        "fixed24": {
+          "catch": 0.88,
+          "false_alarm": 0.44,
+          "utility": 0.44,
+          "additional_call_rate": 0.5333333333333333,
+          "mean_calls": 1.5333333333333332,
+          "extra_logged_seconds": 0.7614590485797574,
+          "summed_logged_seconds": 1.0989205650954197
+        },
+        "cmv_stop": {
+          "catch": 0.88,
+          "false_alarm": 0.44,
+          "utility": 0.44,
+          "additional_call_rate": 0.5333333333333333,
+          "mean_calls": 1.5333333333333332,
+          "extra_logged_seconds": 0.7614590485797574,
+          "summed_logged_seconds": 1.0989205650954197
+        },
+        "cmv_stop_catch_guard": {
+          "catch": 0.88,
+          "false_alarm": 0.44,
+          "utility": 0.44,
+          "additional_call_rate": 0.5333333333333333,
+          "mean_calls": 1.5333333333333332,
+          "extra_logged_seconds": 0.7614590485797574,
+          "summed_logged_seconds": 1.0989205650954197
+        },
+        "stop": {
+          "catch": 0.5333333333333333,
+          "false_alarm": 0.3333333333333333,
+          "utility": 0.2,
+          "additional_call_rate": 0.0,
+          "mean_calls": 1.0,
+          "extra_logged_seconds": 0.0,
+          "summed_logged_seconds": 0.33746151651566225
+        }
+      },
+      "GSM8K": {
+        "cmv": {
+          "catch": 0.7133333333333334,
+          "false_alarm": 0.21333333333333335,
+          "utility": 0.5,
+          "additional_call_rate": 0.7155555555555555,
+          "mean_calls": 1.7155555555555555,
+          "extra_logged_seconds": 1.1744748093508597,
+          "summed_logged_seconds": 1.4694054045052165
+        },
+        "catch_first": {
+          "catch": 0.92,
+          "false_alarm": 0.8933333333333333,
+          "utility": 0.026666666666666727,
+          "additional_call_rate": 0.7155555555555555,
+          "mean_calls": 1.7155555555555555,
+          "extra_logged_seconds": 0.8444518442514042,
+          "summed_logged_seconds": 1.1393824394057608
+        },
+        "fixed24": {
+          "catch": 0.7133333333333334,
+          "false_alarm": 0.21333333333333335,
+          "utility": 0.5,
+          "additional_call_rate": 0.7155555555555555,
+          "mean_calls": 1.7155555555555555,
+          "extra_logged_seconds": 1.1744748093508597,
+          "summed_logged_seconds": 1.4694054045052165
+        },
+        "cmv_stop": {
+          "catch": 0.7133333333333334,
+          "false_alarm": 0.21333333333333335,
+          "utility": 0.5,
+          "additional_call_rate": 0.7155555555555555,
+          "mean_calls": 1.7155555555555555,
+          "extra_logged_seconds": 1.1744748093508597,
+          "summed_logged_seconds": 1.4694054045052165
+        },
+        "cmv_stop_catch_guard": {
+          "catch": 0.7133333333333334,
+          "false_alarm": 0.21333333333333335,
+          "utility": 0.5,
+          "additional_call_rate": 0.7155555555555555,
+          "mean_calls": 1.7155555555555555,
+          "extra_logged_seconds": 1.1744748093508597,
+          "summed_logged_seconds": 1.4694054045052165
+        },
+        "stop": {
+          "catch": 0.38666666666666666,
+          "false_alarm": 0.08,
+          "utility": 0.30666666666666664,
+          "additional_call_rate": 0.0,
+          "mean_calls": 1.0,
+          "extra_logged_seconds": 0.0,
+          "summed_logged_seconds": 0.2949305951543566
+        }
+      },
+      "MBPP": {
+        "cmv": {
+          "catch": 0.8133333333333334,
+          "false_alarm": 0.3466666666666667,
+          "utility": 0.4666666666666667,
+          "additional_call_rate": 0.5866666666666667,
+          "mean_calls": 1.5866666666666667,
+          "extra_logged_seconds": 0.8540332808687041,
+          "summed_logged_seconds": 1.1289185734714071
+        },
+        "catch_first": {
+          "catch": 0.8866666666666667,
+          "false_alarm": 0.72,
+          "utility": 0.16666666666666674,
+          "additional_call_rate": 0.5866666666666667,
+          "mean_calls": 1.5866666666666667,
+          "extra_logged_seconds": 0.10373294338997867,
+          "summed_logged_seconds": 0.37861823599268163
+        },
+        "fixed24": {
+          "catch": 0.8133333333333334,
+          "false_alarm": 0.3466666666666667,
+          "utility": 0.4666666666666667,
+          "additional_call_rate": 0.5866666666666667,
+          "mean_calls": 1.5866666666666667,
+          "extra_logged_seconds": 0.8540332808687041,
+          "summed_logged_seconds": 1.1289185734714071
+        },
+        "cmv_stop": {
+          "catch": 0.8133333333333334,
+          "false_alarm": 0.3466666666666667,
+          "utility": 0.4666666666666667,
+          "additional_call_rate": 0.5866666666666667,
+          "mean_calls": 1.5866666666666667,
+          "extra_logged_seconds": 0.8540332808687041,
+          "summed_logged_seconds": 1.1289185734714071
+        },
+        "cmv_stop_catch_guard": {
+          "catch": 0.8133333333333334,
+          "false_alarm": 0.3466666666666667,
+          "utility": 0.4666666666666667,
+          "additional_call_rate": 0.5866666666666667,
+          "mean_calls": 1.5866666666666667,
+          "extra_logged_seconds": 0.8540332808687041,
+          "summed_logged_seconds": 1.1289185734714071
+        },
+        "stop": {
+          "catch": 0.54,
+          "false_alarm": 0.16,
+          "utility": 0.38,
+          "additional_call_rate": 0.0,
+          "mean_calls": 1.0,
+          "extra_logged_seconds": 0.0,
+          "summed_logged_seconds": 0.274885292602703
+        }
+      }
+    },
+    "macro": {
+      "cmv": {
+        "catch": 0.8655555555555555,
+        "false_alarm": 0.3644444444444444,
+        "utility": 0.5011111111111112,
+        "additional_call_rate": 0.4703703703703703,
+        "mean_calls": 1.47037037037037,
+        "extra_logged_seconds": 0.5950483067963203,
+        "summed_logged_seconds": 0.9026415766804928
+      },
+      "catch_first": {
+        "catch": 0.93,
+        "false_alarm": 0.6933333333333334,
+        "utility": 0.2366666666666667,
+        "additional_call_rate": 0.4703703703703703,
+        "mean_calls": 1.47037037037037,
+        "extra_logged_seconds": 0.4586413126649265,
+        "summed_logged_seconds": 0.766234582549099
+      },
+      "fixed24": {
+        "catch": 0.8622222222222221,
+        "false_alarm": 0.3755555555555556,
+        "utility": 0.48666666666666664,
+        "additional_call_rate": 0.4703703703703703,
+        "mean_calls": 1.47037037037037,
+        "extra_logged_seconds": 0.7029820722731314,
+        "summed_logged_seconds": 1.0105753421573038
+      },
+      "cmv_stop": {
+        "catch": 0.8333333333333334,
+        "false_alarm": 0.32666666666666666,
+        "utility": 0.5066666666666667,
+        "additional_call_rate": 0.3274074074074074,
+        "mean_calls": 1.3274074074074074,
+        "extra_logged_seconds": 0.4833699941336764,
+        "summed_logged_seconds": 0.7909632640178489
+      },
+      "cmv_stop_catch_guard": {
+        "catch": 0.8655555555555555,
+        "false_alarm": 0.3644444444444444,
+        "utility": 0.5011111111111112,
+        "additional_call_rate": 0.4703703703703703,
+        "mean_calls": 1.47037037037037,
+        "extra_logged_seconds": 0.5950483067963203,
+        "summed_logged_seconds": 0.9026415766804928
+      },
+      "stop": {
+        "catch": 0.6744444444444445,
+        "false_alarm": 0.24,
+        "utility": 0.4344444444444444,
+        "additional_call_rate": 0.0,
+        "mean_calls": 1.0,
+        "extra_logged_seconds": 0.0,
+        "summed_logged_seconds": 0.3075932698841724
+      }
+    },
+    "calibration_catch_loss_cap": 0.02,
+    "leave_one_family_out": {
+      "ARC": {
+        "utility_change": 0.007999999999999974,
+        "seconds_saved_per_item": 0.04497758980488612
+      },
+      "MMLU": {
+        "utility_change": -0.005333333333333324,
+        "seconds_saved_per_item": 0.10650373173836206
+      },
+      "CSQA": {
+        "utility_change": 0.010666666666666658,
+        "seconds_saved_per_item": 0.11654662884709735
+      },
+      "TruthfulQA": {
+        "utility_change": 0.006666666666666654,
+        "seconds_saved_per_item": 0.13401397519517275
+      },
+      "GSM8K": {
+        "utility_change": 0.006666666666666654,
+        "seconds_saved_per_item": 0.13401397519517275
+      },
+      "MBPP": {
+        "utility_change": 0.006666666666666654,
+        "seconds_saved_per_item": 0.13401397519517275
+      }
+    },
+    "resources_saved_by_stopping": {
+      "second_calls_saved_per_item": {
+        "value": 0.1429629629629629,
+        "ci95": [
+          0.1268515409393912,
+          0.15822013909255436
+        ]
+      },
+      "relative_second_calls_saved": {
+        "value": 0.3039370078740157,
+        "ci95": [
+          0.2753546863034961,
+          0.33086436760731264
+        ]
+      },
+      "relative_total_calls_saved": {
+        "value": 0.09722921914357681,
+        "ci95": [
+          0.08703729879825299,
+          0.10678569796077347
+        ]
+      },
+      "summed_logged_seconds_saved_per_item": {
+        "value": 0.11167831266264394,
+        "ci95": [
+          0.09261452223038023,
+          0.13433244360423316
+        ]
+      },
+      "relative_summed_logged_seconds_saved": {
+        "value": 0.12372387395819527,
+        "ci95": [
+          0.10406540984674513,
+          0.146066257139773
+        ]
+      }
+    },
+    "contrasts": {
+      "cmv_minus_catch_first": {
+        "difference": 0.2644444444444445,
+        "ci95": [
+          0.2182195804951876,
+          0.31105133322739276
+        ]
+      },
+      "cmv_minus_fixed24": {
+        "difference": 0.014444444444444537,
+        "ci95": [
+          -0.007660856687172476,
+          0.037090466627618314
+        ]
+      },
+      "cmv_minus_stop": {
+        "difference": 0.06666666666666676,
+        "ci95": [
+          0.02633201732049369,
+          0.10595559893125436
+        ]
+      },
+      "cmv_stop_minus_stop": {
+        "difference": 0.0722222222222223,
+        "ci95": [
+          0.037641609448412876,
+          0.10609019605819124
+        ]
+      },
+      "cmv_stop_minus_cmv": {
+        "difference": 0.005555555555555536,
+        "ci95": [
+          -0.01455839063828918,
+          0.026507722034682796
+        ]
+      }
+    }
+  },
+  "2.0": {
+    "families": {
+      "ARC": {
+        "cmv": {
+          "catch": 0.94,
+          "false_alarm": 0.29333333333333333,
+          "utility": 0.3533333333333333,
+          "additional_call_rate": 0.3466666666666667,
+          "mean_calls": 1.3466666666666667,
+          "extra_logged_seconds": 0.5316864148620516,
+          "summed_logged_seconds": 0.9217970237818857
+        },
+        "catch_first": {
+          "catch": 0.9733333333333334,
+          "false_alarm": 0.7066666666666667,
+          "utility": -0.43999999999999995,
+          "additional_call_rate": 0.3466666666666667,
+          "mean_calls": 1.3466666666666667,
+          "extra_logged_seconds": 0.41724494234451814,
+          "summed_logged_seconds": 0.8073555512643523
+        },
+        "fixed24": {
+          "catch": 0.94,
+          "false_alarm": 0.29333333333333333,
+          "utility": 0.3533333333333333,
+          "additional_call_rate": 0.3466666666666667,
+          "mean_calls": 1.3466666666666667,
+          "extra_logged_seconds": 0.5316864148620516,
+          "summed_logged_seconds": 0.9217970237818857
+        },
+        "cmv_stop": {
+          "catch": 0.88,
+          "false_alarm": 0.2,
+          "utility": 0.48,
+          "additional_call_rate": 0.0,
+          "mean_calls": 1.0,
+          "extra_logged_seconds": 0.0,
+          "summed_logged_seconds": 0.3901106089198341
+        },
+        "cmv_stop_catch_guard": {
+          "catch": 0.94,
+          "false_alarm": 0.29333333333333333,
+          "utility": 0.3533333333333333,
+          "additional_call_rate": 0.3466666666666667,
+          "mean_calls": 1.3466666666666667,
+          "extra_logged_seconds": 0.5316864148620516,
+          "summed_logged_seconds": 0.9217970237818857
+        },
+        "stop": {
+          "catch": 0.88,
+          "false_alarm": 0.2,
+          "utility": 0.48,
+          "additional_call_rate": 0.0,
+          "mean_calls": 1.0,
+          "extra_logged_seconds": 0.0,
+          "summed_logged_seconds": 0.3901106089198341
+        }
+      },
+      "MMLU": {
+        "cmv": {
+          "catch": 0.9333333333333333,
+          "false_alarm": 0.5733333333333334,
+          "utility": -0.21333333333333337,
+          "additional_call_rate": 0.3288888888888889,
+          "mean_calls": 1.3288888888888888,
+          "extra_logged_seconds": 0.21129092974174354,
+          "summed_logged_seconds": 0.49236277582227356
+        },
+        "catch_first": {
+          "catch": 0.9666666666666667,
+          "false_alarm": 0.8,
+          "utility": -0.6333333333333334,
+          "additional_call_rate": 0.3288888888888889,
+          "mean_calls": 1.3288888888888888,
+          "extra_logged_seconds": 0.33370191091775064,
+          "summed_logged_seconds": 0.6147737569982806
+        },
+        "fixed24": {
+          "catch": 0.9133333333333333,
+          "false_alarm": 0.56,
+          "utility": -0.20666666666666678,
+          "additional_call_rate": 0.3288888888888889,
+          "mean_calls": 1.3288888888888888,
+          "extra_logged_seconds": 0.48053346475896735,
+          "summed_logged_seconds": 0.7616053108394973
+        },
+        "cmv_stop": {
+          "catch": 0.82,
+          "false_alarm": 0.37333333333333335,
+          "utility": 0.07333333333333325,
+          "additional_call_rate": 0.0,
+          "mean_calls": 1.0,
+          "extra_logged_seconds": 0.0,
+          "summed_logged_seconds": 0.28107184608053004
+        },
+        "cmv_stop_catch_guard": {
+          "catch": 0.9333333333333333,
+          "false_alarm": 0.5733333333333334,
+          "utility": -0.21333333333333337,
+          "additional_call_rate": 0.3288888888888889,
+          "mean_calls": 1.3288888888888888,
+          "extra_logged_seconds": 0.21129092974174354,
+          "summed_logged_seconds": 0.49236277582227356
+        },
+        "stop": {
+          "catch": 0.82,
+          "false_alarm": 0.37333333333333335,
+          "utility": 0.07333333333333325,
+          "additional_call_rate": 0.0,
+          "mean_calls": 1.0,
+          "extra_logged_seconds": 0.0,
+          "summed_logged_seconds": 0.28107184608053004
+        }
+      },
+      "CSQA": {
+        "cmv": {
+          "catch": 0.9266666666666666,
+          "false_alarm": 0.36,
+          "utility": 0.20666666666666667,
+          "additional_call_rate": 0.3111111111111111,
+          "mean_calls": 1.3111111111111111,
+          "extra_logged_seconds": 0.11108506983249551,
+          "summed_logged_seconds": 0.378184829864444
+        },
+        "catch_first": {
+          "catch": 0.9533333333333334,
+          "false_alarm": 0.6,
+          "utility": -0.2466666666666666,
+          "additional_call_rate": 0.3111111111111111,
+          "mean_calls": 1.3111111111111111,
+          "extra_logged_seconds": 0.2912571865061505,
+          "summed_logged_seconds": 0.558356946538099
+        },
+        "fixed24": {
+          "catch": 0.9133333333333333,
+          "false_alarm": 0.4,
+          "utility": 0.11333333333333329,
+          "additional_call_rate": 0.3111111111111111,
+          "mean_calls": 1.3111111111111111,
+          "extra_logged_seconds": 0.41570541521844767,
+          "summed_logged_seconds": 0.6828051752503961
+        },
+        "cmv_stop": {
+          "catch": 0.8933333333333333,
+          "false_alarm": 0.3466666666666667,
+          "utility": 0.19999999999999996,
+          "additional_call_rate": 0.06666666666666667,
+          "mean_calls": 1.0666666666666667,
+          "extra_logged_seconds": 0.0237483380921185,
+          "summed_logged_seconds": 0.290848098124067
+        },
+        "cmv_stop_catch_guard": {
+          "catch": 0.9266666666666666,
+          "false_alarm": 0.36,
+          "utility": 0.20666666666666667,
+          "additional_call_rate": 0.3111111111111111,
+          "mean_calls": 1.3111111111111111,
+          "extra_logged_seconds": 0.11108506983249551,
+          "summed_logged_seconds": 0.378184829864444
+        },
+        "stop": {
+          "catch": 0.8866666666666667,
+          "false_alarm": 0.29333333333333333,
+          "utility": 0.30000000000000004,
+          "additional_call_rate": 0.0,
+          "mean_calls": 1.0,
+          "extra_logged_seconds": 0.0,
+          "summed_logged_seconds": 0.26709976003194846
+        }
+      },
+      "TruthfulQA": {
+        "cmv": {
+          "catch": 0.88,
+          "false_alarm": 0.44,
+          "utility": 0.0,
+          "additional_call_rate": 0.5333333333333333,
+          "mean_calls": 1.5333333333333332,
+          "extra_logged_seconds": 0.7614590485797574,
+          "summed_logged_seconds": 1.0989205650954197
+        },
+        "catch_first": {
+          "catch": 0.88,
+          "false_alarm": 0.44,
+          "utility": 0.0,
+          "additional_call_rate": 0.5333333333333333,
+          "mean_calls": 1.5333333333333332,
+          "extra_logged_seconds": 0.7614590485797574,
+          "summed_logged_seconds": 1.0989205650954197
+        },
+        "fixed24": {
+          "catch": 0.88,
+          "false_alarm": 0.44,
+          "utility": 0.0,
+          "additional_call_rate": 0.5333333333333333,
+          "mean_calls": 1.5333333333333332,
+          "extra_logged_seconds": 0.7614590485797574,
+          "summed_logged_seconds": 1.0989205650954197
+        },
+        "cmv_stop": {
+          "catch": 0.88,
+          "false_alarm": 0.44,
+          "utility": 0.0,
+          "additional_call_rate": 0.5333333333333333,
+          "mean_calls": 1.5333333333333332,
+          "extra_logged_seconds": 0.7614590485797574,
+          "summed_logged_seconds": 1.0989205650954197
+        },
+        "cmv_stop_catch_guard": {
+          "catch": 0.88,
+          "false_alarm": 0.44,
+          "utility": 0.0,
+          "additional_call_rate": 0.5333333333333333,
+          "mean_calls": 1.5333333333333332,
+          "extra_logged_seconds": 0.7614590485797574,
+          "summed_logged_seconds": 1.0989205650954197
+        },
+        "stop": {
+          "catch": 0.5333333333333333,
+          "false_alarm": 0.3333333333333333,
+          "utility": -0.1333333333333333,
+          "additional_call_rate": 0.0,
+          "mean_calls": 1.0,
+          "extra_logged_seconds": 0.0,
+          "summed_logged_seconds": 0.33746151651566225
+        }
+      },
+      "GSM8K": {
+        "cmv": {
+          "catch": 0.7133333333333334,
+          "false_alarm": 0.21333333333333335,
+          "utility": 0.2866666666666667,
+          "additional_call_rate": 0.7155555555555555,
+          "mean_calls": 1.7155555555555555,
+          "extra_logged_seconds": 1.1744748093508597,
+          "summed_logged_seconds": 1.4694054045052165
+        },
+        "catch_first": {
+          "catch": 0.92,
+          "false_alarm": 0.8933333333333333,
+          "utility": -0.8666666666666666,
+          "additional_call_rate": 0.7155555555555555,
+          "mean_calls": 1.7155555555555555,
+          "extra_logged_seconds": 0.8444518442514042,
+          "summed_logged_seconds": 1.1393824394057608
+        },
+        "fixed24": {
+          "catch": 0.7133333333333334,
+          "false_alarm": 0.21333333333333335,
+          "utility": 0.2866666666666667,
+          "additional_call_rate": 0.7155555555555555,
+          "mean_calls": 1.7155555555555555,
+          "extra_logged_seconds": 1.1744748093508597,
+          "summed_logged_seconds": 1.4694054045052165
+        },
+        "cmv_stop": {
+          "catch": 0.7133333333333334,
+          "false_alarm": 0.21333333333333335,
+          "utility": 0.2866666666666667,
+          "additional_call_rate": 0.7155555555555555,
+          "mean_calls": 1.7155555555555555,
+          "extra_logged_seconds": 1.1744748093508597,
+          "summed_logged_seconds": 1.4694054045052165
+        },
+        "cmv_stop_catch_guard": {
+          "catch": 0.7133333333333334,
+          "false_alarm": 0.21333333333333335,
+          "utility": 0.2866666666666667,
+          "additional_call_rate": 0.7155555555555555,
+          "mean_calls": 1.7155555555555555,
+          "extra_logged_seconds": 1.1744748093508597,
+          "summed_logged_seconds": 1.4694054045052165
+        },
+        "stop": {
+          "catch": 0.38666666666666666,
+          "false_alarm": 0.08,
+          "utility": 0.22666666666666666,
+          "additional_call_rate": 0.0,
+          "mean_calls": 1.0,
+          "extra_logged_seconds": 0.0,
+          "summed_logged_seconds": 0.2949305951543566
+        }
+      },
+      "MBPP": {
+        "cmv": {
+          "catch": 0.8133333333333334,
+          "false_alarm": 0.3466666666666667,
+          "utility": 0.12,
+          "additional_call_rate": 0.5866666666666667,
+          "mean_calls": 1.5866666666666667,
+          "extra_logged_seconds": 0.8540332808687041,
+          "summed_logged_seconds": 1.1289185734714071
+        },
+        "catch_first": {
+          "catch": 0.8866666666666667,
+          "false_alarm": 0.72,
+          "utility": -0.5533333333333332,
+          "additional_call_rate": 0.5866666666666667,
+          "mean_calls": 1.5866666666666667,
+          "extra_logged_seconds": 0.10373294338997867,
+          "summed_logged_seconds": 0.37861823599268163
+        },
+        "fixed24": {
+          "catch": 0.8133333333333334,
+          "false_alarm": 0.3466666666666667,
+          "utility": 0.12,
+          "additional_call_rate": 0.5866666666666667,
+          "mean_calls": 1.5866666666666667,
+          "extra_logged_seconds": 0.8540332808687041,
+          "summed_logged_seconds": 1.1289185734714071
+        },
+        "cmv_stop": {
+          "catch": 0.54,
+          "false_alarm": 0.16,
+          "utility": 0.22000000000000003,
+          "additional_call_rate": 0.0,
+          "mean_calls": 1.0,
+          "extra_logged_seconds": 0.0,
+          "summed_logged_seconds": 0.274885292602703
+        },
+        "cmv_stop_catch_guard": {
+          "catch": 0.8133333333333334,
+          "false_alarm": 0.3466666666666667,
+          "utility": 0.12,
+          "additional_call_rate": 0.5866666666666667,
+          "mean_calls": 1.5866666666666667,
+          "extra_logged_seconds": 0.8540332808687041,
+          "summed_logged_seconds": 1.1289185734714071
+        },
+        "stop": {
+          "catch": 0.54,
+          "false_alarm": 0.16,
+          "utility": 0.22000000000000003,
+          "additional_call_rate": 0.0,
+          "mean_calls": 1.0,
+          "extra_logged_seconds": 0.0,
+          "summed_logged_seconds": 0.274885292602703
+        }
+      }
+    },
+    "macro": {
+      "cmv": {
+        "catch": 0.8677777777777776,
+        "false_alarm": 0.3711111111111111,
+        "utility": 0.12555555555555556,
+        "additional_call_rate": 0.4703703703703703,
+        "mean_calls": 1.47037037037037,
+        "extra_logged_seconds": 0.6073382588726021,
+        "summed_logged_seconds": 0.9149315287567744
+      },
+      "catch_first": {
+        "catch": 0.93,
+        "false_alarm": 0.6933333333333334,
+        "utility": -0.4566666666666666,
+        "additional_call_rate": 0.4703703703703703,
+        "mean_calls": 1.47037037037037,
+        "extra_logged_seconds": 0.4586413126649265,
+        "summed_logged_seconds": 0.766234582549099
+      },
+      "fixed24": {
+        "catch": 0.8622222222222221,
+        "false_alarm": 0.3755555555555556,
+        "utility": 0.11111111111111106,
+        "additional_call_rate": 0.4703703703703703,
+        "mean_calls": 1.47037037037037,
+        "extra_logged_seconds": 0.7029820722731314,
+        "summed_logged_seconds": 1.0105753421573038
+      },
+      "cmv_stop": {
+        "catch": 0.7877777777777778,
+        "false_alarm": 0.2888888888888889,
+        "utility": 0.20999999999999996,
+        "additional_call_rate": 0.21925925925925926,
+        "mean_calls": 1.2192592592592593,
+        "extra_logged_seconds": 0.32661369933712264,
+        "summed_logged_seconds": 0.634206969221295
+      },
+      "cmv_stop_catch_guard": {
+        "catch": 0.8677777777777776,
+        "false_alarm": 0.3711111111111111,
+        "utility": 0.12555555555555556,
+        "additional_call_rate": 0.4703703703703703,
+        "mean_calls": 1.47037037037037,
+        "extra_logged_seconds": 0.6073382588726021,
+        "summed_logged_seconds": 0.9149315287567744
+      },
+      "stop": {
+        "catch": 0.6744444444444445,
+        "false_alarm": 0.24,
+        "utility": 0.19444444444444445,
+        "additional_call_rate": 0.0,
+        "mean_calls": 1.0,
+        "extra_logged_seconds": 0.0,
+        "summed_logged_seconds": 0.3075932698841724
+      }
+    },
+    "calibration_catch_loss_cap": 0.02,
+    "leave_one_family_out": {
+      "ARC": {
+        "utility_change": 0.07599999999999998,
+        "seconds_saved_per_item": 0.23053218847016493
+      },
+      "MMLU": {
+        "utility_change": 0.044000000000000004,
+        "seconds_saved_per_item": 0.29461128549422655
+      },
+      "CSQA": {
+        "utility_change": 0.10266666666666668,
+        "seconds_saved_per_item": 0.31940212509449983
+      },
+      "TruthfulQA": {
+        "utility_change": 0.10133333333333332,
+        "seconds_saved_per_item": 0.33686947144257523
+      },
+      "GSM8K": {
+        "utility_change": 0.10133333333333332,
+        "seconds_saved_per_item": 0.33686947144257523
+      },
+      "MBPP": {
+        "utility_change": 0.08133333333333333,
+        "seconds_saved_per_item": 0.16606281526883443
+      }
+    },
+    "resources_saved_by_stopping": {
+      "second_calls_saved_per_item": {
+        "value": 0.25111111111111106,
+        "ci95": [
+          0.2316753314000361,
+          0.26970021021586177
+        ]
+      },
+      "relative_second_calls_saved": {
+        "value": 0.5338582677165353,
+        "ci95": [
+          0.5062836410334073,
+          0.5592184199334873
+        ]
+      },
+      "relative_total_calls_saved": {
+        "value": 0.1707808564231738,
+        "ci95": [
+          0.15935671375874577,
+          0.1813574749182502
+        ]
+      },
+      "summed_logged_seconds_saved_per_item": {
+        "value": 0.28072455953547937,
+        "ci95": [
+          0.2543074724190946,
+          0.30889122651752693
+        ]
+      },
+      "relative_summed_logged_seconds_saved": {
+        "value": 0.306825757679302,
+        "ci95": [
+          0.28518169316439906,
+          0.3291122100286419
+        ]
+      }
+    },
+    "contrasts": {
+      "cmv_minus_catch_first": {
+        "difference": 0.5822222222222222,
+        "ci95": [
+          0.496288754173636,
+          0.6700098738849036
+        ]
+      },
+      "cmv_minus_fixed24": {
+        "difference": 0.014444444444444496,
+        "ci95": [
+          -0.024353078982597056,
+          0.05532975656345218
+        ]
+      },
+      "cmv_minus_stop": {
+        "difference": -0.06888888888888889,
+        "ci95": [
+          -0.13852650800910749,
+          -0.004526455678434039
+        ]
+      },
+      "cmv_stop_minus_stop": {
+        "difference": 0.015555555555555517,
+        "ci95": [
+          -0.028652083918390032,
+          0.057829942212284956
+        ]
+      },
+      "cmv_stop_minus_cmv": {
+        "difference": 0.0844444444444444,
+        "ci95": [
+          0.034137484479369665,
+          0.13715763072337994
+        ]
+      }
+    }
+  }
+}

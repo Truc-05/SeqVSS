@@ -1,0 +1,639 @@
+{
+  "pool": [
+    "qwen7b",
+    "llama31",
+    "gemma2_9b",
+    "mistral7b"
+  ],
+  "exact_terminal_policy": true,
+  "draws": 5000,
+  "results": {
+    "or": {
+      "families": {
+        "ARC": {
+          "catch": 0.98,
+          "false_alarm": 0.7733333333333333,
+          "balanced_accuracy": 0.6033333333333333,
+          "full_panel": {
+            "mean_calls": 4.0,
+            "mean_logged_seconds": 3.447790076545336
+          },
+          "fixed_order": {
+            "mean_calls": 1.8311111111111111,
+            "mean_logged_seconds": 1.2507466904963884
+          },
+          "fastest_first": {
+            "mean_calls": 1.7644444444444445,
+            "mean_logged_seconds": 1.116890007984928
+          },
+          "best_fixed_order": {
+            "mean_calls": 1.5555555555555556,
+            "mean_logged_seconds": 0.9968295352264411
+          },
+          "conditional_order": {
+            "mean_calls": 1.5555555555555556,
+            "mean_logged_seconds": 0.9968295352264411
+          }
+        },
+        "MMLU": {
+          "catch": 0.98,
+          "false_alarm": 0.8266666666666667,
+          "balanced_accuracy": 0.5766666666666667,
+          "full_panel": {
+            "mean_calls": 4.0,
+            "mean_logged_seconds": 2.275289272312075
+          },
+          "fixed_order": {
+            "mean_calls": 1.7422222222222221,
+            "mean_logged_seconds": 0.7513536646848338
+          },
+          "fastest_first": {
+            "mean_calls": 1.7422222222222221,
+            "mean_logged_seconds": 0.7513536646848338
+          },
+          "best_fixed_order": {
+            "mean_calls": 1.6088888888888888,
+            "mean_logged_seconds": 0.6683583148103207
+          },
+          "conditional_order": {
+            "mean_calls": 1.6088888888888888,
+            "mean_logged_seconds": 0.6683583148103207
+          }
+        },
+        "CSQA": {
+          "catch": 0.9666666666666667,
+          "false_alarm": 0.6,
+          "balanced_accuracy": 0.6833333333333333,
+          "full_panel": {
+            "mean_calls": 4.0,
+            "mean_logged_seconds": 2.1522096175659033
+          },
+          "fixed_order": {
+            "mean_calls": 1.8266666666666667,
+            "mean_logged_seconds": 0.769692950927549
+          },
+          "fastest_first": {
+            "mean_calls": 1.8266666666666667,
+            "mean_logged_seconds": 0.769692950927549
+          },
+          "best_fixed_order": {
+            "mean_calls": 1.6311111111111112,
+            "mean_logged_seconds": 0.7079616043354489
+          },
+          "conditional_order": {
+            "mean_calls": 1.6311111111111112,
+            "mean_logged_seconds": 0.7079616043354489
+          }
+        },
+        "TruthfulQA": {
+          "catch": 0.94,
+          "false_alarm": 0.68,
+          "balanced_accuracy": 0.6299999999999999,
+          "full_panel": {
+            "mean_calls": 4.0,
+            "mean_logged_seconds": 2.2131055653664387
+          },
+          "fixed_order": {
+            "mean_calls": 2.1155555555555554,
+            "mean_logged_seconds": 0.9741408554806064
+          },
+          "fastest_first": {
+            "mean_calls": 1.9822222222222223,
+            "mean_logged_seconds": 0.9112611002713028
+          },
+          "best_fixed_order": {
+            "mean_calls": 1.8755555555555556,
+            "mean_logged_seconds": 0.857735817078501
+          },
+          "conditional_order": {
+            "mean_calls": 1.8755555555555556,
+            "mean_logged_seconds": 0.857735817078501
+          }
+        },
+        "GSM8K": {
+          "catch": 0.96,
+          "false_alarm": 0.96,
+          "balanced_accuracy": 0.5,
+          "full_panel": {
+            "mean_calls": 4.0,
+            "mean_logged_seconds": 3.2322427401805505
+          },
+          "fixed_order": {
+            "mean_calls": 1.8933333333333333,
+            "mean_logged_seconds": 1.295438507411422
+          },
+          "fastest_first": {
+            "mean_calls": 2.688888888888889,
+            "mean_logged_seconds": 1.8712893223700424
+          },
+          "best_fixed_order": {
+            "mean_calls": 1.8444444444444446,
+            "mean_logged_seconds": 1.2571220944728703
+          },
+          "conditional_order": {
+            "mean_calls": 1.8444444444444446,
+            "mean_logged_seconds": 1.2571220944728703
+          }
+        },
+        "MBPP": {
+          "catch": 0.9466666666666667,
+          "false_alarm": 0.8,
+          "balanced_accuracy": 0.5733333333333334,
+          "full_panel": {
+            "mean_calls": 4.0,
+            "mean_logged_seconds": 1.3578261821551456
+          },
+          "fixed_order": {
+            "mean_calls": 2.137777777777778,
+            "mean_logged_seconds": 0.6520019206497818
+          },
+          "fastest_first": {
+            "mean_calls": 1.48,
+            "mean_logged_seconds": 0.35176050613323845
+          },
+          "best_fixed_order": {
+            "mean_calls": 1.431111111111111,
+            "mean_logged_seconds": 0.33761045208821694
+          },
+          "conditional_order": {
+            "mean_calls": 1.431111111111111,
+            "mean_logged_seconds": 0.33761045208821694
+          }
+        }
+      },
+      "macro": {
+        "catch": 0.9622222222222221,
+        "false_alarm": 0.7733333333333334,
+        "balanced_accuracy": 0.5944444444444444,
+        "full_panel": {
+          "mean_calls": 4.0,
+          "mean_logged_seconds": 2.4464105756875747
+        },
+        "fixed_order": {
+          "mean_calls": 1.9244444444444444,
+          "mean_logged_seconds": 0.9488957649417635
+        },
+        "fastest_first": {
+          "mean_calls": 1.9140740740740743,
+          "mean_logged_seconds": 0.962041258728649
+        },
+        "best_fixed_order": {
+          "mean_calls": 1.6577777777777778,
+          "mean_logged_seconds": 0.8042696363352998
+        },
+        "conditional_order": {
+          "mean_calls": 1.6577777777777778,
+          "mean_logged_seconds": 0.8042696363352998
+        }
+      },
+      "conditional_vs": {
+        "full_panel": {
+          "relative_time_saved": 0.6712450296249819,
+          "relative_time_saved_ci95": [
+            0.656526074954838,
+            0.6863352278169599
+          ]
+        },
+        "fixed_order": {
+          "relative_time_saved": 0.15241519031897022,
+          "relative_time_saved_ci95": [
+            0.13269427712724513,
+            0.1718960617317364
+          ]
+        },
+        "fastest_first": {
+          "relative_time_saved": 0.16399673190923914,
+          "relative_time_saved_ci95": [
+            0.14524691255155917,
+            0.1824884516940607
+          ]
+        },
+        "best_fixed_order": {
+          "relative_time_saved": 0.0,
+          "relative_time_saved_ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "and": {
+      "families": {
+        "ARC": {
+          "catch": 0.46,
+          "false_alarm": 0.02666666666666667,
+          "balanced_accuracy": 0.7166666666666667,
+          "full_panel": {
+            "mean_calls": 4.0,
+            "mean_logged_seconds": 3.447790076545336
+          },
+          "fixed_order": {
+            "mean_calls": 2.453333333333333,
+            "mean_logged_seconds": 1.8778014241966108
+          },
+          "fastest_first": {
+            "mean_calls": 2.4,
+            "mean_logged_seconds": 1.6988185921735648
+          },
+          "best_fixed_order": {
+            "mean_calls": 2.3422222222222224,
+            "mean_logged_seconds": 1.69131905288539
+          },
+          "conditional_order": {
+            "mean_calls": 2.3422222222222224,
+            "mean_logged_seconds": 1.69131905288539
+          }
+        },
+        "MMLU": {
+          "catch": 0.42,
+          "false_alarm": 0.08,
+          "balanced_accuracy": 0.6699999999999999,
+          "full_panel": {
+            "mean_calls": 4.0,
+            "mean_logged_seconds": 2.275289272312075
+          },
+          "fixed_order": {
+            "mean_calls": 2.4355555555555557,
+            "mean_logged_seconds": 1.10291280861737
+          },
+          "fastest_first": {
+            "mean_calls": 2.4355555555555557,
+            "mean_logged_seconds": 1.10291280861737
+          },
+          "best_fixed_order": {
+            "mean_calls": 2.408888888888889,
+            "mean_logged_seconds": 1.1278311908876317
+          },
+          "conditional_order": {
+            "mean_calls": 2.408888888888889,
+            "mean_logged_seconds": 1.1278311908876317
+          }
+        },
+        "CSQA": {
+          "catch": 0.52,
+          "false_alarm": 0.04,
+          "balanced_accuracy": 0.74,
+          "full_panel": {
+            "mean_calls": 4.0,
+            "mean_logged_seconds": 2.1522096175659033
+          },
+          "fixed_order": {
+            "mean_calls": 2.591111111111111,
+            "mean_logged_seconds": 1.1916299730901503
+          },
+          "fastest_first": {
+            "mean_calls": 2.591111111111111,
+            "mean_logged_seconds": 1.1916299730901503
+          },
+          "best_fixed_order": {
+            "mean_calls": 2.32,
+            "mean_logged_seconds": 1.1632081650487252
+          },
+          "conditional_order": {
+            "mean_calls": 2.32,
+            "mean_logged_seconds": 1.1632081650487252
+          }
+        },
+        "TruthfulQA": {
+          "catch": 0.29333333333333333,
+          "false_alarm": 0.08,
+          "balanced_accuracy": 0.6066666666666667,
+          "full_panel": {
+            "mean_calls": 4.0,
+            "mean_logged_seconds": 2.2131055653664387
+          },
+          "fixed_order": {
+            "mean_calls": 2.071111111111111,
+            "mean_logged_seconds": 0.9112218637195312
+          },
+          "fastest_first": {
+            "mean_calls": 2.2044444444444444,
+            "mean_logged_seconds": 0.9413176596847673
+          },
+          "best_fixed_order": {
+            "mean_calls": 1.951111111111111,
+            "mean_logged_seconds": 0.9029061720685826
+          },
+          "conditional_order": {
+            "mean_calls": 1.951111111111111,
+            "mean_logged_seconds": 0.9029061720685826
+          }
+        },
+        "GSM8K": {
+          "catch": 0.07333333333333333,
+          "false_alarm": 0.013333333333333334,
+          "balanced_accuracy": 0.5299999999999999,
+          "full_panel": {
+            "mean_calls": 4.0,
+            "mean_logged_seconds": 3.2322427401805505
+          },
+          "fixed_order": {
+            "mean_calls": 1.6044444444444443,
+            "mean_logged_seconds": 0.8842012680932465
+          },
+          "fastest_first": {
+            "mean_calls": 1.4,
+            "mean_logged_seconds": 0.64236550547493
+          },
+          "best_fixed_order": {
+            "mean_calls": 1.3955555555555557,
+            "mean_logged_seconds": 0.6376042715460062
+          },
+          "conditional_order": {
+            "mean_calls": 1.3955555555555557,
+            "mean_logged_seconds": 0.6376042715460062
+          }
+        },
+        "MBPP": {
+          "catch": 0.18666666666666668,
+          "false_alarm": 0.06666666666666667,
+          "balanced_accuracy": 0.56,
+          "full_panel": {
+            "mean_calls": 4.0,
+            "mean_logged_seconds": 1.3578261821551456
+          },
+          "fixed_order": {
+            "mean_calls": 1.9066666666666667,
+            "mean_logged_seconds": 0.6290769613461776
+          },
+          "fastest_first": {
+            "mean_calls": 2.488888888888889,
+            "mean_logged_seconds": 0.7051942719291482
+          },
+          "best_fixed_order": {
+            "mean_calls": 1.7422222222222221,
+            "mean_logged_seconds": 0.6017800718297561
+          },
+          "conditional_order": {
+            "mean_calls": 1.7422222222222221,
+            "mean_logged_seconds": 0.6017800718297561
+          }
+        }
+      },
+      "macro": {
+        "catch": 0.32555555555555554,
+        "false_alarm": 0.051111111111111114,
+        "balanced_accuracy": 0.6372222222222222,
+        "full_panel": {
+          "mean_calls": 4.0,
+          "mean_logged_seconds": 2.4464105756875747
+        },
+        "fixed_order": {
+          "mean_calls": 2.1770370370370373,
+          "mean_logged_seconds": 1.0994740498438476
+        },
+        "fastest_first": {
+          "mean_calls": 2.2533333333333334,
+          "mean_logged_seconds": 1.0470398018283218
+        },
+        "best_fixed_order": {
+          "mean_calls": 2.026666666666667,
+          "mean_logged_seconds": 1.0207748207110152
+        },
+        "conditional_order": {
+          "mean_calls": 2.026666666666667,
+          "mean_logged_seconds": 1.0207748207110152
+        }
+      },
+      "conditional_vs": {
+        "full_panel": {
+          "relative_time_saved": 0.5827459091063969,
+          "relative_time_saved_ci95": [
+            0.5645923859468235,
+            0.6001825475951779
+          ]
+        },
+        "fixed_order": {
+          "relative_time_saved": 0.07157897827966886,
+          "relative_time_saved_ci95": [
+            0.053755226877881805,
+            0.08819915977448294
+          ]
+        },
+        "fastest_first": {
+          "relative_time_saved": 0.025084988241557915,
+          "relative_time_saved_ci95": [
+            0.009749343086073234,
+            0.039817112407060505
+          ]
+        },
+        "best_fixed_order": {
+          "relative_time_saved": 0.0,
+          "relative_time_saved_ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "strict_majority": {
+      "families": {
+        "ARC": {
+          "catch": 0.7133333333333334,
+          "false_alarm": 0.12,
+          "balanced_accuracy": 0.7966666666666666,
+          "full_panel": {
+            "mean_calls": 4.0,
+            "mean_logged_seconds": 3.447790076545336
+          },
+          "fixed_order": {
+            "mean_calls": 2.9466666666666668,
+            "mean_logged_seconds": 2.3460363134255426
+          },
+          "fastest_first": {
+            "mean_calls": 2.968888888888889,
+            "mean_logged_seconds": 2.1660004802513866
+          },
+          "best_fixed_order": {
+            "mean_calls": 2.8844444444444446,
+            "mean_logged_seconds": 2.0990831265174266
+          },
+          "conditional_order": {
+            "mean_calls": 2.8666666666666667,
+            "mean_logged_seconds": 2.056499715093523
+          }
+        },
+        "MMLU": {
+          "catch": 0.6333333333333333,
+          "false_alarm": 0.17333333333333334,
+          "balanced_accuracy": 0.73,
+          "full_panel": {
+            "mean_calls": 4.0,
+            "mean_logged_seconds": 2.275289272312075
+          },
+          "fixed_order": {
+            "mean_calls": 2.982222222222222,
+            "mean_logged_seconds": 1.3488560974318533
+          },
+          "fastest_first": {
+            "mean_calls": 2.982222222222222,
+            "mean_logged_seconds": 1.3488560974318533
+          },
+          "best_fixed_order": {
+            "mean_calls": 2.968888888888889,
+            "mean_logged_seconds": 1.3727246623724285
+          },
+          "conditional_order": {
+            "mean_calls": 2.973333333333333,
+            "mean_logged_seconds": 1.3776153709542833
+          }
+        },
+        "CSQA": {
+          "catch": 0.7133333333333334,
+          "false_alarm": 0.16,
+          "balanced_accuracy": 0.7766666666666667,
+          "full_panel": {
+            "mean_calls": 4.0,
+            "mean_logged_seconds": 2.1522096175659033
+          },
+          "fixed_order": {
+            "mean_calls": 2.897777777777778,
+            "mean_logged_seconds": 1.2094172804326646
+          },
+          "fastest_first": {
+            "mean_calls": 2.897777777777778,
+            "mean_logged_seconds": 1.2094172804326646
+          },
+          "best_fixed_order": {
+            "mean_calls": 2.897777777777778,
+            "mean_logged_seconds": 1.2094172804326646
+          },
+          "conditional_order": {
+            "mean_calls": 2.897777777777778,
+            "mean_logged_seconds": 1.2094172804326646
+          }
+        },
+        "TruthfulQA": {
+          "catch": 0.5733333333333334,
+          "false_alarm": 0.17333333333333334,
+          "balanced_accuracy": 0.7,
+          "full_panel": {
+            "mean_calls": 4.0,
+            "mean_logged_seconds": 2.2131055653664387
+          },
+          "fixed_order": {
+            "mean_calls": 2.9555555555555557,
+            "mean_logged_seconds": 1.3037126902242502
+          },
+          "fastest_first": {
+            "mean_calls": 2.9555555555555557,
+            "mean_logged_seconds": 1.3037126902242502
+          },
+          "best_fixed_order": {
+            "mean_calls": 2.9555555555555557,
+            "mean_logged_seconds": 1.3037126902242502
+          },
+          "conditional_order": {
+            "mean_calls": 2.9466666666666668,
+            "mean_logged_seconds": 1.3224405850439023
+          }
+        },
+        "GSM8K": {
+          "catch": 0.30666666666666664,
+          "false_alarm": 0.06666666666666667,
+          "balanced_accuracy": 0.62,
+          "full_panel": {
+            "mean_calls": 4.0,
+            "mean_logged_seconds": 3.2322427401805505
+          },
+          "fixed_order": {
+            "mean_calls": 3.1333333333333333,
+            "mean_logged_seconds": 2.393369602009447
+          },
+          "fastest_first": {
+            "mean_calls": 2.471111111111111,
+            "mean_logged_seconds": 1.5612183748858257
+          },
+          "best_fixed_order": {
+            "mean_calls": 2.471111111111111,
+            "mean_logged_seconds": 1.5612183748858257
+          },
+          "conditional_order": {
+            "mean_calls": 2.311111111111111,
+            "mean_logged_seconds": 1.4564061509041737
+          }
+        },
+        "MBPP": {
+          "catch": 0.48,
+          "false_alarm": 0.09333333333333334,
+          "balanced_accuracy": 0.6933333333333334,
+          "full_panel": {
+            "mean_calls": 4.0,
+            "mean_logged_seconds": 1.3578261821551456
+          },
+          "fixed_order": {
+            "mean_calls": 2.937777777777778,
+            "mean_logged_seconds": 1.0386527933283813
+          },
+          "fastest_first": {
+            "mean_calls": 3.1555555555555554,
+            "mean_logged_seconds": 0.8964150033880853
+          },
+          "best_fixed_order": {
+            "mean_calls": 3.048888888888889,
+            "mean_logged_seconds": 0.893510136284555
+          },
+          "conditional_order": {
+            "mean_calls": 2.8,
+            "mean_logged_seconds": 0.884632046216478
+          }
+        }
+      },
+      "macro": {
+        "catch": 0.57,
+        "false_alarm": 0.13111111111111112,
+        "balanced_accuracy": 0.7194444444444444,
+        "full_panel": {
+          "mean_calls": 4.0,
+          "mean_logged_seconds": 2.4464105756875747
+        },
+        "fixed_order": {
+          "mean_calls": 2.9755555555555553,
+          "mean_logged_seconds": 1.6066741294753566
+        },
+        "fastest_first": {
+          "mean_calls": 2.9051851851851853,
+          "mean_logged_seconds": 1.4142699877690108
+        },
+        "best_fixed_order": {
+          "mean_calls": 2.871111111111111,
+          "mean_logged_seconds": 1.406611045119525
+        },
+        "conditional_order": {
+          "mean_calls": 2.799259259259259,
+          "mean_logged_seconds": 1.3845018581075044
+        }
+      },
+      "conditional_vs": {
+        "full_panel": {
+          "relative_time_saved": 0.43406807023045024,
+          "relative_time_saved_ci95": [
+            0.421780435151313,
+            0.4460329265627293
+          ]
+        },
+        "fixed_order": {
+          "relative_time_saved": 0.13828085440101057,
+          "relative_time_saved_ci95": [
+            0.12780115188090704,
+            0.14882537822591532
+          ]
+        },
+        "fastest_first": {
+          "relative_time_saved": 0.021048406541147924,
+          "relative_time_saved_ci95": [
+            0.0124756745739243,
+            0.029482976833995225
+          ]
+        },
+        "best_fixed_order": {
+          "relative_time_saved": 0.015718053038707658,
+          "relative_time_saved_ci95": [
+            0.008230129098489903,
+            0.02333371852321744
+          ]
+        }
+      }
+    }
+  }
+}

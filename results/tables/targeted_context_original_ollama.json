@@ -1,0 +1,242 @@
+{
+  "items_by_split": {
+    "development": [
+      4,
+      4
+    ],
+    "test": [
+      4,
+      4
+    ]
+  },
+  "invalid_verdicts": {
+    "qwen_baseline": 0,
+    "qwen_repeat": 0,
+    "qwen_random": 0,
+    "qwen_targeted": 0,
+    "llama_baseline": 0,
+    "llama_targeted": 0
+  },
+  "selected_fixed_actions_on_development": {
+    "cost_aware_ges": "llama_baseline",
+    "best_static": "qwen_repeat"
+  },
+  "arms": {
+    "qwen_baseline": {
+      "catch": 0.0,
+      "false_alarm": 0.25,
+      "utility": -0.25,
+      "observed_fa_under_ceiling": false,
+      "mean_tokens": 974.375,
+      "mean_seconds_excluding_load": 3.67214295325
+    },
+    "qwen_repeat": {
+      "catch": 0.5,
+      "false_alarm": 0.5,
+      "utility": 0.0,
+      "observed_fa_under_ceiling": false,
+      "mean_tokens": 977.125,
+      "mean_seconds_excluding_load": 1.1245623228750001
+    },
+    "qwen_random": {
+      "catch": 0.0,
+      "false_alarm": 0.25,
+      "utility": -0.25,
+      "observed_fa_under_ceiling": false,
+      "mean_tokens": 973.875,
+      "mean_seconds_excluding_load": 3.035636557
+    },
+    "qwen_targeted": {
+      "catch": 0.0,
+      "false_alarm": 0.25,
+      "utility": -0.25,
+      "observed_fa_under_ceiling": false,
+      "mean_tokens": 972.375,
+      "mean_seconds_excluding_load": 2.940388557125
+    },
+    "llama_baseline": {
+      "catch": 0.0,
+      "false_alarm": 0.0,
+      "utility": 0.0,
+      "observed_fa_under_ceiling": true,
+      "mean_tokens": 955.875,
+      "mean_seconds_excluding_load": 1.671237557375
+    },
+    "llama_targeted": {
+      "catch": 0.0,
+      "false_alarm": 0.0,
+      "utility": 0.0,
+      "observed_fa_under_ceiling": true,
+      "mean_tokens": 952.5,
+      "mean_seconds_excluding_load": 1.5532713855
+    }
+  },
+  "policies": {
+    "qwen_repeat": {
+      "catch": 0.2857142857142857,
+      "false_alarm": 0.39285714285714285,
+      "utility": -0.10714285714285715,
+      "observed_fa_under_ceiling": false,
+      "mean_calls": 1.5,
+      "mean_tokens": 1465.6607142857142,
+      "mean_seconds_excluding_load": 4.23664220325
+    },
+    "qwen_random": {
+      "catch": 0.0,
+      "false_alarm": 0.25,
+      "utility": -0.25,
+      "observed_fa_under_ceiling": false,
+      "mean_calls": 1.5,
+      "mean_tokens": 1464.4464285714284,
+      "mean_seconds_excluding_load": 5.198945087035715
+    },
+    "qwen_targeted": {
+      "catch": 0.0,
+      "false_alarm": 0.25,
+      "utility": -0.25,
+      "observed_fa_under_ceiling": false,
+      "mean_calls": 1.5,
+      "mean_tokens": 1463.375,
+      "mean_seconds_excluding_load": 5.158788741892858
+    },
+    "llama_baseline": {
+      "catch": 0.0,
+      "false_alarm": 0.25,
+      "utility": -0.25,
+      "observed_fa_under_ceiling": false,
+      "mean_calls": 1.5,
+      "mean_tokens": 1454.9464285714284,
+      "mean_seconds_excluding_load": 4.512233366964286
+    },
+    "llama_targeted": {
+      "catch": 0.0,
+      "false_alarm": 0.25,
+      "utility": -0.25,
+      "observed_fa_under_ceiling": false,
+      "mean_calls": 1.5,
+      "mean_tokens": 1453.1607142857142,
+      "mean_seconds_excluding_load": 4.4531742896071425
+    },
+    "stop": {
+      "catch": 0.0,
+      "false_alarm": 0.25,
+      "utility": -0.25,
+      "observed_fa_under_ceiling": false,
+      "mean_calls": 1.0,
+      "mean_tokens": 974.375,
+      "mean_seconds_excluding_load": 3.67214295325
+    },
+    "cost_aware_ges": {
+      "catch": 0.0,
+      "false_alarm": 0.25,
+      "utility": -0.25,
+      "observed_fa_under_ceiling": false,
+      "mean_calls": 1.5,
+      "mean_tokens": 1454.9464285714284,
+      "mean_seconds_excluding_load": 4.512233366964286
+    },
+    "best_static": {
+      "catch": 0.2857142857142857,
+      "false_alarm": 0.39285714285714285,
+      "utility": -0.10714285714285715,
+      "observed_fa_under_ceiling": false,
+      "mean_calls": 1.5,
+      "mean_tokens": 1465.6607142857142,
+      "mean_seconds_excluding_load": 4.23664220325
+    },
+    "direct_context_router": {
+      "catch": 0.0,
+      "false_alarm": 0.25,
+      "utility": -0.25,
+      "observed_fa_under_ceiling": false,
+      "mean_calls": 1.5,
+      "mean_tokens": 1447.875,
+      "mean_seconds_excluding_load": 4.462822265750001
+    },
+    "oracle": {
+      "catch": 0.5,
+      "false_alarm": 0.25,
+      "utility": 0.25,
+      "observed_fa_under_ceiling": false,
+      "mean_calls": 1.25,
+      "mean_tokens": 1212.5,
+      "mean_seconds_excluding_load": 3.9922883075
+    }
+  },
+  "missed_errors": 4,
+  "observed_rescues": {
+    "qwen_repeat": 2,
+    "qwen_random": 0,
+    "qwen_targeted": 0,
+    "llama_baseline": 0,
+    "llama_targeted": 0
+  },
+  "verifier_by_context_interaction": {
+    "gain": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  "contrasts": {
+    "qwen_targeted minus qwen_baseline": {
+      "gain": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "qwen_targeted minus qwen_repeat": {
+      "gain": -0.25,
+      "ci95": [
+        -0.75,
+        0.5
+      ]
+    },
+    "qwen_targeted minus qwen_random": {
+      "gain": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "llama_targeted minus llama_baseline": {
+      "gain": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "policy:direct_context_router minus policy:cost_aware_ges": {
+      "gain": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "policy:direct_context_router minus policy:best_static": {
+      "gain": -0.14285714285714285,
+      "ci95": [
+        -0.4285714285714286,
+        0.2857142857142857
+      ]
+    }
+  },
+  "experiment": {
+    "dataset_sha256": "d636ac63dfc1c6af2d312e862f4b7d383b62d3898d431ccd0e7a79d21d85406f",
+    "model_digests": {
+      "qwen": "156bcbf71df68f7a6581fb4ab306ed921b8114d82b6eaeab5c0442785ea9b4c3",
+      "llama": "a52a4a87c5affc63e344f4974f75bcc5b478b40e641df57d0f40941dfc406c94"
+    },
+    "per_label": 4,
+    "profile": "original-ollama",
+    "checkpoints": {
+      "qwen": "qwen2.5:7b",
+      "llama": "llama3.2:3b"
+    },
+    "trace_solver_tags": {
+      "development": "Qwen",
+      "test": "CodeLlama"
+    }
+  }
+}

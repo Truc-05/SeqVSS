@@ -1,0 +1,225 @@
+{
+  "items_by_split": {
+    "development": [
+      8,
+      8
+    ],
+    "test": [
+      8,
+      8
+    ]
+  },
+  "invalid_verdicts": {
+    "qwen_baseline": 0,
+    "qwen_repeat": 0,
+    "qwen_random": 0,
+    "qwen_targeted": 0,
+    "gemma_baseline": 0,
+    "gemma_targeted": 0
+  },
+  "selected_fixed_actions_on_development": {
+    "cost_aware_ges": "gemma_baseline",
+    "best_static": "gemma_baseline"
+  },
+  "arms": {
+    "qwen_baseline": {
+      "catch": 0.0,
+      "false_alarm": 0.0,
+      "utility": 0.0,
+      "observed_fa_under_ceiling": true,
+      "mean_tokens": 854.0,
+      "mean_seconds_excluding_load": 3.0450244816875
+    },
+    "qwen_repeat": {
+      "catch": 0.0,
+      "false_alarm": 0.0,
+      "utility": 0.0,
+      "observed_fa_under_ceiling": true,
+      "mean_tokens": 854.0,
+      "mean_seconds_excluding_load": 0.4389419635625
+    },
+    "qwen_random": {
+      "catch": 0.0,
+      "false_alarm": 0.0,
+      "utility": 0.0,
+      "observed_fa_under_ceiling": true,
+      "mean_tokens": 855.6875,
+      "mean_seconds_excluding_load": 2.621436260375
+    },
+    "qwen_targeted": {
+      "catch": 0.0,
+      "false_alarm": 0.0,
+      "utility": 0.0,
+      "observed_fa_under_ceiling": true,
+      "mean_tokens": 837.625,
+      "mean_seconds_excluding_load": 2.4083066326875002
+    },
+    "gemma_baseline": {
+      "catch": 0.0,
+      "false_alarm": 0.0,
+      "utility": 0.0,
+      "observed_fa_under_ceiling": true,
+      "mean_tokens": 978.4375,
+      "mean_seconds_excluding_load": 2.3091088204375003
+    },
+    "gemma_targeted": {
+      "catch": 0.0,
+      "false_alarm": 0.125,
+      "utility": -0.125,
+      "observed_fa_under_ceiling": true,
+      "mean_tokens": 952.3125,
+      "mean_seconds_excluding_load": 2.94467175775
+    }
+  },
+  "policies": {
+    "qwen_repeat": {
+      "catch": 0.0,
+      "false_alarm": 0.0,
+      "utility": 0.0,
+      "observed_fa_under_ceiling": true,
+      "mean_calls": 1.5,
+      "mean_tokens": 1281.0,
+      "mean_seconds_excluding_load": 3.2644954634687497
+    },
+    "qwen_random": {
+      "catch": 0.0,
+      "false_alarm": 0.0,
+      "utility": 0.0,
+      "observed_fa_under_ceiling": true,
+      "mean_calls": 1.5,
+      "mean_tokens": 1281.84375,
+      "mean_seconds_excluding_load": 4.355742611875
+    },
+    "qwen_targeted": {
+      "catch": 0.0,
+      "false_alarm": 0.0,
+      "utility": 0.0,
+      "observed_fa_under_ceiling": true,
+      "mean_calls": 1.5,
+      "mean_tokens": 1272.8125,
+      "mean_seconds_excluding_load": 4.2491777980312495
+    },
+    "gemma_baseline": {
+      "catch": 0.0,
+      "false_alarm": 0.0,
+      "utility": 0.0,
+      "observed_fa_under_ceiling": true,
+      "mean_calls": 1.5,
+      "mean_tokens": 1343.21875,
+      "mean_seconds_excluding_load": 4.19957889190625
+    },
+    "gemma_targeted": {
+      "catch": 0.0,
+      "false_alarm": 0.0625,
+      "utility": -0.0625,
+      "observed_fa_under_ceiling": true,
+      "mean_calls": 1.5,
+      "mean_tokens": 1330.15625,
+      "mean_seconds_excluding_load": 4.5173603605625
+    },
+    "stop": {
+      "catch": 0.0,
+      "false_alarm": 0.0,
+      "utility": 0.0,
+      "observed_fa_under_ceiling": true,
+      "mean_calls": 1.0,
+      "mean_tokens": 854.0,
+      "mean_seconds_excluding_load": 3.0450244816875
+    },
+    "cost_aware_ges": {
+      "catch": 0.0,
+      "false_alarm": 0.0,
+      "utility": 0.0,
+      "observed_fa_under_ceiling": true,
+      "mean_calls": 1.5,
+      "mean_tokens": 1343.21875,
+      "mean_seconds_excluding_load": 4.19957889190625
+    },
+    "best_static": {
+      "catch": 0.0,
+      "false_alarm": 0.0,
+      "utility": 0.0,
+      "observed_fa_under_ceiling": true,
+      "mean_calls": 1.5,
+      "mean_tokens": 1343.21875,
+      "mean_seconds_excluding_load": 4.19957889190625
+    },
+    "direct_context_router": {
+      "catch": 0.0,
+      "false_alarm": 0.0,
+      "utility": 0.0,
+      "observed_fa_under_ceiling": true,
+      "mean_calls": 1.5,
+      "mean_tokens": 1348.25,
+      "mean_seconds_excluding_load": 4.29709368225
+    },
+    "oracle": {
+      "catch": 0.0,
+      "false_alarm": 0.0,
+      "utility": 0.0,
+      "observed_fa_under_ceiling": true,
+      "mean_calls": 1.0,
+      "mean_tokens": 854.0,
+      "mean_seconds_excluding_load": 3.0450244816875
+    }
+  },
+  "missed_errors": 8,
+  "observed_rescues": {
+    "qwen_repeat": 0,
+    "qwen_random": 0,
+    "qwen_targeted": 0,
+    "gemma_baseline": 0,
+    "gemma_targeted": 0
+  },
+  "verifier_by_context_interaction": {
+    "gain": -0.125,
+    "ci95": [
+      -0.375,
+      0.0
+    ]
+  },
+  "contrasts": {
+    "qwen_targeted minus qwen_baseline": {
+      "gain": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "qwen_targeted minus qwen_repeat": {
+      "gain": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "qwen_targeted minus qwen_random": {
+      "gain": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "gemma_targeted minus gemma_baseline": {
+      "gain": -0.125,
+      "ci95": [
+        -0.375,
+        0.0
+      ]
+    },
+    "policy:direct_context_router minus policy:cost_aware_ges": {
+      "gain": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "policy:direct_context_router minus policy:best_static": {
+      "gain": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    }
+  }
+}
